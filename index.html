@@ -34,152 +34,268 @@
   .rl-copy h1{margin:0 0 10px;font-size:22px;font-weight:600;letter-spacing:-.01em}
   .rl-copy p{margin:0;font-size:14px;line-height:1.55;color:var(--rl-soft)}
   .rl-foot{position:fixed;right:28px;bottom:28px;font-size:12px;color:var(--rl-soft);display:flex;gap:16px}
+  .rl-city .rl-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--rl-teal);margin-right:8px;vertical-align:1px}
   .rl-foot a:hover{color:#fff}
   @media (max-width:640px){
     .rl-city{top:16px;left:16px}
     .rl-copy{left:16px;right:16px;bottom:52px;max-width:none}
     .rl-foot{left:16px;right:auto;bottom:18px}
   }
+  .rl-find{position:fixed;left:28px;top:24px;z-index:5;display:grid;grid-template-columns:380px auto;gap:12px;justify-items:start}
+  .rl-find form{justify-self:stretch;position:relative;display:flex;align-items:center;height:50px;border-radius:25px;background:#fff;color:#2a0d0b;padding:0 6px 0 18px}
+  .rl-find form:focus-within{outline:3px solid var(--rl-teal);outline-offset:2px}
+  .rl-find form svg{width:18px;height:18px;flex:none;fill:none;stroke:#b3201c;stroke-width:2;stroke-linecap:round}
+  .rl-find input{all:unset;flex:1;min-width:0;height:100%;padding:0 12px;font:500 16px/1 Inter,system-ui,sans-serif;cursor:text}
+  .rl-find input::placeholder{color:#7d5a57}
+  .rl-find form button{all:unset;width:44px;height:44px;display:grid;place-items:center;cursor:pointer;font-size:22px;color:#7d5a57}
+  .rl-find form button[hidden]{display:none}
+  .rl-res{position:absolute;left:0;right:0;top:58px;background:#fff;color:#2a0d0b;border-radius:20px;padding:8px;max-height:min(360px,46vh);overflow:auto;box-shadow:0 18px 50px -12px rgba(60,0,0,.55)}
+  .rl-res[hidden]{display:none}
+  .rl-res a{display:block;padding:10px 12px;border-radius:13px}
+  .rl-res a b{display:block;font-size:15px;font-weight:600}
+  .rl-res a span{display:block;font-size:13px;line-height:1.4;color:#6b4a47;margin-top:2px}
+  .rl-res a:hover,.rl-res a.on{background:#f8e9e7}
+  .rl-res p{margin:10px 12px;font-size:14px;line-height:1.5}.rl-res p a{display:inline;padding:0;color:#b3201c;text-decoration:underline}
+  .rl-seg{display:flex;align-items:center;box-sizing:border-box;height:50px;border:1px solid rgba(255,255,255,.4);border-radius:25px;padding:4px;background:rgba(120,14,11,.55)}
+  .rl-seg button{all:unset;box-sizing:border-box;flex:1 1 auto;text-align:center;height:40px;line-height:40px;border-radius:20px;padding:0 16px;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
+  .rl-seg button[aria-pressed=true]{background:#fff;color:#8f1512;font-weight:600}
+  .rl-back{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;height:44px;padding:0 8px 0 18px;border-radius:22px;background:#fff;color:#8f1512;font-size:15px;font-weight:600;cursor:pointer}
+  .rl-back[hidden]{display:none}.rl-back i{font:400 22px/28px Inter,system-ui,sans-serif;width:28px;text-align:center}
+  .rl-back:focus-visible,.rl-seg button:focus-visible,.rl-pin:focus-visible{outline:3px solid var(--rl-teal);outline-offset:2px}
+  #rl-pins{position:fixed;inset:0;pointer-events:none;z-index:2;transition:opacity .25s}
+  #rl-pins svg{position:absolute;inset:0;width:100%;height:100%}
+  #rl-pins path{fill:none;stroke:rgba(255,255,255,.55);stroke-width:1;stroke-dasharray:4 3}
+  #rl-pins circle{fill:#fff}#rl-pins circle.hq{fill:var(--rl-teal);stroke:#fff;stroke-width:1.5}
+  .rl-pin{position:absolute;pointer-events:auto;height:36px;display:flex;align-items:center;gap:8px;padding:0 14px;border-radius:18px;background:rgba(120,14,11,.78);border:1px solid rgba(255,255,255,.5);font-size:14px;font-weight:500;white-space:nowrap;color:#fff;transform:translateY(-50%);cursor:pointer;font-family:inherit;transition:background .15s,color .15s}
+  .rl-pin small{min-width:24px;height:24px;line-height:24px;box-sizing:border-box;padding:0 6px;border-radius:12px;background:#fff;color:#8f1512;font-size:13px;font-weight:600;text-align:center}.rl-pin.ar{padding-left:6px}
+  .rl-pin:hover,.rl-pin:focus-visible{background:#fff;color:#8f1512}.rl-pin:hover small,.rl-pin:focus-visible small{background:#8f1512;color:#fff}
+  button.rl-spot{border:0;padding:0;background:none;cursor:pointer}
+  .rl-spot{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;pointer-events:auto;border-radius:50%}
+  .rl-spot span{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#8f1512;font-size:13px;font-weight:600;border-radius:14px;padding:4px 11px;opacity:0;pointer-events:none}
+  .rl-spot:hover span,.rl-spot:focus-visible span{opacity:1}.rl-spot:hover{z-index:3}
+  .rl-foot{z-index:6}
+  @media (max-width:900px){.rl-find{grid-template-columns:minmax(0,380px)}}
+  @media (max-width:640px){
+    .rl-find{left:14px;right:14px;top:14px;gap:8px;grid-template-columns:minmax(0,1fr)}
+    .rl-seg{width:100%;height:46px}.rl-seg button{height:36px;line-height:36px;padding:0 4px;font-size:13px}
+    .rl-copy p{font-size:13px;line-height:1.45}.rl-copy h1{margin-bottom:6px}
+    [data-view=la] .rl-copy p,[data-view=us] .rl-copy p,[data-area] .rl-copy p{display:none}
+    [data-view=la] .rl-copy h1,[data-view=us] .rl-copy h1,[data-area] .rl-copy h1{margin:0}
+    .rl-pin{height:34px;padding:0 12px;font-size:13.5px}.rl-pin.ar{padding-left:5px}
+    .rl-foot{right:16px;justify-content:space-between;gap:10px}
+  }
 </style>
 </head>
 <body>
 <canvas id="rl-koi" aria-hidden="true"></canvas>
-<a class="rl-city" href="/monrovia/">/Monrovia</a>
+<div class="rl-find">
+<form id="rl-form" role="search" autocomplete="off"><div class="rl-res" id="rl-res" hidden></div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="rl-q" aria-label="Find a city, neighborhood or ZIP" type="text" enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="City, neighborhood or ZIP"><button type="button" id="rl-x" aria-label="Clear search" hidden>&times;</button></form>
+<div class="rl-seg" role="group" aria-label="Map area"><button type="button" data-v="la">Los Angeles</button><button type="button" data-v="ca" aria-pressed="true">California</button><button type="button" data-v="us">United States</button></div>
+<button type="button" class="rl-back" id="rl-back" hidden><span></span><i aria-hidden="true">&times;</i></button>
+</div>
+<div id="rl-pins"></div>
 <div class="rl-copy">
   <h1>Redline Permit</h1>
   <p>An AI first read for city plan check. Every correction is circled on the sheet it belongs to, and a reviewer decides each one.</p>
 </div>
 <nav class="rl-foot"><a href="mailto:ypan@redlinepermit.com?subject=Redline%20Permit%20pilot">Start a pilot</a><a href="/departments/">For departments</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
 <script>
-/* Redline Permit landing: a koi swims across the red pond; its wake reveals a plan sheet. */
+/* Redline Permit landing: a koi swims over a plan-check drawing of California. */
 (() => {
-  const RED = '#b3201c', TEAL = '#4fc3b4', PATCH = '#d93a2e', EYE = '#3a0e0b';
+  const RED = '#b3201c', TEAL = '#4fc3b4', PATCH = '#d93a2e', EYE = '#3a0e0b', INK = '255,255,255';
   const cv = document.getElementById('rl-koi'), ctx = cv.getContext('2d');
-  const N = 16, CYCLE = 18, FADE = 1.6;
-  let W, H, DPR, L, seg, bx, by, bw, bh, plan, rev, rctx;
-  let pts = [], ang = 0, target = null, grid, wake = [], sparkles = [];
-  let cycleStart = 0, last = 0, external = null;
+  const N = 16, CYCLE = 22, FADE = 1.8;
+  let W, H, DPR, L, seg, S = 1, ox = 0, oy = 0, MAP = null, base, rev, rctx;
+  let pts = [], ang = 0, target = null, wake = [], sparkles = [], visits = 0;
+  let cycleStart = 0, last = 0, hoverMon = false;
+  let GEO = null, view = 'ca', cam = null, usA = 0, usT = {s: 1, x: 0, y: 0};
+  const GUIDES = [{"s": "monrovia", "n": "Monrovia", "f": "City of Monrovia", "r": "la", "w": "sgv", "a": ["91016"], "i": "Email", "p": 1, "xy": [346.21, 546.4]}, {"s": "la-county", "n": "LA County", "f": "Los Angeles County, unincorporated areas", "r": "la", "w": "cty", "a": ["altadena", "91001", "rowland heights", "hacienda heights", "la crescenta", "montrose", "east los angeles", "marina del rey", "ladera heights", "view park", "topanga", "stevenson ranch", "castaic", "quartz hill", "acton", "south san gabriel", "east pasadena", "unincorporated", "los angeles county", "epic-la", "drp", "91748", "91745", "90022", "90292", "lennox", "willowbrook", "florence", "avocado heights", "valinda"], "i": "EPIC-LA", "p": 1, "xy": [334.42, 527.84]}, {"s": "los-angeles", "n": "Los Angeles", "f": "City of Los Angeles", "r": "la", "w": "lag", "a": ["la city", "city of la", "hollywood", "van nuys", "venice", "san pedro", "encino", "studio city", "north hollywood", "eagle rock", "highland park", "boyle heights", "westwood", "brentwood", "pacific palisades", "sherman oaks", "granada hills", "silver lake", "echo park", "koreatown", "wilmington", "woodland hills", "northridge", "reseda", "chatsworth", "sylmar", "sun valley", "tarzana", "canoga park", "playa del rey", "westchester", "mar vista", "sunland", "tujunga", "north hills", "los feliz", "downtown la", "ladbs", "angeleno", "eplanla", "90026", "90028", "90042", "90064", "91401", "91601", "91344", "91303", "90057"], "i": "ePlanLA", "p": 1, "xy": [326.32, 553.56]}, {"s": "pasadena", "n": "Pasadena", "f": "City of Pasadena", "r": "la", "w": "sgv", "a": ["91101", "91103", "91104", "91105", "91106", "91107"], "i": "Citizen Self Service portal", "p": 1, "xy": [337.98, 546.57]}, {"s": "arcadia", "n": "Arcadia", "f": "City of Arcadia", "r": "la", "w": "sgv", "a": ["91006", "91007"], "i": "EDGE portal, or a flash drive at the counter", "p": 1, "xy": [343.96, 548.39]}, {"s": "culver-city", "n": "Culver City", "f": "City of Culver City", "r": "la", "w": "lag", "a": ["90230", "90232"], "i": "Permit Portal, or paper at the counter", "p": 1, "xy": [323.68, 556.72]}, {"s": "glendale", "n": "Glendale", "f": "City of Glendale", "r": "la", "w": "lag", "a": ["91201", "91202", "91203", "91204", "91205", "91206", "91207", "91208"], "i": "GlendalePermits portal", "p": 1, "xy": [331.63, 546.83]}, {"s": "long-beach", "n": "Long Beach", "f": "City of Long Beach", "r": "la", "w": "sbl", "a": ["90802", "90803", "90804", "90805", "90806", "90807", "90808", "90810", "90813", "90814", "90815"], "i": "USB drive, by appointment", "p": 1, "xy": [336.97, 571.33]}, {"s": "san-diego", "n": "San Diego", "f": "City of San Diego", "r": "ca", "w": "sd", "a": ["la jolla", "north park", "hillcrest", "pacific beach", "ocean beach", "mission valley", "point loma", "92101", "92103", "92104", "92105", "92109", "92116", "dsd"], "i": "DSD online portal", "p": 1, "xy": [397.17, 643.74]}, {"s": "san-francisco", "n": "San Francisco", "f": "City and County of San Francisco", "r": "ca", "w": "bay", "a": ["sf", "mission district", "sunset", "richmond district", "dbi", "94103", "94110", "94114", "94117", "94122"], "i": "Project Application by email, then the DBI portal", "p": 1, "xy": [99.92, 295.37]}], AREAS = [{"k":"sgv","n":"San Gabriel Valley","m":"SGV","v":"la"},{"k":"lag","n":"Los Angeles & Glendale","m":"LA & Glendale","v":"la"},{"k":"sbl","n":"Long Beach & South Bay","m":"Long Beach","v":"la"},{"k":"cty","n":"Unincorporated LA County","m":"LA County","v":"la","half":24},{"k":"sd","n":"San Diego","m":"San Diego","v":"ca","half":20},{"k":"bay","n":"Bay Area","m":"Bay Area","v":"ca","half":26}].filter(a => { a.g = GUIDES.filter(g => g.w === a.k); a.xy = [0, 1].map(i => a.g.reduce((s, g) => s + g.xy[i], 0) / a.g.length); return a.g.length; });
+  let area = null, stateReq = null;
+  const RM = matchMedia('(prefers-reduced-motion: reduce)');
+  const CITY = [   // leader direction (dx, dy in px) and the delta number on the sheet
+    {key: 'mon', name: 'MONROVIA', sub: '34.14\u00b0 N  118.00\u00b0 W', d: [1, -1], dm: [-0.35, -1], n: 1, on: 0, hot: 0},
+    {key: 'la',  name: 'LOS ANGELES', sub: '34.05\u00b0 N  118.24\u00b0 W', d: [-1, 0.75], dm: [-1, 0.75], n: 2, on: 0, hot: 0}
+  ];
 
-  function mk() {
-    const c = document.createElement('canvas');
-    c.width = W * DPR; c.height = H * DPR;
-    const g = c.getContext('2d'); g.setTransform(DPR, 0, 0, DPR, 0, 0);
-    return c;
+  GUIDES.forEach(g => { if (g.s !== 'monrovia' && g.s !== 'los-angeles') CITY.push({key: g.s, name: g.n.toUpperCase(), xy: g.xy, r: g.r, on: 0, hot: 0, quiet: true}); });
+  CITY[0].slug = 'monrovia'; CITY[1].slug = 'los-angeles';
+  const place = () => CITY.forEach(c => { const p = c.xy || GUIDES.find(g => g.s === c.slug).xy; c.x = X(p[0]); c.y = Y(p[1]); });
+
+  /* where each view sits on the screen */
+  function box() { const mob = W < 640, f = document.querySelector('.rl-find').getBoundingClientRect(), t = f.bottom + (mob ? 16 : 34);
+    if (mob) return {l: 14, r: W - 14, t, b: document.querySelector('.rl-copy').getBoundingClientRect().top - 16, mob};
+    return {l: Math.min(440, W * 0.42), r: W - 40, t, b: H - 70, mob}; }
+  function fit(v) {
+    const mob = W < 640, b = box();
+    if (area || v === 'la') { let x0 = 317, x1 = 352, y0 = 522, y1 = 577; const r = b.r - (mob ? 118 : 250);
+      if (area) { const xs = area.g.map(g => g.xy[0]), ys = area.g.map(g => g.xy[1]), m = area.half || 7, mx = (Math.min(...xs) + Math.max(...xs)) / 2, my = (Math.min(...ys) + Math.max(...ys)) / 2, hx = Math.max(m, (Math.max(...xs) - mx) * 1.25 + 1), hy = Math.max(m, (Math.max(...ys) - my) * 1.25 + 1); x0 = mx - hx; x1 = mx + hx; y0 = my - hy; y1 = my + hy; }
+      const s = Math.min((r - b.l) / (x1 - x0), (b.b - b.t) / (y1 - y0));
+      return {S: s, ox: (b.l + r) / 2 - s * (x0 + x1) / 2, oy: (b.t + b.b) / 2 - s * (y0 + y1) / 2}; }
+    if (v === 'us') { const u = usFit(), c = [108, 262]; const s = u.s * 0.2703; return {S: s, ox: u.x + c[0] * u.s - MAP.w * s * 0.42, oy: u.y + c[1] * u.s - MAP.h * s * 0.5}; }
+    const s = Math.min(W * (mob ? 0.9 : 0.62) / MAP.w, (b.b - b.t) / MAP.h);
+    return {S: s, ox: (W - MAP.w * s) / 2 + (mob ? 0 : Math.max(W * 0.04, Math.min(W * 0.12, 460 - (W - MAP.w * s) / 2 - 90 * s))), oy: (b.t + b.b - MAP.h * s) / 2};
   }
+  function usFit() { const b = box(), s = Math.min((b.r - b.l) / 850, (b.b - b.t) / 520); return {s, x: (b.l + b.r) / 2 - 485 * s, y: (b.t + b.b) / 2 - 262 * s}; }
+  // a view is Los Angeles, California or United States; an area is one step further in, and only there can you pick a city
+  function go(k, now) {
+    const a = AREAS.find(q => q.k === k), v = a ? a.v : k; area = a || null;
+    try { if (!now) history.replaceState(null, '', '#' + k); } catch (e) {}
+    if (area && area.v !== 'la') needState();
+    if (!MAP) { view = v; segs(); return; }
+    view = v; segs();
+    const from = {S, ox, oy, u: usA}, to = Object.assign(fit(v), {u: v === 'us' ? 1 : 0}); usT = usFit(); pins(false);
+    if (now || RM.matches) { S = to.S; ox = to.ox; oy = to.oy; usA = to.u; settle(); return; }
+    cam = {from, to, t0: performance.now(), d: 950}; if (RM.matches) requestAnimationFrame(frame);
+  }
+  // city lines outside Los Angeles County are a bigger file, so they load the first time someone opens an area there
+  function needState() { if (!stateReq) stateReq = get('/assets/state.json').then(d => { const dec = a => { const o = []; let x = 0, y = 0; for (let i = 0; i < a.length; i += 2) o.push([(x += a[i]) / 100, (y += a[i + 1]) / 100]); return o; };
+    const st = {places: d.places.map(p => ({s: p.s, r: p.r.map(dec)})), outer: d.outer.map(dec), inner: []}; GEO ? GEO.st = st : needState.d = st; if (MAP && !cam) settle(); }).catch(() => { stateReq = null; }); }
+  function camera(ms) {
+    const k = Math.min(1, (ms - cam.t0) / cam.d), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2, a = cam.from, b = cam.to;
+    // scale moves geometrically so a long zoom feels even; the anchor follows it
+    const s = a.S * Math.pow(b.S / a.S, e), q = Math.abs(b.S - a.S) < 1e-6 ? e : (s - a.S) / (b.S - a.S);
+    S = s; ox = a.ox + (b.ox - a.ox) * q; oy = a.oy + (b.oy - a.oy) * q; usA = a.u + (b.u - a.u) * e; place();
+    if (k >= 1) { cam = null; settle(); }
+  }
+  function settle() { place(); base = mk(); rev = mk(); rctx = rev.getContext('2d'); drawSheet(base.getContext('2d'), 0.26); setupMasks(); resetCycle(performance.now() / 1000, false); pins(true); if (RM.matches) requestAnimationFrame(frame); }
+
+  const mk = () => { const c = document.createElement('canvas'); c.width = W * DPR; c.height = H * DPR;
+    c.getContext('2d').setTransform(DPR, 0, 0, DPR, 0, 0); return c; };
+  const X = x => ox + x * S, Y = y => oy + y * S;
 
   function resize() {
     DPR = Math.min(window.devicePixelRatio || 1, 2);
     W = innerWidth; H = innerHeight;
-    cv.width = W * DPR; cv.height = H * DPR;
-    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-    const m = Math.min(W, H);
-    L = Math.max(80, Math.min(m * 0.3, 230)); seg = L / N;
-    // the plan sheet keeps its own proportions (1400 x 1070)
-    const sc = Math.min(W * (W < 640 ? 0.93 : 0.86) / PW, H * (W < 640 ? 0.52 : 0.74) / PH);
-    bw = PW * sc; bh = PH * sc;
-    bx = (W - bw) / 2; by = Math.max(H * 0.06, H * (W < 640 ? 0.36 : 0.44) - bh / 2);
-    plan = mk(); drawPlan(plan.getContext('2d'));
-    rev = mk(); rctx = rev.getContext('2d');
+    cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    const m = Math.min(W, H), mob = W < 640;
+    L = Math.max(70, Math.min(m * 0.24, 190)); seg = L / N;
+    if (MAP) {
+      const f = fit(view); S = f.S; ox = f.ox; oy = f.oy; usT = usFit(); usA = view === 'us' ? 1 : 0; cam = null; place();
+    }
+    base = mk(); rev = mk(); rctx = rev.getContext('2d');
+    if (MAP) { drawSheet(base.getContext('2d'), 0.2); }
     resetCycle(performance.now() / 1000, true);
-    sparkles = Array.from({length: 16}, () => ({
-      x: Math.random() * W, y: Math.random() * H * 0.85,
-      s: 2 + Math.random() * 4, p: Math.random() * 6.28, sp: 0.6 + Math.random() * 1.2,
-      c: Math.random() < 0.3 ? TEAL : '#fff'
-    }));
+    sparkles = Array.from({length: 14}, () => ({ x: Math.random() * W, y: Math.random() * H * 0.85,
+      s: 2 + Math.random() * 4, p: Math.random() * 6.28, sp: 0.6 + Math.random() * 1.2, c: Math.random() < 0.3 ? TEAL : '#fff' }));
   }
 
   function resetCycle(now, newFish) {
     cycleStart = now;
-    rctx.setTransform(1, 0, 0, 1, 0, 0); rctx.clearRect(0, 0, rev.width, rev.height);
-    rctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-    grid = Array.from({length: 6}, () => new Array(8).fill(0));
+    rctx.setTransform(1, 0, 0, 1, 0, 0); rctx.clearRect(0, 0, rev.width, rev.height); rctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    if (MAP) drawSheet(rctx, 0.85, true);
     if (newFish || !pts.length) {
-      const y = by + bh * (0.25 + Math.random() * 0.5);
-      ang = 0;
+      const y = H * (0.3 + Math.random() * 0.3); ang = 0;
       pts = Array.from({length: N + 1}, (_, i) => ({x: -L * 0.2 - i * seg, y}));
     }
     target = null; wake = [];
   }
 
-  /* ---------- the hidden plan sheet: a medical office building, Level 1, fully annotated ---------- */
-  const PLAN_IMG = new Image(), PW = 1400, PH = 1070;
-  PLAN_IMG.onload = () => { if (plan) drawPlan(plan.getContext('2d')); };
-  PLAN_IMG.src = '/assets/plan-l1.png';
-  function drawPlan(g) {
-    g.clearRect(0, 0, W, H);
-    if (!PLAN_IMG.complete || !PLAN_IMG.naturalWidth) return;
-    g.save(); g.globalAlpha = 0.92; g.drawImage(PLAN_IMG, bx, by, bw, bh); g.restore();
-    const S = bw / PW, X = x => bx + x * S, Y = y => by + y * S;
-    // large, readable dimension strings over the sheet's own (grids 1-5 at 36/30/30/24 ft; D-C-B-A at 28/24/28 ft)
-    {
-      const gx = [164, 464, 714, 964, 1164], gy = [192, 425, 625, 858];
-      const fsz = Math.max(8, bw * 0.0135), tk = Math.max(3, bw * 0.006);
-      g.save(); g.strokeStyle = '#F2EDE4'; g.fillStyle = '#F2EDE4'; g.lineWidth = Math.max(0.8, bw * 0.0009);
-      g.font = `600 ${fsz}px Inter,system-ui,sans-serif`; g.textBaseline = 'bottom';
-      const tick = (x, y) => { g.beginPath(); g.moveTo(x - tk, y + tk); g.lineTo(x + tk, y - tk); g.stroke(); };
-      const hdim = (xs, y, labels) => { g.beginPath(); g.moveTo(X(xs[0]) - tk * 2, Y(y)); g.lineTo(X(xs[xs.length - 1]) + tk * 2, Y(y)); g.stroke();
-        xs.forEach(x => { tick(X(x), Y(y)); g.beginPath(); g.moveTo(X(x), Y(y) + tk * 1.6); g.lineTo(X(x), Y(y) - tk * 1.6); g.stroke(); });
-        g.textAlign = 'center'; labels.forEach((s, i) => g.fillText(s, (X(xs[i]) + X(xs[i + 1])) / 2, Y(y) - tk * 0.9)); };
-      const vdim = (ys, x, labels) => { g.beginPath(); g.moveTo(X(x), Y(ys[0]) - tk * 2); g.lineTo(X(x), Y(ys[ys.length - 1]) + tk * 2); g.stroke();
-        ys.forEach(y => { tick(X(x), Y(y)); g.beginPath(); g.moveTo(X(x) - tk * 1.6, Y(y)); g.lineTo(X(x) + tk * 1.6, Y(y)); g.stroke(); });
-        labels.forEach((s, i) => { g.save(); g.translate(X(x) - tk * 0.9, (Y(ys[i]) + Y(ys[i + 1])) / 2); g.rotate(-Math.PI / 2); g.textAlign = 'center'; g.fillText(s, 0, 0); g.restore(); }); };
-      hdim(gx, 62, ["36'-0\"", "30'-0\"", "30'-0\"", "24'-0\""]);
-      hdim([gx[0], gx[4]], 18, ["120'-0\""]);
-      vdim(gy, 1330, ["28'-0\"", "24'-0\"", "28'-0\""]);
-      vdim([gy[0], gy[3]], 1385, ["80'-0\""]);
-      g.restore();
+  /* ---------- the sheet: California as a plan-check drawing ---------- */
+  function line(g, l) { g.beginPath(); l.forEach((p, i) => i ? g.lineTo(X(p[0]), Y(p[1])) : g.moveTo(X(p[0]), Y(p[1]))); }
+  function drawUS(g, a, full) {
+    const l = r => { g.beginPath(); r.forEach((p, i) => { const x = usT.x + p[0] * usT.s, y = usT.y + p[1] * usT.s; i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.stroke(); };
+    g.save(); g.lineJoin = 'round'; g.strokeStyle = `rgba(${INK},${a * 0.5})`; g.lineWidth = 0.7; GEO.us.ins.forEach(l);
+    g.strokeStyle = `rgba(${INK},${a})`; g.lineWidth = full ? 1.5 : 1.1; GEO.us.nat.forEach(l);
+    g.strokeStyle = TEAL; g.globalAlpha = Math.min(1, a * 2.2); g.lineWidth = 1.6; GEO.us.cal.forEach(l); g.restore();
+  }
+  function drawSheet(g, a, full) {
+    if (usA > 0 && GEO) { g.save(); drawUS(g, a * usA, full); g.restore(); if (usA >= 1) return; a *= 1 - usA; }
+    // graticule (2 degrees), counties, then the state line
+    g.save(); g.lineJoin = g.lineCap = 'round';
+    g.strokeStyle = `rgba(${INK},${a * 0.45})`; g.lineWidth = 0.6;
+    const D = GEO && S > 3 && (area && area.v !== 'la' ? GEO.st : GEO.so), fine = !!D;   // close in, switch to the finer linework
+    if (fine) {
+      // every city limit is a different front counter; the ones with a guide read stronger
+      D.places.forEach(p => { g.beginPath(); p.r.forEach(l => l.forEach((q, i) => i ? g.lineTo(X(q[0]), Y(q[1])) : g.moveTo(X(q[0]), Y(q[1]))));
+        if (p.s) { g.fillStyle = `rgba(${INK},${full ? 0.1 : 0.06})`; g.fill('evenodd'); }
+        g.strokeStyle = `rgba(${INK},${a * (p.s ? 1.5 : 0.55)})`; g.lineWidth = p.s ? 1 : 0.6; g.stroke(); });
+      g.strokeStyle = `rgba(${INK},${a * 0.6})`; g.lineWidth = 1; D.inner.forEach(l => { line(g, l); g.stroke(); }); }
+    else MAP.counties.forEach(l => { line(g, l); g.stroke(); });
+    g.strokeStyle = `rgba(${INK},${a})`; g.lineWidth = full ? 1.6 : 1.2;
+    if (fine) D.outer.forEach(l => { line(g, l); g.stroke(); });
+    else MAP.state.forEach(r => { line(g, r); g.closePath(); g.stroke(); });
+    // city points: a small crosshair, like a survey point
+    CITY.forEach(c => { if (S < 3) return; g.strokeStyle = `rgba(${INK},${a})`; g.lineWidth = 0.8; const r = 3.5;
+      g.beginPath(); g.moveTo(c.x - r * 1.8, c.y); g.lineTo(c.x + r * 1.8, c.y); g.moveTo(c.x, c.y - r * 1.8); g.lineTo(c.x, c.y + r * 1.8); g.stroke();
+      g.beginPath(); g.arc(c.x, c.y, r, 0, 7); g.stroke(); });
+    g.restore();
+  }
+
+  /* north arrow, graphic scale (real miles at this zoom) and the sheet tag */
+  function drawTitleBits(t) {
+    const mob = W < 640, a = 0.62;
+    ctx.save(); ctx.strokeStyle = ctx.fillStyle = `rgba(${INK},${a})`; ctx.lineWidth = 1;
+    ctx.font = '500 10px Inter,system-ui,sans-serif'; ctx.textBaseline = 'middle';
+    if (view !== 'ca' || area || cam) { ctx.restore(); return; }
+    const right = X(MAP.w), top = Y(0);
+    // north arrow
+    const nx = mob ? W - 34 : right + 8, ny = mob ? box().t + 34 : top + 34, r = 12;
+    ctx.beginPath(); ctx.arc(nx, ny, r, 0, 7); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(nx, ny - r - 6); ctx.lineTo(nx + 5, ny + 4); ctx.lineTo(nx, ny + 1); ctx.closePath(); ctx.fill();
+    ctx.textAlign = 'center'; ctx.fillText('N', nx, ny - r - 13);
+    // graphic scale: 0 - 50 - 100 mi
+    if (!mob) {
+      const sx = X(MAP.w * 0.62), sy = Y(MAP.h) + 24, u = 50 * S;
+      ctx.textAlign = 'center';
+      [0, 1, 2].forEach(i => { ctx.beginPath(); ctx.moveTo(sx + i * u, sy - 4); ctx.lineTo(sx + i * u, sy + 4); ctx.stroke(); ctx.fillText(String(i * 50), sx + i * u, sy + 12); });
+      ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx + 2 * u, sy); ctx.stroke(); ctx.fillRect(sx, sy - 2, u, 2);
+      ctx.textAlign = 'left'; ctx.fillText('MILES', sx + 2 * u + 8, sy + 1);
+      // sheet tag
+      ctx.textAlign = 'left'; ctx.fillStyle = `rgba(${INK},0.5)`;
+      ctx.fillText('RP-001   CALIFORNIA   PLAN CHECK JURISDICTIONS', X(0), Y(0) - 14);
+      ctx.fillRect(X(0), Y(0) - 6, 24, 1);
     }
-    // a teal revision cloud on Urgent Care Waiting (room 121), like a plan-check comment
-    const c = [X(476), Y(644), X(626), Y(844)], bump = Math.max(3, bw * 0.006);
-    g.strokeStyle = TEAL; g.fillStyle = TEAL; g.lineWidth = Math.max(1.2, bw * 0.0018);
-    g.beginPath(); g.moveTo(c[0], c[1]);
-    const edge = (x1, y1, x2, y2, nx, ny) => { const n = Math.max(2, Math.round(Math.hypot(x2 - x1, y2 - y1) / (bump * 2)));
-      for (let i = 0; i < n; i++) { const ax = x1 + (x2 - x1) * (i + 1) / n, ay = y1 + (y2 - y1) * (i + 1) / n, mx = x1 + (x2 - x1) * (i + .5) / n, my = y1 + (y2 - y1) * (i + .5) / n;
-        g.quadraticCurveTo(mx + nx * bump * 1.6, my + ny * bump * 1.6, ax, ay); } };
-    edge(c[0], c[1], c[2], c[1], 0, -1); edge(c[2], c[1], c[2], c[3], 1, 0); edge(c[2], c[3], c[0], c[3], 0, 1); edge(c[0], c[3], c[0], c[1], -1, 0); g.stroke();
-    const tx = c[2] + bump * 2.6, ty = c[1] - bump * 0.4, ts = Math.max(8, bw * 0.012);
-    g.beginPath(); g.moveTo(tx, ty - ts * .6); g.lineTo(tx + ts * .6, ty + ts * .45); g.lineTo(tx - ts * .6, ty + ts * .45); g.closePath(); g.stroke();
-    g.font = `600 ${ts * .8}px system-ui,sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('1', tx, ty + ts * .12);
+    ctx.restore();
   }
+
+  function drawLACounty(e) {
+    if (view === 'la') e = 1;
+    if (e < 0.01 || usA > 0.5) return;
+    ctx.save(); ctx.strokeStyle = `rgba(79,195,180,${0.55 * e})`; ctx.lineWidth = 1; ctx.setLineDash([4, 3]);
+    (GEO && S > 3 ? GEO.so.lac : MAP.laco).forEach(r => { line(ctx, r); ctx.closePath(); ctx.stroke(); }); ctx.restore();
+  }
+
   /* ---------- the koi ---------- */
-  function cellOf(x, y) {
-    const cx = Math.floor((x - bx) / bw * 8), cy = Math.floor((y - by) / bh * 6);
-    return (cx >= 0 && cx < 8 && cy >= 0 && cy < 6) ? [cx, cy] : null;
-  }
   function pickTarget() {
-    if (Math.random() < 0.3) return {x: W * (0.08 + Math.random() * 0.84), y: H * (0.1 + Math.random() * 0.7)};
-    let best = null, bestScore = Infinity;
-    for (let k = 0; k < 10; k++) {
-      const cx = Math.floor(Math.random() * 8), cy = Math.floor(Math.random() * 6);
-      const x = bx + (cx + 0.5) / 8 * bw, y = by + (cy + 0.5) / 6 * bh;
-      const d = Math.hypot(x - pts[0].x, y - pts[0].y);
-      const score = grid[cy][cx] * 1000 + (d < L * 0.8 ? 500 : 0) + Math.random() * 50;
-      if (score < bestScore) { bestScore = score; best = {x, y}; }
+    if (!MAP) return {x: W * (0.1 + Math.random() * 0.8), y: H * (0.15 + Math.random() * 0.7)};
+    visits++;
+    if (area || view === 'la') { const set = CITY.filter(c => (!target || target.city !== c) && (area ? area.g : GUIDES.filter(g => g.r === 'la')).some(g => g.s === (c.slug || c.key))), c = set[Math.floor(Math.random() * set.length)];
+      if (!c || Math.random() < .3) { const b = box(); return {x: b.l + Math.random() * (b.r - b.l), y: b.t + Math.random() * (b.b - b.t)}; }
+      return {x: c.x + (Math.random() - .5) * 60, y: c.y + (Math.random() - .5) * 60, city: c}; }
+    if (view === 'us') { const b = box(); return {x: b.l + Math.random() * (b.r - b.l), y: b.t + Math.random() * (b.b - b.t)}; }
+    // every other leg passes through Southern California so both cities get marked up often
+    if (visits % 3 === 0) { const c = CITY[(visits / 3) % 2]; return {x: c.x, y: c.y, city: c}; }
+    // otherwise somewhere inland, away from where the fish is now, so it crosses the whole sheet
+    const s = MAP.state.reduce((m, r) => r.length > m.length ? r : m); let best = null, bd = -1;
+    for (let k = 0; k < 6; k++) {
+      const p = s[Math.floor(Math.random() * s.length)], cx = MAP.w * 0.45, cy = MAP.h * 0.5, f = 0.3 + Math.random() * 0.45;
+      const q = {x: X(cx + (p[0] - cx) * f), y: Y(cy + (p[1] - cy) * f)}, d = Math.hypot(q.x - pts[0].x, q.y - pts[0].y);
+      if (d > bd) { bd = d; best = q; }
     }
     return best;
   }
-
   function step(dt, time) {
-    if (!target || Math.hypot(target.x - pts[0].x, target.y - pts[0].y) < L * 0.45) target = pickTarget();
+    if (!target || time - target.t > 7 || Math.hypot(target.x - pts[0].x, target.y - pts[0].y) < L * 0.65) { target = pickTarget(); target.t = time; }
     let want = Math.atan2(target.y - pts[0].y, target.x - pts[0].x), diff = want - ang;
     diff = Math.atan2(Math.sin(diff), Math.cos(diff));
-    const turn = 2.0 * dt;
-    ang += Math.max(-turn, Math.min(turn, diff)) + Math.sin(time * 6.5) * 0.6 * dt;
-    const speed = L * (1.15 + 0.25 * Math.sin(time * 0.7));
-    const prev = {x: pts[0].x, y: pts[0].y};
+    ang += Math.max(-2.2 * dt, Math.min(2.2 * dt, diff)) + Math.sin(time * 6.5) * 0.6 * dt;
+    const speed = L * (1.1 + 0.25 * Math.sin(time * 0.7));
     pts[0].x += Math.cos(ang) * speed * dt; pts[0].y += Math.sin(ang) * speed * dt;
     for (let i = 1; i <= N; i++) {
       const a = pts[i - 1], b = pts[i], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
       if (d > seg) { b.x = a.x + dx / d * seg; b.y = a.y + dy / d * seg; }
     }
-    // reveal the plan under the fish's body
-    const k = Math.floor(N * 0.3), src = pts[k], rr = L * 0.27;
-    const cell = cellOf(src.x, src.y); if (cell) grid[cell[1]][cell[0]] += dt;
-    rctx.save(); rctx.beginPath(); rctx.arc(src.x, src.y, rr, 0, 7); rctx.clip();
-    rctx.drawImage(plan, 0, 0, W, H); rctx.restore();
-    wake.push({x: pts[N >> 1].x, y: pts[N >> 1].y, t: time});
+    const src = pts[Math.floor(N * 0.3)];
+    // cities wake up when the koi's head passes over them, and stay marked for a few seconds
+    CITY.forEach(c => {
+      if (c.x === undefined) return;
+      if (Math.hypot(pts[0].x - c.x, pts[0].y - c.y) < L * (area || view === 'la' ? 0.4 : 0.7)) c.hot = area || view === 'la' ? 2.5 : 5;
+      c.hot = Math.max(0, c.hot - dt);
+      const want = (c.hot > 0 || (c.key === 'mon' && hoverMon) || c.hov) ? 1 : 0;
+      c.on += (want - c.on) * Math.min(1, dt * (want ? 3 : 1.6));
+    });
+    wake.push({x: pts[N >> 1].x, y: pts[N >> 1].y, t: time, rx: src.x, ry: src.y});
     while (wake.length && time - wake[0].t > 2.6) wake.shift();
-    return prev;
   }
 
   function bodyGeom(time) {
@@ -258,23 +374,37 @@
   }
 
   /* ---------- frame ---------- */
+  const reveal = mk2 => mk2;
+  let trail;
   function frame(ms) {
     const now = ms / 1000, dt = Math.min(0.05, now - (last || now)); last = now;
     let phase = now - cycleStart;
     if (phase > CYCLE) { resetCycle(now, false); phase = 0; }
+    if (cam) camera(ms);
     step(dt, now);
 
-    // pond
     ctx.fillStyle = RED; ctx.fillRect(0, 0, W, H);
     const vg = ctx.createRadialGradient(W / 2, H * 0.45, Math.min(W, H) * 0.2, W / 2, H * 0.45, Math.max(W, H) * 0.75);
     vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(60,0,0,0.28)');
     ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
 
-    // only what the koi has swum over is revealed; the rest stays plain red
-    const fade = phase > CYCLE - FADE ? Math.max(0, (CYCLE - phase) / FADE) : 1;
-    ctx.globalAlpha = fade; ctx.drawImage(rev, 0, 0, W, H); ctx.globalAlpha = 1;
+    if (MAP) {
+      // the drawing is always there, faint; where the koi has swum it reads at full weight
+      if (cam) drawSheet(ctx, 0.4); else ctx.drawImage(base, 0, 0, W, H);
+      const src = pts[Math.floor(N * 0.3)], rr = L * 0.42;
+      const fade = phase > CYCLE - FADE ? Math.max(0, (CYCLE - phase) / FADE) : 1;
+      if (fade > 0 && !cam) {
+        tctx.save(); tctx.globalCompositeOperation = 'source-over'; tctx.fillStyle = '#000';
+        tctx.beginPath(); tctx.arc(src.x, src.y, rr, 0, 7); tctx.fill(); tctx.restore();
+        mctx.setTransform(1, 0, 0, 1, 0, 0); mctx.clearRect(0, 0, mask.width, mask.height); mctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        mctx.drawImage(rev, 0, 0, W, H); mctx.globalCompositeOperation = 'destination-in'; mctx.drawImage(tmask, 0, 0, W, H); mctx.globalCompositeOperation = 'source-over';
+        ctx.globalAlpha = fade; ctx.drawImage(mask, 0, 0, W, H); ctx.globalAlpha = 1;
+      }
+      if (phase < dt * 2) { tctx.setTransform(1, 0, 0, 1, 0, 0); tctx.clearRect(0, 0, tmask.width, tmask.height); tctx.setTransform(DPR, 0, 0, DPR, 0, 0); }
+      drawLACounty(0);
+      drawTitleBits(now);
+    }
 
-    // white line wake
     ctx.lineCap = 'round'; ctx.lineWidth = 1.4;
     for (let i = 1; i < wake.length; i++) {
       const a = wake[i - 1], b = wake[i];
@@ -284,7 +414,6 @@
 
     drawKoi(now);
 
-    // small sparkles
     sparkles.forEach(s => {
       const a = Math.max(0, Math.sin(now * s.sp + s.p)); if (a < 0.05) return;
       const r = s.s * a; ctx.fillStyle = s.c; ctx.globalAlpha = a * 0.9;
@@ -292,12 +421,78 @@
       ctx.quadraticCurveTo(s.x, s.y, s.x, s.y + r); ctx.quadraticCurveTo(s.x, s.y, s.x - r, s.y);
       ctx.quadraticCurveTo(s.x, s.y, s.x, s.y - r); ctx.fill(); ctx.globalAlpha = 1;
     });
-
-    requestAnimationFrame(frame);
+    if (!RM.matches || cam) requestAnimationFrame(frame);
   }
 
-  addEventListener('resize', resize);
-  resize();
+  let tmask, tctx, mask, mctx;
+  function setupMasks() { tmask = mk(); tctx = tmask.getContext('2d'); mask = mk(); mctx = mask.getContext('2d'); trail = []; }
+  function all() { resize(); setupMasks(); pins(!!MAP); segs(); }
+
+  /* ---------- names on the map: real links, joined to their points by leaders ---------- */
+  const pinBox = document.getElementById('rl-pins');
+  const back = document.getElementById('rl-back');
+  function segs() { const d = document.body; d.dataset.view = view; area ? d.dataset.area = area.k : delete d.dataset.area; back.hidden = !area; if (area) { back.firstChild.textContent = area.n; back.setAttribute('aria-label', 'Close ' + area.n); }
+    document.querySelectorAll('.rl-seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view)); }
+  back.onclick = () => go(area ? area.v : view);
+  addEventListener('keydown', e => { if (e.key === 'Escape' && area && res.hidden) go(area.v); });
+  function pins(show) {
+    pinBox.style.opacity = show ? 1 : 0; pinBox.style.visibility = show ? '' : 'hidden'; if (!show || !MAP) return;
+    const b = box(), mob = b.mob, out = [], CAP = Math.max(3, Math.min(mob ? 9 : 12, Math.floor((b.b - b.t) / (mob ? 40 : 46)))), col = area || view === 'la'; let items;
+    const chip = a => ({x: X(a.xy[0]), y: Y(a.xy[1]), t: mob ? a.m : a.n, n: a.g.length, v: a.k, side: 'l', hq: 1});
+    if (area) items = area.g.slice().sort((p, q) => q.p - p.p).slice(0, CAP).map(g => ({g, x: X(g.xy[0]), y: Y(g.xy[1]), t: g.n, side: 'r'}));   // past the cap, a city is a dot you can still tap
+    else if (view === 'la') items = AREAS.filter(a => a.v === 'la').map(chip);
+    else if (view === 'us') items = [{x: usT.x + 134 * usT.s, y: usT.y + 246 * usT.s, t: 'California', n: GUIDES.length, v: 'ca', side: mob ? 'd' : 'r', hq: 1}];
+    else items = [{x: X(336), y: Y(550), t: 'Los Angeles', n: GUIDES.filter(g => g.r === 'la').length, v: 'la', side: 'r', hq: 1}].concat(AREAS.filter(a => a.v === 'ca').map(chip));
+    pinBox.innerHTML = '<svg aria-hidden="true"></svg>'; const svg = pinBox.firstChild, lines = [];
+    if (area) area.g.filter(g => !items.some(i => i.g === g)).forEach(g => { const a = document.createElement('a'), s = document.createElement('span'); a.className = 'rl-spot'; a.href = '/permits/' + g.s + '/'; a.setAttribute('aria-label', g.n + ' permit guide'); s.textContent = g.n; a.append(s); a.style.left = X(g.xy[0]) + 'px'; a.style.top = Y(g.xy[1]) + 'px'; pinBox.append(a); out.push(`<circle cx="${X(g.xy[0])}" cy="${Y(g.xy[1])}" r="3"/>`); });
+    items.sort((p, q) => p.y - q.y);
+    const gap = mob ? 40 : 46, ys = items.map(it => it.y);   // each name sits level with its point, and moves only as far as it must
+    if (col) { ys.forEach((y, i) => ys[i] = Math.max(y, i ? ys[i - 1] + gap : b.t + 18)); for (let i = ys.length - 1; i >= 0; i--) ys[i] = Math.min(ys[i], i === ys.length - 1 ? b.b - 18 : ys[i + 1] - gap); }
+    if (col) { // swap neighbours until no two leaders cross
+      const xr = b.r - (mob ? 104 : 264), cross = (p, yp, q, yq) => { const o = (a, c, d) => Math.sign((c[0] - a[0]) * (d[1] - a[1]) - (c[1] - a[1]) * (d[0] - a[0])), A = [p.x, p.y], B = [xr, yp], C = [q.x, q.y], D = [xr, yq]; return o(A, B, C) !== o(A, B, D) && o(C, D, A) !== o(C, D, B); };
+      for (let k = 0, moved = true; moved && k < 40; k++) { moved = false; for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) if (cross(items[i], ys[i], items[j], ys[j])) { [items[i], items[j]] = [items[j], items[i]]; moved = true; } }
+    }
+    items.forEach((it, i) => {
+      const e = document.createElement(it.v ? 'button' : 'a'); e.className = 'rl-pin'; e.textContent = it.t;
+      if (it.n) { const s = document.createElement('small'); s.textContent = it.n; e.prepend(s); e.classList.add('ar'); e.setAttribute('aria-label', it.t + ', ' + it.n + (it.n > 1 ? ' guides' : ' guide')); }
+      const dot = document.createElement('button'); dot.type = 'button'; dot.className = 'rl-spot'; dot.tabIndex = -1; dot.setAttribute('aria-hidden', 'true'); dot.style.left = it.x + 'px'; dot.style.top = it.y + 'px'; dot.onclick = () => e.click(); pinBox.prepend(dot);
+      if (it.v) { e.type = 'button'; e.onclick = () => go(it.v); } else { e.href = '/permits/' + it.g.s + '/'; const c = CITY.find(c => (c.slug || c.key) === it.g.s); e.onmouseenter = e.onfocus = () => c.hov = true; e.onmouseleave = e.onblur = () => c.hov = false; }
+      pinBox.append(e); const w = e.offsetWidth; let x, y = ys[i];
+      if (col) { const cx = Math.max(...items.map(q => q.x)) + (mob ? 26 : 90); x = Math.min(b.r - w, Math.max(cx, b.r - (mob ? 104 : 250))); if (mob) x = b.r - Math.max(w, 96); }
+      else if (it.side === 'r') x = Math.min(b.r - w, it.x + (mob ? 24 : 92));
+      else if (it.side === 'd') { x = Math.max(10, it.x - 30); y = it.y + 78 > b.b ? it.y - 52 : it.y + 78; }
+      else { x = it.x - w - (mob ? 18 : 40); if (x < 8) { x = 8; y = it.y + 34; } }
+      e.style.left = x + 'px'; e.style.top = y + 'px';
+      const ex = it.side === 'l' ? x + w : x, el = col ? ex - 14 - i * 0 : ex;
+      lines.push(it.side === 'd' ? `M${it.x},${it.y}V${y}` : col ? `M${it.x},${it.y}L${el},${y}H${ex}` : y === it.y ? `M${it.x},${it.y}H${ex}` : `M${it.x},${it.y}L${Math.min(ex, it.x) - 6},${y - 14}`);
+      lines.push(null); out.push(`<circle cx="${it.x}" cy="${it.y}" r="${it.hq ? 6 : 3.5}"${it.hq ? ' class="hq"' : ''}/>`);
+    });
+    svg.innerHTML = lines.filter(Boolean).map(d => `<path d="${d}"/>`).join('') + out.join('');
+  }
+  document.querySelectorAll('.rl-seg button').forEach(b => b.onclick = () => go(b.dataset.v));
+
+  /* ---------- search ---------- */
+  const q = document.getElementById('rl-q'), res = document.getElementById('rl-res'), qx = document.getElementById('rl-x'), form = document.getElementById('rl-form'); let sel = 0;
+  const norm = t => t.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  function find(v) { const t = norm(v); if (!t) return [];
+    return GUIDES.map(g => { const names = [g.n, g.f].map(norm), hit = names.some(n => n.startsWith(t)) ? 3 : names.some(n => (' ' + n).includes(' ' + t)) ? 2 : 0, a = g.a.find(k => norm(k).startsWith(t)); return {g, a: hit ? '' : a, w: hit || (a ? 1 : 0)}; }).filter(r => r.w).sort((p, r) => r.w - p.w).slice(0, 6); }
+  function paint() { const v = q.value, r = find(v); qx.hidden = !v; res.hidden = !norm(v); res.textContent = ''; if (sel >= r.length) sel = 0;
+    r.forEach((h, i) => { const a = document.createElement('a'); a.href = '/permits/' + h.g.s + '/'; if (i === sel) a.className = 'on'; const b = document.createElement('b'), s = document.createElement('span'); b.textContent = h.g.n;
+      s.textContent = h.a ? (/^\d+$/.test(h.a) ? h.a + ' is mostly here. ZIP and city lines differ, so check the address.' : h.a.replace(/(^| )[a-z]/g, m => m.toUpperCase()) + ' goes through ' + h.g.f + '.') : 'Plans go in by: ' + h.g.i; a.append(b, s); res.append(a); });
+    if (!r.length && norm(v)) { const p = document.createElement('p'); p.append('No guide for that place yet. We add more every day. '); const a = document.createElement('a'); a.href = 'mailto:hello@redlinepermit.com?subject=' + encodeURIComponent('City guide request: ' + v.trim()); a.textContent = 'Ask for it'; p.append(a); res.append(p); } }
+  q.oninput = () => { sel = 0; paint(); }; q.onfocus = paint; qx.onclick = () => { q.value = ''; paint(); q.focus(); };
+  q.onkeydown = e => { const n = res.querySelectorAll(':scope>a').length; if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (n) { sel = (sel + (e.key === 'ArrowDown' ? 1 : n - 1)) % n; paint(); } } if (e.key === 'Escape') { res.hidden = true; } };
+  form.onsubmit = e => { e.preventDefault(); const a = res.querySelectorAll(':scope>a')[sel]; if (a) a.click(); };
+  document.addEventListener('pointerdown', e => { if (!form.contains(e.target)) res.hidden = true; });
+
+  const fromHash = () => { const k = location.hash.slice(1); if (/^(la|ca|us)$/.test(k) || AREAS.some(a => a.k === k)) go(k, true); };
+  addEventListener('hashchange', fromHash);
+  addEventListener('resize', all);
+  const get = u => fetch(u).then(r => r.json());
+  fromHash(); segs();
+  Promise.all([get('/assets/ca-map.json'), get('/assets/geo.json')]).then(([m, g]) => { MAP = m; GEO = g; if (needState.d) GEO.st = needState.d; all(); }).catch(() => {});
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (MAP && !cam) pins(true); });
+  all();
   requestAnimationFrame(frame);
 })();
 </script>

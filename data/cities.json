@@ -1,0 +1,2981 @@
+[
+ {
+  "slug": "monrovia",
+  "name": "Monrovia",
+  "full": "City of Monrovia",
+  "region": "la",
+  "area": "sgv",
+  "ll": [
+   34.148,
+   -118.0
+  ],
+  "aka": [
+   "91016"
+  ],
+  "line": "No portal. Everything goes in by email: Planning first, then Building, and Building routes your set to the other departments.",
+  "start": {
+   "l": "Email Planning",
+   "u": "mailto:planning@monroviaca.gov",
+   "s": "planning@monroviaca.gov"
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "Email",
+   "account": "None needed",
+   "appt": "None listed. Call (626) 932-5565"
+  },
+  "stages": [
+   {
+    "t": "Ask Planning",
+    "who": "Planning Division",
+    "do": [
+     "Email your address and a short description of the project.",
+     "Ask which review it needs and which forms to send."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(626) 932-5565",
+     "em": "planning@monroviaca.gov"
+    },
+    "behind": "A planner checks zoning, setbacks, design review and historic status.",
+    "get": "Which approval you need before Building will look at plans.",
+    "links": [
+     {
+      "l": "Planning page",
+      "u": "https://www.monroviaca.gov/your-government/community-development/planning",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning approval",
+    "who": "Planning Division",
+    "do": [
+     "Send the plans, elevations, materials and forms Planning asked for.",
+     "Revise until Planning approves the design."
+    ],
+    "you": {
+     "l": "The planner on your project",
+     "ph": "(626) 932-5565",
+     "em": "planning@monroviaca.gov"
+    },
+    "behind": "Bigger projects can go to the Development Review Committee or the Planning Commission.",
+    "get": "Planning approval, and the go-ahead to submit to Building.",
+    "links": [
+     {
+      "l": "Projects under review",
+      "u": "https://www.monroviaca.gov/projectsunderreview",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building Division",
+    "do": [
+     "Email the full plan set, calculations and permit application to Building.",
+     "Pay the plan check fee when they send it."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(626) 932-5581",
+     "em": "building@monroviaca.gov"
+    },
+    "behind": "A permit technician logs the project and gives it a PMT number. Use that number in every email.",
+    "get": "A PMT number and a review under way.",
+    "links": [
+     {
+      "l": "Building page",
+      "u": "https://www.monroviaca.gov/building",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "Building sends it out",
+    "do": [
+     "Wait for comments. Building is your one contact while the others review."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(626) 932-5581",
+     "em": "building@monroviaca.gov"
+    },
+    "behind": "Four reviews run on the same set. You only hear from Building, so ask which ones are still open.",
+    "get": "Correction lists, often one per department.",
+    "links": [],
+    "time": "About 2 weeks a round",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire",
+     "Public Works"
+    ],
+    "tip": "The two-week figure is what applicants have been told by email, not a published City deadline."
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then everyone again",
+    "do": [
+     "Answer every comment from every department in writing.",
+     "Send one complete, coordinated set with the response letter."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(626) 932-5581",
+     "em": "building@monroviaca.gov"
+    },
+    "behind": "The set goes back to each department that had comments.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "A resubmittal that answers one department and skips another can come back as incomplete."
+   },
+   {
+    "t": "Water and street permits",
+    "who": "Public Works",
+    "do": [
+     "Ask early if your water meter or service line has to be upsized.",
+     "Email signed applications to Public Works. The counter is by appointment only."
+    ],
+    "you": {
+     "l": "Public Works permits",
+     "ph": "(626) 932-5575",
+     "em": "pwpermits@monroviaca.gov"
+    },
+    "behind": "Engineering reviews meters, sewer, driveways and work in the street.",
+    "get": "A separate Public Works permit.",
+    "links": [
+     {
+      "l": "Public Works permits",
+      "u": "https://www.monroviaca.gov/your-government/public-works/applications-permits",
+      "n": ""
+     }
+    ],
+    "time": "Up to 2 weeks",
+    "cond": "If you touch water, sewer or the street",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Building Division",
+    "do": [
+     "Pay the permit fees and collect the approved set.",
+     "ADUs: ask Building to start the new address."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(626) 932-5581",
+     "em": "building@monroviaca.gov"
+    },
+    "behind": "Building confirms every department has signed off.",
+    "get": "Your building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "A new ADU address has been assigned after the permit is issued, not before."
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Division",
+    "do": [
+     "Call or email Building to book each inspection."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(626) 932-5581",
+     "em": "building@monroviaca.gov"
+    },
+    "behind": "The inspector checks the work against the approved set.",
+    "get": "Final sign-off.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Sheri Bermejo",
+    "t": "Director of Community Development",
+    "ph": "(626) 932-5539",
+    "em": "sbermejo@monroviaca.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "John Mayer",
+    "t": "Planning Division Manager",
+    "ph": "(626) 932-5587",
+    "em": ""
+   },
+   {
+    "g": "Planning",
+    "n": "Jennifer Driver",
+    "t": "Senior Planner",
+    "ph": "(626) 932-5542",
+    "em": ""
+   },
+   {
+    "g": "Planning",
+    "n": "Austin Arnold",
+    "t": "Assistant Planner",
+    "ph": "(626) 932-5534",
+    "em": ""
+   },
+   {
+    "g": "Building",
+    "n": "Greg Boyajian",
+    "t": "Building and Safety Division Manager",
+    "ph": "(626) 932-5532",
+    "em": ""
+   },
+   {
+    "g": "Building",
+    "n": "Logan Del Grosso",
+    "t": "Development Services Technician",
+    "ph": "(626) 932-5569",
+    "em": ""
+   }
+  ],
+  "office": "415 S. Ivy Avenue, Monrovia, CA 91016",
+  "links": [
+   {
+    "l": "Staff directory",
+    "u": "https://www.monroviaca.gov/your-government/staff-directory",
+    "n": "Every name and number"
+   },
+   {
+    "l": "Community Development",
+    "u": "https://www.monroviaca.gov/your-government/community-development",
+    "n": "Planning and Building"
+   },
+   {
+    "l": "Pre-approved ADU plans",
+    "u": "https://www.monroviaca.gov/your-government/community-development/planning/accessory-dwelling-units/pre-approved-adu-plan-program",
+    "n": "City-reviewed ADU plans"
+   }
+  ],
+  "extra": {
+   "l": "See Monrovia on Redline",
+   "u": "/monrovia/"
+  },
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.monroviaca.gov/your-government/community-development",
+   "https://www.monroviaca.gov/your-government/staff-directory",
+   "https://www.monroviaca.gov/your-government/public-works/applications-permits"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "la-county",
+  "name": "LA County",
+  "full": "Los Angeles County, unincorporated areas",
+  "region": "la",
+  "area": "cty",
+  "ll": [
+   34.42,
+   -118.2
+  ],
+  "aka": [
+   "altadena",
+   "91001",
+   "rowland heights",
+   "hacienda heights",
+   "la crescenta",
+   "montrose",
+   "east los angeles",
+   "marina del rey",
+   "ladera heights",
+   "view park",
+   "topanga",
+   "stevenson ranch",
+   "castaic",
+   "quartz hill",
+   "acton",
+   "south san gabriel",
+   "east pasadena",
+   "unincorporated",
+   "los angeles county",
+   "epic-la",
+   "drp",
+   "91748",
+   "91745",
+   "90022",
+   "90292",
+   "lennox",
+   "willowbrook",
+   "florence",
+   "avocado heights",
+   "valinda"
+  ],
+  "line": "One portal, EPIC-LA, but two departments and two applications: Regional Planning first, then Building and Safety. This is for land outside any city, like Altadena.",
+  "start": {
+   "l": "Open EPIC-LA",
+   "u": "https://losangelescountyca-energovweb.tylerhost.net/apps/selfservice#/home",
+   "s": "Register, then file a DRP Base Application"
+  },
+  "facts": {
+   "first": "Regional Planning (DRP)",
+   "submit": "EPIC-LA",
+   "account": "EPIC-LA",
+   "appt": "Yes, with Planning and with Building"
+  },
+  "stages": [
+   {
+    "t": "Talk to a planner",
+    "who": "Regional Planning (DRP)",
+    "do": [
+     "Confirm the address is unincorporated.",
+     "Book virtual counseling before you draw too much."
+    ],
+    "you": {
+     "l": "DRP public counter",
+     "ph": "(213) 974-6411",
+     "em": "info@planning.lacounty.gov"
+    },
+    "behind": "Planners check zoning, community standards districts, hillsides and sensitive habitat.",
+    "get": "Which permit type to expect.",
+    "links": [
+     {
+      "l": "Book virtual counseling",
+      "u": "https://outlook.office365.com/owa/calendar/RegionalPlanningVirtualOnlineAppointments@lacounty.onmicrosoft.com/bookings/",
+      "n": ""
+     },
+     {
+      "l": "Field offices and hours",
+      "u": "https://planning.lacounty.gov/locations/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "DRP application",
+    "who": "Regional Planning (DRP)",
+    "do": [
+     "File a DRP Base Application in EPIC-LA with the owner form and plans.",
+     "Pay the invoice. It counts as submitted only once the fee is paid."
+    ],
+    "you": {
+     "l": "The planner on your case",
+     "ph": "(213) 974-6411",
+     "em": "info@planning.lacounty.gov"
+    },
+    "behind": "You get an RPAP number first. When staff accept it, it becomes an RPPL case, usually a Site Plan Review.",
+    "get": "An RPPL number, then an approved site plan.",
+    "links": [
+     {
+      "l": "Open EPIC-LA",
+      "u": "https://losangelescountyca-energovweb.tylerhost.net/apps/selfservice#/home",
+      "n": ""
+     },
+     {
+      "l": "How to file",
+      "u": "https://planning.lacounty.gov/how-do-i/file-an-application/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Intake and plan review are separate. Passing the completeness check does not mean the plans are approved."
+   },
+   {
+    "t": "Certificate of Compliance",
+    "who": "DRP subdivisions",
+    "do": [
+     "Check the Assessor map. A dashed lot line means the lot was cut by deed.",
+     "If so, file a COC as its own Base Application, with the recorded deed and wet-signed page."
+    ],
+    "you": {
+     "l": "Subdivisions counter",
+     "ph": "(213) 974-6411",
+     "em": "subdivisions@planning.lacounty.gov"
+    },
+    "behind": "DRP confirms the lot was legally created, then has the certificate recorded.",
+    "get": "A recorded COC. Approval and recording are two separate dates.",
+    "links": [
+     {
+      "l": "COC checklist (PDF)",
+      "u": "https://planning.lacounty.gov/wp-content/uploads/2022/10/certificate-of-compliance_checklist.pdf",
+      "n": ""
+     },
+     {
+      "l": "Book subdivision counseling",
+      "u": "https://outlook.office365.com/owa/calendar/SubdivisionsVirtualCounseling@lacounty.onmicrosoft.com/bookings/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If the lot was never on a recorded map",
+    "fan": [],
+    "tip": "Start it alongside the site plan. The County says a recorded COC may be needed before final plan approval, and before it accepts an SB 9, SB 684 or SB 1123 split."
+   },
+   {
+    "t": "Building application",
+    "who": "Building and Safety",
+    "do": [
+     "Find your district office.",
+     "File a second application in EPIC-LA, this time for the building permit, and upload the full set.",
+     "Pay the plan review invoice to start the clock."
+    ],
+    "you": {
+     "l": "Your district office",
+     "ph": "(626) 458-3173",
+     "em": ""
+    },
+    "behind": "Staff screen the package, then invoice you. Review starts after payment.",
+    "get": "A building permit case number.",
+    "links": [
+     {
+      "l": "Open EPIC-LA",
+      "u": "https://losangelescountyca-energovweb.tylerhost.net/apps/selfservice#/home",
+      "n": ""
+     },
+     {
+      "l": "Book a district office",
+      "u": "https://pw.lacounty.gov/landing/onlineappointments.cfm",
+      "n": ""
+     },
+     {
+      "l": "Step-by-step from the County",
+      "u": "https://permits.lacounty.gov/permits/building-and-safety/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "Building and Safety and referrals",
+    "do": [
+     "Open the Agency Referral form in your case. It lists every other approval you must get.",
+     "Go to each agency yourself. They do not all come to you."
+    ],
+    "you": {
+     "l": "Your plan check engineer",
+     "ph": "(626) 458-3173",
+     "em": ""
+    },
+    "behind": "Building reviews the set while the agencies on the referral form review their part.",
+    "get": "A correction file, plus sign-offs from each agency.",
+    "links": [
+     {
+      "l": "County road map (PDF)",
+      "u": "https://pw.lacounty.gov/bsd/lib/fp/epicla/BSDPermitRoadMapEPICLAGeneral.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building plan check",
+     "Drainage and grading",
+     "Regional Planning",
+     "Fire",
+     "Other referrals"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then plan check",
+    "do": [
+     "Download the correction file from EPIC-LA.",
+     "Upload the revised set and responses to the same case."
+    ],
+    "you": {
+     "l": "Your plan check engineer",
+     "ph": "(626) 458-3173",
+     "em": ""
+    },
+    "behind": "The engineer rechecks only when the package is complete.",
+    "get": "Another round, or approval by email.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Building and Safety",
+    "do": [
+     "Return the forms staff email you.",
+     "Pay the permit fees."
+    ],
+    "you": {
+     "l": "Your district office",
+     "ph": "(626) 458-3173",
+     "em": ""
+    },
+    "behind": "Staff check that every referral is cleared.",
+    "get": "Your building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building and Safety",
+    "do": [
+     "Request each inspection in EPIC-LA. Some can be virtual.",
+     "Book the first within 12 months, then keep them within 6 months of each other."
+    ],
+    "you": {
+     "l": "Your district office",
+     "ph": "(626) 458-3173",
+     "em": ""
+    },
+    "behind": "The district inspector visits, or meets you by video.",
+    "get": "A finaled permit.",
+    "links": [
+     {
+      "l": "Virtual inspections",
+      "u": "https://pw.lacounty.gov/building-and-safety/inspections/virtual",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Planning",
+    "n": "Amy J. Bodek, AICP",
+    "t": "Director of Regional Planning",
+    "ph": "(213) 974-6401",
+    "em": "executive@planning.lacounty.gov"
+   },
+   {
+    "g": "Building",
+    "n": "Yonah Halpern, P.E.",
+    "t": "Superintendent of Building",
+    "ph": "(626) 458-6385",
+    "em": "yhalpern@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Erik Rodriguez, P.E.",
+    "t": "Altadena office",
+    "ph": "(626) 424-6743",
+    "em": "erodriguez@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Ray Castellanos, P.E.",
+    "t": "San Gabriel Valley office",
+    "ph": "(626) 574-0941",
+    "em": "rcastell@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Jonathan Lam, P.E.",
+    "t": "La Puente office",
+    "ph": "(626) 961-9611",
+    "em": "jolam@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Steve Lam, S.E.",
+    "t": "East Los Angeles office",
+    "ph": "(323) 881-7022",
+    "em": "slam@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Tim Chen, P.E.",
+    "t": "Southwest office",
+    "ph": "(323) 820-6500",
+    "em": "tchen@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Tan Phan, P.E.",
+    "t": "South Whittier office",
+    "ph": "(562) 946-1390",
+    "em": "tphan@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "RaChelle Taccone, P.E.",
+    "t": "Calabasas office",
+    "ph": "(818) 880-4150",
+    "em": "rtaccone@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Clint Lee, P.E.",
+    "t": "Santa Clarita Valley office",
+    "ph": "(661) 222-2940",
+    "em": "cllee@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Hugo Acevedo, P.E.",
+    "t": "Antelope Valley office",
+    "ph": "(661) 524-2390",
+    "em": "hacevedo@pw.lacounty.gov"
+   },
+   {
+    "g": "District offices",
+    "n": "Michael Dorta, P.E.",
+    "t": "Lomita office",
+    "ph": "(310) 534-3760",
+    "em": "mdorta@pw.lacounty.gov"
+   }
+  ],
+  "office": "Planning: 320 W. Temple Street, Los Angeles, CA 90012. Building: 900 S. Fremont Avenue, Alhambra, CA 91803",
+  "links": [
+   {
+    "l": "EPIC-LA help",
+    "u": "https://planning.lacounty.gov/epic-la/",
+    "n": "epiclahelp@lacounty.gov"
+   },
+   {
+    "l": "Virtual counseling",
+    "u": "https://planning.lacounty.gov/connect-with-a-planner/",
+    "n": "All planner calendars"
+   },
+   {
+    "l": "Building and Safety contacts",
+    "u": "https://pw.lacounty.gov/building-and-safety/contactus",
+    "n": "Every district office"
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://planning.lacounty.gov/epic-la/",
+   "https://planning.lacounty.gov/how-do-i/file-an-application/",
+   "https://permits.lacounty.gov/permits/building-and-safety/",
+   "https://pw.lacounty.gov/building-and-safety/contactus"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "los-angeles",
+  "name": "Los Angeles",
+  "full": "City of Los Angeles",
+  "region": "la",
+  "area": "lag",
+  "ll": [
+   34.05,
+   -118.35
+  ],
+  "aka": [
+   "la city",
+   "city of la",
+   "hollywood",
+   "van nuys",
+   "venice",
+   "san pedro",
+   "encino",
+   "studio city",
+   "north hollywood",
+   "eagle rock",
+   "highland park",
+   "boyle heights",
+   "westwood",
+   "brentwood",
+   "pacific palisades",
+   "sherman oaks",
+   "granada hills",
+   "silver lake",
+   "echo park",
+   "koreatown",
+   "wilmington",
+   "woodland hills",
+   "northridge",
+   "reseda",
+   "chatsworth",
+   "sylmar",
+   "sun valley",
+   "tarzana",
+   "canoga park",
+   "playa del rey",
+   "westchester",
+   "mar vista",
+   "sunland",
+   "tujunga",
+   "north hills",
+   "los feliz",
+   "downtown la",
+   "ladbs",
+   "angeleno",
+   "eplanla",
+   "90026",
+   "90028",
+   "90042",
+   "90064",
+   "91401",
+   "91601",
+   "91344",
+   "91303",
+   "90057"
+  ],
+  "line": "One Angeleno account opens everything: plans go into ePlanLA, meetings go through the BuildLA appointment system, and clearances come from up to a dozen other departments.",
+  "start": {
+   "l": "Get an Angeleno account",
+   "u": "https://account.lacity.gov/",
+   "s": "One login for ePlanLA, BuildLA and City Planning"
+  },
+  "facts": {
+   "first": "LADBS, or City Planning if you need an entitlement",
+   "submit": "ePlanLA",
+   "account": "Angeleno",
+   "appt": "Yes, BuildLA, including a same-day virtual counter"
+  },
+  "stages": [
+   {
+    "t": "Account and zoning",
+    "who": "You",
+    "do": [
+     "Create your Angeleno account.",
+     "Look the address up in ZIMAS for zone, overlays and hazards."
+    ],
+    "you": {
+     "l": "City Planning, Metro counter",
+     "ph": "(213) 482-7077",
+     "em": "planning.figcounter@lacity.org"
+    },
+    "behind": "Nothing is filed yet. This decides whether City Planning comes first.",
+    "get": "A login, and the zoning rules on your lot.",
+    "links": [
+     {
+      "l": "Angeleno account",
+      "u": "https://account.lacity.gov/",
+      "n": ""
+     },
+     {
+      "l": "ZIMAS zoning map",
+      "u": "https://zimas.lacity.org/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "City Planning case",
+    "who": "City Planning",
+    "do": [
+     "Book a counter appointment to file.",
+     "Drop off the package at a Development Services Center at least two business days before."
+    ],
+    "you": {
+     "l": "City Planning, Metro counter",
+     "ph": "(213) 482-7077",
+     "em": "planning.figcounter@lacity.org"
+    },
+    "behind": "A planner reviews the case and writes the conditions your plans must meet.",
+    "get": "A decision letter with conditions to clear later.",
+    "links": [
+     {
+      "l": "Planning appointments",
+      "u": "https://planning.lacity.gov/project-review/appointments",
+      "n": ""
+     },
+     {
+      "l": "Planning forms",
+      "u": "https://planning.lacity.gov/project-review/application-forms",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Only if you need an entitlement",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit to ePlanLA",
+    "who": "LADBS",
+    "do": [
+     "Upload the plan set and application to ePlanLA.",
+     "Simple jobs can use counter plan check. Larger ones go to regular plan check."
+    ],
+    "you": {
+     "l": "LADBS",
+     "ph": "311",
+     "em": ""
+    },
+    "behind": "LADBS screens the upload and asks for the plan check fee.",
+    "get": "A reference number, then a fee request.",
+    "links": [
+     {
+      "l": "Open ePlanLA",
+      "u": "https://eplanla.lacity.org/",
+      "n": ""
+     },
+     {
+      "l": "Types of plan check",
+      "u": "https://dbs.lacity.gov/services/plan-review-permitting",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay and get assigned",
+    "who": "LADBS",
+    "do": [
+     "Pay the plan check fee.",
+     "Watch for the email that says a plan check engineer has been assigned."
+    ],
+    "you": {
+     "l": "LADBS",
+     "ph": "311",
+     "em": ""
+    },
+    "behind": "Your set waits in line until an engineer picks it up.",
+    "get": "A named plan check engineer.",
+    "links": [
+     {
+      "l": "Track it in BuildLA",
+      "u": "https://buildla.lacity.org/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "ePlanLA sends separate emails for payment received, plan assigned and corrections issued. Keep all three."
+   },
+   {
+    "t": "Plan check",
+    "who": "LADBS, plus clearances",
+    "do": [
+     "Get your Clearance Summary Worksheet. It lists every department you still need.",
+     "Request each clearance yourself while plan check runs. City Planning takes them through its Online Application System."
+    ],
+    "you": {
+     "l": "Your plan check engineer",
+     "ph": "",
+     "em": ""
+    },
+    "behind": "LADBS checks the code. Each department on the worksheet clears its own item.",
+    "get": "Corrections from LADBS and a worksheet to clear.",
+    "links": [
+     {
+      "l": "Permit and clearance steps",
+      "u": "https://dbs.lacity.gov/services/plan-review-permitting",
+      "n": ""
+     },
+     {
+      "l": "Engineering permits",
+      "u": "https://engpermits.lacity.org/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "LADBS",
+     "City Planning zoning",
+     "Engineering (BOE)",
+     "Fire (LAFD)",
+     "Sanitation (LASAN)",
+     "LADWP",
+     "Housing (LAHD)"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Verify corrections",
+    "who": "LADBS",
+    "do": [
+     "Upload the revised set to ePlanLA.",
+     "Book a virtual or in-person meeting to go through the corrections."
+    ],
+    "you": {
+     "l": "Your plan check engineer",
+     "ph": "",
+     "em": ""
+    },
+    "behind": "The engineer checks each correction off, often on a video call.",
+    "get": "Another round, or approved plans.",
+    "links": [
+     {
+      "l": "Book on BuildLA",
+      "u": "https://appointments.lacity.org/apptsys/Public/Account",
+      "n": ""
+     },
+     {
+      "l": "Check your permit status",
+      "u": "https://www.ladbsservices2.lacity.org/OnlineServices/?service=plr",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "LADBS",
+    "do": [
+     "Confirm every clearance on the worksheet is signed.",
+     "Pay the permit fee in ePlanLA."
+    ],
+    "you": {
+     "l": "LADBS",
+     "ph": "311",
+     "em": ""
+    },
+    "behind": "Nothing issues while one clearance is still open.",
+    "get": "Your building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "LADBS",
+    "do": [
+     "Request each inspection online."
+    ],
+    "you": {
+     "l": "LADBS inspection",
+     "ph": "311",
+     "em": ""
+    },
+    "behind": "A district inspector is assigned to the address.",
+    "get": "Certificate of Occupancy where required.",
+    "links": [
+     {
+      "l": "Request an inspection",
+      "u": "https://www.ladbsservices2.lacity.org/OnlineServices/?service=rfi",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Building",
+    "n": "John Weight",
+    "t": "Interim General Manager and Superintendent of Building, LADBS",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Planning",
+    "n": "Vince Bertoni, AICP",
+    "t": "Director of Planning",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Planning counters",
+    "n": "Metro / Downtown",
+    "t": "201 N. Figueroa Street, 4th Floor",
+    "ph": "(213) 482-7077",
+    "em": "planning.figcounter@lacity.org"
+   },
+   {
+    "g": "Planning counters",
+    "n": "Van Nuys",
+    "t": "6262 Van Nuys Boulevard, Suite 251",
+    "ph": "(818) 374-5050",
+    "em": "planning.valleycounter@lacity.org"
+   },
+   {
+    "g": "Planning counters",
+    "n": "South Los Angeles",
+    "t": "8475 S. Vermont Avenue",
+    "ph": "(213) 978-1465",
+    "em": "planning.southla@lacity.org"
+   }
+  ],
+  "office": "201 N. Figueroa Street, Los Angeles, CA 90012",
+  "links": [
+   {
+    "l": "BuildLA appointments",
+    "u": "https://appointments.lacity.org/apptsys/Public/Account",
+    "n": "The virtual calendar"
+   },
+   {
+    "l": "Virtual counter hours",
+    "u": "https://appointments.lacity.org/apptsys/Public/Account",
+    "n": "Same day, no booking"
+   },
+   {
+    "l": "LADBS offices",
+    "u": "https://dbs.lacity.gov/our-organization/locations-offices",
+    "n": "Five service centers"
+   },
+   {
+    "l": "LADBS start here",
+    "u": "https://dbs.lacity.gov/start?role=design-professional",
+    "n": "Where each project type applies"
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://dbs.lacity.gov/services/plan-review-permitting",
+   "https://planning.lacity.gov/project-review/appointments",
+   "https://appointments.lacity.org/apptsys/Public/Account",
+   "https://dbs.lacity.gov/our-organization/ladbs-senior-managers"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "pasadena",
+  "name": "Pasadena",
+  "full": "City of Pasadena",
+  "region": "la",
+  "area": "sgv",
+  "ll": [
+   34.148,
+   -118.144
+  ],
+  "aka": [
+   "91101",
+   "91103",
+   "91104",
+   "91105",
+   "91106",
+   "91107"
+  ],
+  "line": "New buildings, ADUs, additions and tenant improvements must go in online. Every department reviews at once and you get one combined report.",
+  "start": {
+   "l": "Open the permit portal",
+   "u": "https://mypermits.cityofpasadena.net/EnerGov_Prod/SelfService#/",
+   "s": "Citizen Self Service"
+  },
+  "facts": {
+   "first": "Planner of the Day",
+   "submit": "Citizen Self Service portal",
+   "account": "Citizen Self Service",
+   "appt": "Virtual only for fire recovery. Planner of the Day by email"
+  },
+  "stages": [
+   {
+    "t": "Ask the Planner of the Day",
+    "who": "Current Planning",
+    "do": [
+     "Email your address and question before you submit.",
+     "Ask whether design review or historic review applies."
+    ],
+    "you": {
+     "l": "Planner of the Day",
+     "ph": "(626) 744-4009",
+     "em": "zoningquestions@cityofpasadena.net"
+    },
+    "behind": "Zoning and historic staff sit in different sections, so ask both when the house is older.",
+    "get": "Which planning approvals come first.",
+    "links": [
+     {
+      "l": "Current Planning",
+      "u": "https://www.cityofpasadena.net/planning/planning-division/current-planning-and-zoning/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Design or historic review",
+    "who": "Design and Historic Preservation",
+    "do": [
+     "File for design review or a historic approval if staff say it applies."
+    ],
+    "you": {
+     "l": "Design and Historic Preservation",
+     "ph": "",
+     "em": "dhpquestions@cityofpasadena.net"
+    },
+    "behind": "Staff, or the Design Commission, review the outside of the building.",
+    "get": "A design approval to attach to your building submittal.",
+    "links": [
+     {
+      "l": "Design review",
+      "u": "https://www.cityofpasadena.net/planning/planning-division/design-and-historic-preservation/design-review/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Older or larger projects",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit online",
+    "who": "Permit Center",
+    "do": [
+     "Create a Citizen Self Service account.",
+     "Upload the full set. Review does not begin until it is complete."
+    ],
+    "you": {
+     "l": "ePermitting help",
+     "ph": "(626) 744-4200",
+     "em": "ePermitting@cityofpasadena.net"
+    },
+    "behind": "A plans examiner checks that the package is complete.",
+    "get": "A case number and a plan review fee.",
+    "links": [
+     {
+      "l": "Open the portal",
+      "u": "https://mypermits.cityofpasadena.net/EnerGov_Prod/SelfService#/",
+      "n": ""
+     },
+     {
+      "l": "What to submit",
+      "u": "https://www.cityofpasadena.net/planning/permit-center/apply-for-permit/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "All departments together",
+    "do": [
+     "Pay the plan review fee. Review starts after that."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(626) 744-4200",
+     "em": "Permit_Center_Manager@cityofpasadena.net"
+    },
+    "behind": "All reviewers work at the same time instead of one after another.",
+    "get": "One consolidated corrections report.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Zoning",
+     "Design and historic",
+     "Fire",
+     "Water and Power"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then everyone again",
+    "do": [
+     "Answer the whole report at once and upload the revised set."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(626) 744-4200",
+     "em": "ePermitting@cityofpasadena.net"
+    },
+    "behind": "The set returns to each reviewer with open comments.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Permit Center",
+    "do": [
+     "Pay the permit fees online.",
+     "Have business licenses ready for contractors and their agents."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(626) 744-4200",
+     "em": "Permit_Center_Manager@cityofpasadena.net"
+    },
+    "behind": "Staff confirm fees and licenses.",
+    "get": "Your building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building and Safety",
+    "do": [
+     "Schedule in the portal. You get a confirmation with a time window."
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(626) 744-4200",
+     "em": ""
+    },
+    "behind": "The inspector works from the approved set.",
+    "get": "Final sign-off.",
+    "links": [
+     {
+      "l": "Inspection services",
+      "u": "https://www.cityofpasadena.net/inspections",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Israel Del Toro",
+    "t": "Acting Director of Planning and Community Development",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Leadership",
+    "n": "Jason Mikaelian, AICP",
+    "t": "Deputy Director",
+    "ph": "(626) 744-7231",
+    "em": "jmikaelian@cityofpasadena.net"
+   },
+   {
+    "g": "Counters",
+    "n": "Permit Center",
+    "t": "Building permits and inspections",
+    "ph": "(626) 744-4200",
+    "em": "Permit_Center_Manager@cityofpasadena.net"
+   },
+   {
+    "g": "Counters",
+    "n": "Fire Prevention",
+    "t": "Fire plan review",
+    "ph": "(626) 744-4668",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Water and Power",
+    "t": "Utility plan review",
+    "ph": "(626) 744-4495",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Public Works permits",
+    "t": "Work in the street",
+    "ph": "",
+    "em": "pw-permits@cityofpasadena.net"
+   }
+  ],
+  "office": "175 N. Garfield Avenue, Pasadena, CA 91101. Counter hours 8:30 a.m. to 3 p.m.",
+  "links": [
+   {
+    "l": "Express permits",
+    "u": "https://www.cityofpasadena.net/ExpressPermits",
+    "n": "Electrical, plumbing and mechanical in minutes"
+   },
+   {
+    "l": "Permit Center calendar",
+    "u": "https://www.cityofpasadena.net/planning/permit-center/",
+    "n": "Counter hours and closures"
+   },
+   {
+    "l": "Fee schedules",
+    "u": "https://www.cityofpasadena.net/planning/permit-center/fee-schedules/",
+    "n": ""
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.cityofpasadena.net/planning/permit-center/apply-for-permit/",
+   "https://www.cityofpasadena.net/planning/permit-center/permit-center-online/",
+   "https://www.cityofpasadena.net/planning/general-contact-information/"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "arcadia",
+  "name": "Arcadia",
+  "full": "City of Arcadia",
+  "region": "la",
+  "area": "sgv",
+  "ll": [
+   34.12,
+   -118.04
+  ],
+  "aka": [
+   "91006",
+   "91007"
+  ],
+  "line": "Digital plans only, through the EDGE portal or on a flash drive at the counter. Building sends your set to two to five departments.",
+  "start": {
+   "l": "Open EDGE",
+   "u": "https://arcadiaca-energovpub.tylerhost.net/Apps/SelfService#/home",
+   "s": "ePermitting and Development Gateway"
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "EDGE portal, or a flash drive at the counter",
+   "account": "EDGE",
+   "appt": "None listed"
+  },
+  "stages": [
+   {
+    "t": "Ask Planning",
+    "who": "Planning Division",
+    "do": [
+     "Call or email with your address and what you want to build.",
+     "Check whether the property is in a homeowners association with design review."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(626) 574-5423",
+     "em": "Planning@ArcadiaCA.gov"
+    },
+    "behind": "Planners check floor area, setbacks, height, parking and landscaping.",
+    "get": "Which application to file first.",
+    "links": [
+     {
+      "l": "Planning page",
+      "u": "https://www.arcadiaca.gov/government/development_services/planning_zoning_services/index.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning application",
+    "who": "Planning Division",
+    "do": [
+     "File the planning application in EDGE.",
+     "Revise until Planning approves the design."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(626) 574-5423",
+     "em": "Planning@ArcadiaCA.gov"
+    },
+    "behind": "Some projects go on to the Planning Commission.",
+    "get": "Planning approval.",
+    "links": [
+     {
+      "l": "Open EDGE",
+      "u": "https://arcadiaca-energovpub.tylerhost.net/Apps/SelfService#/home",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If your project needs design or zoning approval",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building Services",
+    "do": [
+     "Upload the set to EDGE, or bring a flash drive to City Hall at least an hour before closing.",
+     "Pay the plan review fee when you submit."
+    ],
+    "you": {
+     "l": "Building Services",
+     "ph": "(626) 574-5416",
+     "em": ""
+    },
+    "behind": "The fee is based on the value of the work.",
+    "get": "A plan check number.",
+    "links": [
+     {
+      "l": "What to submit",
+      "u": "https://www.arcadiaca.gov/government/development_services/building_services/plan_check_information.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "Building sends it out",
+    "do": [
+     "Wait for comments, and call the department directly if one is unclear."
+    ],
+    "you": {
+     "l": "Building Services",
+     "ph": "(626) 574-5416",
+     "em": ""
+    },
+    "behind": "Between two and five departments review, depending on the project.",
+    "get": "Corrections from each department.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Engineering",
+     "Fire Prevention",
+     "Public Works"
+    ],
+    "tip": "The plan review expires 180 days after you submit if no permit is issued. The City allows one extension, and you have to ask for it in writing before it lapses."
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then everyone again",
+    "do": [
+     "Upload the revised set with your responses."
+    ],
+    "you": {
+     "l": "Building Services",
+     "ph": "(626) 574-5416",
+     "em": ""
+    },
+    "behind": "Each department rechecks its own comments.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permits issued",
+    "who": "Building and Engineering",
+    "do": [
+     "Collect the building permit from Building Services.",
+     "Collect the offsite permit from Engineering for curbs, gutters and driveways."
+    ],
+    "you": {
+     "l": "Engineering Division",
+     "ph": "(626) 574-5411",
+     "em": ""
+    },
+    "behind": "Two divisions issue two different permits.",
+    "get": "Building permit, plus an offsite permit if you need one.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Services",
+    "do": [
+     "Request each inspection in EDGE."
+    ],
+    "you": {
+     "l": "Building Services",
+     "ph": "(626) 574-5416",
+     "em": ""
+    },
+    "behind": "Inspectors hold office hours from 7:30 to 8:30 a.m.",
+    "get": "Final sign-off.",
+    "links": [
+     {
+      "l": "Open EDGE",
+      "u": "https://arcadiaca-energovpub.tylerhost.net/Apps/SelfService#/home",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Planning",
+    "n": "Jared Rosengren",
+    "t": "Deputy Development Services Director",
+    "ph": "(626) 821-4338",
+    "em": "jrosengren@ArcadiaCA.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "Fiona Graham",
+    "t": "Planning Services Manager",
+    "ph": "(626) 574-5442",
+    "em": "fgraham@ArcadiaCA.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "Edwin Arreola",
+    "t": "Senior Planner",
+    "ph": "(626) 821-4334",
+    "em": "earreola@ArcadiaCA.gov"
+   },
+   {
+    "g": "Building",
+    "n": "Kenneth Fields, CBO",
+    "t": "Building Official",
+    "ph": "(626) 574-5416",
+    "em": "kfields@ArcadiaCA.gov"
+   },
+   {
+    "g": "Counters",
+    "n": "Fire Prevention",
+    "t": "Fire plan review",
+    "ph": "(626) 574-5104",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Public Works Services",
+    "t": "Water service and meters",
+    "ph": "(626) 254-2720",
+    "em": ""
+   }
+  ],
+  "office": "240 W. Huntington Drive, Arcadia, CA 91007. Closed alternate Fridays",
+  "links": [
+   {
+    "l": "Building Services",
+    "u": "https://www.arcadiaca.gov/government/development_services/building_services/index.php",
+    "n": "Hours, forms and staff"
+   },
+   {
+    "l": "Planning staff and hours",
+    "u": "https://www.arcadiaca.gov/government/development_services/planning_zoning_services/index.php",
+    "n": ""
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.arcadiaca.gov/government/development_services/building_services/plan_check_information.php",
+   "https://www.arcadiaca.gov/government/development_services/planning_zoning_services/index.php"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "culver-city",
+  "name": "Culver City",
+  "full": "City of Culver City",
+  "region": "la",
+  "area": "lag",
+  "ll": [
+   34.005,
+   -118.397
+  ],
+  "aka": [
+   "90230",
+   "90232"
+  ],
+  "line": "One online portal for building, with a clear 20-business-day review. You file a separate application for each structure and each trade.",
+  "start": {
+   "l": "Open the permit portal",
+   "u": "https://aca-prod.accela.com/CULVERCITY/Default.aspx",
+   "s": "Culver City Permit Portal"
+  },
+  "facts": {
+   "first": "Current Planning",
+   "submit": "Permit Portal, or paper at the counter",
+   "account": "Culver City Permit Portal",
+   "appt": "Yes, for zoning, permits and code questions"
+  },
+  "stages": [
+   {
+    "t": "Ask Current Planning",
+    "who": "Current Planning",
+    "do": [
+     "Ask whether the project needs a planning approval before a building permit."
+    ],
+    "you": {
+     "l": "Current Planning",
+     "ph": "(310) 253-5710",
+     "em": "planning@culvercity.org"
+    },
+    "behind": "Planners check zoning and whether a site plan review or other entitlement applies.",
+    "get": "A clear answer on which comes first.",
+    "links": [
+     {
+      "l": "Current Planning",
+      "u": "https://www.culvercity.gov/City-Hall/City-Departments/Planning-Development-Department/Current-Planning-Division",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Gather the extras",
+    "who": "You",
+    "do": [
+     "Collect HOA approval, agent authorization, the asbestos declaration and owner certification form.",
+     "Send the 10-day neighbor notice for work within 100 feet, if it applies."
+    ],
+    "you": {
+     "l": "Building Safety",
+     "ph": "(310) 253-5800",
+     "em": "building.safety@culvercity.org"
+    },
+    "behind": "Missing forms are the first thing staff check.",
+    "get": "A package that passes the completeness check.",
+    "links": [
+     {
+      "l": "Full document list",
+      "u": "https://www.culvercity.gov/Services/Building-Development/10-Building-Permit-Application",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Apply online",
+    "who": "Building Safety",
+    "do": [
+     "Create an account, then use the Building tab to start an application.",
+     "File one application per structure and per trade."
+    ],
+    "you": {
+     "l": "Building Safety",
+     "ph": "(310) 253-5800",
+     "em": "building.safety@culvercity.org"
+    },
+    "behind": "Staff check completeness before they ask for money.",
+    "get": "An email to pay the plan check fee.",
+    "links": [
+     {
+      "l": "Open the portal",
+      "u": "https://aca-prod.accela.com/CULVERCITY/Default.aspx",
+      "n": ""
+     },
+     {
+      "l": "Create an account",
+      "u": "https://www.culvercity.gov/Services/Building-Development/9-Create-an-Online-Account",
+      "n": ""
+     }
+    ],
+    "time": "2 to 3 business days",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "Building and other divisions",
+    "do": [
+     "Pay the plan check fee. Your plans go out to the divisions after that."
+    ],
+    "you": {
+     "l": "Building Safety",
+     "ph": "(310) 253-5800",
+     "em": "building.safety@culvercity.org"
+    },
+    "behind": "Other divisions review at the same time, and some structural reviews go to an outside firm.",
+    "get": "Comments in the portal.",
+    "links": [],
+    "time": "About 20 business days a round, 10 if expedited",
+    "cond": "",
+    "fan": [
+     "Building Safety",
+     "Current Planning",
+     "Fire Prevention",
+     "Engineering",
+     "Outside structural"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then plan check",
+    "do": [
+     "Upload responses and revised sheets in the portal.",
+     "Plan on more than one round."
+    ],
+    "you": {
+     "l": "Building Safety",
+     "ph": "(310) 253-5800",
+     "em": "building.safety@culvercity.org"
+    },
+    "behind": "Each division closes its own comments.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "About 20 business days a round",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Building Safety",
+    "do": [
+     "Check that the contractor has an active State license and City business license.",
+     "Pay the permit fees. The contractor signs by email."
+    ],
+    "you": {
+     "l": "Building Safety",
+     "ph": "(310) 253-5800",
+     "em": "building.safety@culvercity.org"
+    },
+    "behind": "Impact and sewer fees come due here too.",
+    "get": "Your permit and the approved set to download.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Start work within one year of issuance."
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Safety",
+    "do": [
+     "Email to request inspections.",
+     "For new buildings, email again at the end to ask for the Certificate of Occupancy."
+    ],
+    "you": {
+     "l": "Building Safety",
+     "ph": "(310) 253-5800",
+     "em": "building.safety@culvercity.org"
+    },
+    "behind": "The certificate is not automatic. You have to ask for it.",
+    "get": "Certificate of Occupancy.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Emily Stadnicki, AICP",
+    "t": "Director of Planning and Development",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Planning",
+    "n": "Peer Chacko",
+    "t": "Current Planning Manager",
+    "ph": "(310) 253-5710",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Building Safety",
+    "t": "Permits, plan check and inspections",
+    "ph": "(310) 253-5800",
+    "em": "building.safety@culvercity.org"
+   }
+  ],
+  "office": "9770 Culver Boulevard, 2nd Floor, Culver City, CA 90232. Closed alternate Fridays",
+  "links": [
+   {
+    "l": "Virtual appointments",
+    "u": "https://www.culvercity.gov/City-Hall/City-Departments/Planning-and-Development/Building-Safety",
+    "n": "Zoning, permits and code questions"
+   },
+   {
+    "l": "Building Safety permits",
+    "u": "https://www.culvercity.gov/Services/6-Building-Safety-Permits",
+    "n": "What needs a permit"
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.culvercity.gov/Services/Building-Development/10-Building-Permit-Application",
+   "https://www.culvercity.gov/City-Hall/City-Departments/Planning-and-Development/Building-Safety"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "glendale",
+  "name": "Glendale",
+  "full": "City of Glendale",
+  "region": "la",
+  "area": "lag",
+  "ll": [
+   34.146,
+   -118.255
+  ],
+  "aka": [
+   "91201",
+   "91202",
+   "91203",
+   "91204",
+   "91205",
+   "91206",
+   "91207",
+   "91208"
+  ],
+  "line": "Everything is online and nothing is filed in person. Design review and Glendale Water and Power both come before the building permit.",
+  "start": {
+   "l": "Open GlendalePermits",
+   "u": "https://glendaleca-energovweb.tylerhost.net/apps/selfservice",
+   "s": "Create an account and verify your email first"
+  },
+  "facts": {
+   "first": "Planning and Zoning",
+   "submit": "GlendalePermits portal",
+   "account": "GlendalePermits",
+   "appt": "Planning counter by appointment, in person"
+  },
+  "stages": [
+   {
+    "t": "Ask Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Email or call with the address.",
+     "Ask which design review application fits your project."
+    ],
+    "you": {
+     "l": "Planning and Zoning",
+     "ph": "(818) 548-2140",
+     "em": "zoning@glendaleca.gov"
+    },
+    "behind": "Planners check the zone and the Comprehensive Design Guidelines.",
+    "get": "The name of the exact application to file.",
+    "links": [
+     {
+      "l": "Book a planning appointment",
+      "u": "https://www.glendaleca.gov/government/departments/community-development/permit-services-center-appointments",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Design review",
+    "who": "Planning Division",
+    "do": [
+     "File a Design Review Exemption if you qualify. Otherwise file a Pre-Application Review."
+    ],
+    "you": {
+     "l": "Planning and Zoning",
+     "ph": "(818) 548-2140",
+     "em": "zoning@glendaleca.gov"
+    },
+    "behind": "Planning screens the design before Building sees it.",
+    "get": "Planning pre-screening approval.",
+    "links": [
+     {
+      "l": "Permit guidance",
+      "u": "https://www.glendaleca.gov/government/departments/community-development/development-services/permit-guidance",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Not needed for ADUs",
+    "fan": [],
+    "tip": "For single-family projects the City voids a building application filed before Planning pre-screening is approved."
+   },
+   {
+    "t": "Clear Water and Power",
+    "who": "Glendale Water and Power",
+    "do": [
+     "Get the utility clearance before you apply for the building permit."
+    ],
+    "you": {
+     "l": "Building and Safety front desk",
+     "ph": "(818) 548-3200",
+     "em": ""
+    },
+    "behind": "GWP checks the electric and water service.",
+    "get": "GWP clearance.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Apply online",
+    "who": "Building and Safety",
+    "do": [
+     "Upload separate PDFs for site plan, floor plan, elevations, roof plan and sections, plus a photo survey.",
+     "ADUs file straight under the ADU category."
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(818) 548-3200",
+     "em": ""
+    },
+    "behind": "The separate ADU planning clearance is no longer required. Its fee is paid with the building permit.",
+    "get": "A plan check fee to pay.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "Building and other departments",
+    "do": [
+     "Pay the fee. The clock starts then."
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(818) 548-3200",
+     "em": ""
+    },
+    "behind": "Each department comments on its own part.",
+    "get": "Corrections in the portal.",
+    "links": [],
+    "time": "About 8 to 10 weeks",
+    "cond": "",
+    "fan": [
+     "Building and Safety",
+     "Planning",
+     "Fire",
+     "Public Works Engineering",
+     "Forestry"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then each reviewer",
+    "do": [
+     "Resubmit through your plan checker.",
+     "Take Fire comments straight to the Fire reviewer."
+    ],
+    "you": {
+     "l": "Your plan checker",
+     "ph": "(818) 548-3200",
+     "em": ""
+    },
+    "behind": "You may be dealing with several reviewers at once.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Building and Safety",
+    "do": [
+     "Pay the permit fees in the portal.",
+     "Get separate permits for sewer work in the street and for protected trees."
+    ],
+    "you": {
+     "l": "Public Works Engineering",
+     "ph": "(818) 548-3945",
+     "em": ""
+    },
+    "behind": "Permits are issued online, not at the counter.",
+    "get": "Your building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building and Safety",
+    "do": [
+     "Call to link the permit and book inspections."
+    ],
+    "you": {
+     "l": "Inspections",
+     "ph": "(818) 548-4836",
+     "em": ""
+    },
+    "behind": "The inspector works from the approved set.",
+    "get": "Final sign-off.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Rachel Dimond, AICP",
+    "t": "Director of Community Development",
+    "ph": "(818) 548-2115",
+    "em": ""
+   },
+   {
+    "g": "Leadership",
+    "n": "Erik Krause",
+    "t": "Assistant Director, Development Services",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Planning and Zoning",
+    "t": "Zoning and design review",
+    "ph": "(818) 548-2140",
+    "em": "zoning@glendaleca.gov"
+   },
+   {
+    "g": "Counters",
+    "n": "Building and Safety",
+    "t": "Permits and plan check",
+    "ph": "(818) 548-3200",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Public Works Engineering",
+    "t": "Sewer and lot splits",
+    "ph": "(818) 548-3945",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Forestry",
+    "t": "Protected trees",
+    "ph": "(818) 548-3950",
+    "em": ""
+   }
+  ],
+  "office": "633 E. Broadway, Glendale, CA 91206",
+  "links": [
+   {
+    "l": "Permit Services appointments",
+    "u": "https://www.glendaleca.gov/government/departments/community-development/permit-services-center-appointments",
+    "n": ""
+   },
+   {
+    "l": "Permit questions answered",
+    "u": "https://www.glendaleca.gov/government/departments/community-development/development-services/frequently-asked-questions",
+    "n": ""
+   },
+   {
+    "l": "Community Development contacts",
+    "u": "https://www.glendaleca.gov/government/departments/community-development/connect",
+    "n": ""
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.glendaleca.gov/government/departments/community-development/development-services/permit-guidance",
+   "https://www.glendaleca.gov/government/departments/community-development/development-services/frequently-asked-questions",
+   "https://www.glendaleca.gov/government/departments/community-development/connect"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "long-beach",
+  "name": "Long Beach",
+  "full": "City of Long Beach",
+  "region": "la",
+  "area": "sbl",
+  "ll": [
+   33.79,
+   -118.17
+  ],
+  "aka": [
+   "90802",
+   "90803",
+   "90804",
+   "90805",
+   "90806",
+   "90807",
+   "90808",
+   "90810",
+   "90813",
+   "90814",
+   "90815"
+  ],
+  "line": "You book an appointment and bring the PDF on a USB drive. After that, every reviewer emails you separately and you resubmit to each one.",
+  "start": {
+   "l": "Book a submittal appointment",
+   "u": "https://longbeach.gov/appointment/permit-center/",
+   "s": "One project per visit, one visit a day"
+  },
+  "facts": {
+   "first": "Planning, or the Permit Center",
+   "submit": "USB drive, by appointment",
+   "account": "Only for simple online permits",
+   "appt": "Yes, by video on Teams"
+  },
+  "stages": [
+   {
+    "t": "Ask by video",
+    "who": "Planning and Building",
+    "do": [
+     "Book a Virtual Meeting for zoning or code questions.",
+     "Do not use it to submit. It is for questions only."
+    ],
+    "you": {
+     "l": "Planning and Zoning information",
+     "ph": "(562) 570-6194",
+     "em": ""
+    },
+    "behind": "Planning, Building, Fire and trade reviewers all take video calls.",
+    "get": "Answers before you finish drawing.",
+    "links": [
+     {
+      "l": "Virtual Meeting Service",
+      "u": "https://www.longbeach.gov/lbcd/building/permit-center/vms/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pick your track",
+    "who": "You",
+    "do": [
+     "Minor home additions and small tenant work can be reviewed over the counter.",
+     "Everything else is a submitted plan review."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(562) 570-7648",
+     "em": ""
+    },
+    "behind": "The track sets which appointment you book.",
+    "get": "The right appointment type.",
+    "links": [
+     {
+      "l": "Plan Review Service",
+      "u": "https://www.longbeach.gov/lbcd/building/plan-review-service/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit in person",
+    "who": "Permit Center",
+    "do": [
+     "Book an intake appointment. Put the address and scope in the notes.",
+     "Bring the signed APP-001 form, plans, calculations and reports as PDFs on a USB drive."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(562) 570-7648",
+     "em": ""
+    },
+    "behind": "Staff screen the package before they accept it, and you pay before you leave.",
+    "get": "A project number.",
+    "links": [
+     {
+      "l": "Book an appointment",
+      "u": "https://longbeach.gov/appointment/permit-center/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "Each reviewer on their own",
+    "do": [
+     "Check the status page to see who has been assigned."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(562) 570-7648",
+     "em": ""
+    },
+    "behind": "Projects are reviewed in the order received. Each reviewer emails you a checklist and marked-up plans.",
+    "get": "Several separate emails, not one report.",
+    "links": [
+     {
+      "l": "Plan review status",
+      "u": "https://www.longbeach.gov/lbcd/building/permit-center/building-permit-records/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire",
+     "Electrical",
+     "Plumbing and mechanical",
+     "Health"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, to every reviewer",
+    "do": [
+     "Email the revised set and written responses to each reviewer who commented.",
+     "Start the subject line with RESUBMITTAL, then the address and project number."
+    ],
+    "you": {
+     "l": "Each reviewer directly",
+     "ph": "",
+     "em": ""
+    },
+    "behind": "You can ask any reviewer for a virtual meeting to walk through comments.",
+    "get": "Approval from each reviewer, one at a time.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Reviewers approve separately, so keep your own list of who has signed off."
+   },
+   {
+    "t": "Other agencies",
+    "who": "Utilities, Public Works",
+    "do": [
+     "Ask Public Works, Water, Energy Resources and Edison whether you need a separate submittal."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(562) 570-7648",
+     "em": ""
+    },
+    "behind": "These agencies do not get your plans from the Permit Center.",
+    "get": "Separate approvals.",
+    "links": [],
+    "time": "",
+    "cond": "If you touch utilities or the street",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Permit Center",
+    "do": [
+     "Once everyone approves, book a Ready-To-Issue appointment.",
+     "Bring the approved PDF set and pay the fees."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(562) 570-7648",
+     "em": ""
+    },
+    "behind": "Staff confirm every reviewer has signed off.",
+    "get": "Your building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Inspection",
+    "do": [
+     "Schedule each inspection online."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(562) 570-7648",
+     "em": ""
+    },
+    "behind": "Inspectors are assigned by area.",
+    "get": "Final sign-off.",
+    "links": [
+     {
+      "l": "Schedule an inspection",
+      "u": "https://www.longbeach.gov/lbcd/building/inspection/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Christopher Koontz",
+    "t": "Director of Community Development",
+    "ph": "(562) 570-6288",
+    "em": ""
+   },
+   {
+    "g": "Building",
+    "n": "Javier Nolasco",
+    "t": "Chief Building Official",
+    "ph": "(562) 570-7713",
+    "em": ""
+   },
+   {
+    "g": "Planning",
+    "n": "Alison Spindler-Ruiz",
+    "t": "Planning Bureau Manager",
+    "ph": "(562) 570-6946",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Permit Center",
+    "t": "Building and Safety",
+    "ph": "(562) 570-7648",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Planning information",
+    "t": "Planning, zoning and historic",
+    "ph": "(562) 570-6194",
+    "em": ""
+   }
+  ],
+  "office": "411 W. Ocean Boulevard, 2nd Floor, Long Beach, CA 90802. Closed noon to 1 p.m.",
+  "links": [
+   {
+    "l": "Online permits",
+    "u": "https://www.longbeach.gov/lbcd/building/permit-center/online/",
+    "n": "Solar, water heaters, reroofs"
+   },
+   {
+    "l": "Department contacts",
+    "u": "https://www.longbeach.gov/lbcd/contact/",
+    "n": ""
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.longbeach.gov/lbcd/building/plan-review-service/",
+   "https://www.longbeach.gov/lbcd/building/permit-center/vms/",
+   "https://www.longbeach.gov/lbcd/contact/"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "san-diego",
+  "name": "San Diego",
+  "full": "City of San Diego",
+  "region": "ca",
+  "area": "sd",
+  "ll": [
+   32.72,
+   -117.16
+  ],
+  "aka": [
+   "la jolla",
+   "north park",
+   "hillcrest",
+   "pacific beach",
+   "ocean beach",
+   "mission valley",
+   "point loma",
+   "92101",
+   "92103",
+   "92104",
+   "92105",
+   "92109",
+   "92116",
+   "dsd"
+  ],
+  "line": "Fully digital. Your PDFs have to pass the City's file checks before anyone reads the plans, so formatting comes first.",
+  "start": {
+   "l": "Open the DSD portal",
+   "u": "https://aca-prod.accela.com/SANDIEGO/Default.aspx",
+   "s": "Development Services online permits"
+  },
+  "facts": {
+   "first": "Development Services (DSD)",
+   "submit": "DSD online portal",
+   "account": "DSD portal",
+   "appt": "Yes, virtual and in person"
+  },
+  "stages": [
+   {
+    "t": "Ask DSD",
+    "who": "Development Services",
+    "do": [
+     "Book a Planning and Zoning appointment.",
+     "For a written answer, pay for a Preliminary Review."
+    ],
+    "you": {
+     "l": "DSD customer service",
+     "ph": "(619) 446-5000",
+     "em": ""
+    },
+    "behind": "Appointments are for information only. Nothing said in one is a decision.",
+    "get": "Which permits and reviews apply.",
+    "links": [
+     {
+      "l": "Book an appointment",
+      "u": "https://www.sandiego.gov/development-services/virtual-appointments",
+      "n": ""
+     },
+     {
+      "l": "Zoning map",
+      "u": "https://sandiego.gov/zapp",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Historic check",
+    "who": "Development Services",
+    "do": [
+     "Submit a photo survey and the County Assessor building record."
+    ],
+    "you": {
+     "l": "DSD customer service",
+     "ph": "(619) 446-5000",
+     "em": ""
+    },
+    "behind": "Staff decide whether the building could be a historic resource.",
+    "get": "Clearance, or a historic review.",
+    "links": [
+     {
+      "l": "Potential historic review (PDF)",
+      "u": "https://www.sandiego.gov/sites/default/files/dsdib580.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If any structure is 45 years or older",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Format the files",
+    "who": "You",
+    "do": [
+     "Use the City plan template and sheet numbers.",
+     "Run the PDFs through the City's Scout checker."
+    ],
+    "you": {
+     "l": "Digital application help",
+     "ph": "(619) 446-5000",
+     "em": ""
+    },
+    "behind": "Files that miss the PDF rules are held up before review starts.",
+    "get": "Files the portal will accept.",
+    "links": [
+     {
+      "l": "PDF requirements",
+      "u": "https://www.sandiego.gov/sites/default/files/dsd-document-requirements.pdf",
+      "n": ""
+     },
+     {
+      "l": "Building permit steps",
+      "u": "https://www.sandiego.gov/development-services/permits/building-permit",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Apply online",
+    "who": "Development Services",
+    "do": [
+     "Upload plans, calculations, Title 24, stormwater form DS-560 and contacts form DS-345.",
+     "Pick Rapid Review, Express or Expedite now if you qualify."
+    ],
+    "you": {
+     "l": "DSD customer service",
+     "ph": "(619) 446-5000",
+     "em": ""
+    },
+    "behind": "Intake checks the package, then invoices the plan check fee.",
+    "get": "A project number.",
+    "links": [
+     {
+      "l": "Open the portal",
+      "u": "https://aca-prod.accela.com/SANDIEGO/Default.aspx",
+      "n": ""
+     },
+     {
+      "l": "Faster options",
+      "u": "https://www.sandiego.gov/development-services/quicker-processing-opportunities",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "DSD disciplines",
+    "do": [
+     "Watch the project's issues list."
+    ],
+    "you": {
+     "l": "The reviewer named on your issues report",
+     "ph": "(619) 446-5000",
+     "em": ""
+    },
+    "behind": "Each discipline in the department reviews its part.",
+    "get": "An issues report.",
+    "links": [
+     {
+      "l": "Current processing times",
+      "u": "https://www.sandiego.gov/development-services/permits/timeline",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Engineering",
+     "Fire",
+     "Stormwater and utilities"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then each discipline",
+    "do": [
+     "Answer every issue and upload the revised set."
+    ],
+    "you": {
+     "l": "The reviewer named on your issues report",
+     "ph": "(619) 446-5000",
+     "em": ""
+    },
+    "behind": "Reviewers sign off one by one.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Development Services",
+    "do": [
+     "Pay development impact, water, sewer and school fees."
+    ],
+    "you": {
+     "l": "DSD customer service",
+     "ph": "(619) 446-5000",
+     "em": ""
+    },
+    "behind": "The amounts depend on the type of building and what it adds.",
+    "get": "Your building permit.",
+    "links": [
+     {
+      "l": "Fees (PDF)",
+      "u": "https://www.sandiego.gov/sites/default/files/dsdib501.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "DSD Inspections",
+    "do": [
+     "Schedule online or by phone."
+    ],
+    "you": {
+     "l": "DSD customer service",
+     "ph": "(619) 446-5000",
+     "em": ""
+    },
+    "behind": "Inspections happen at set phases of the work.",
+    "get": "Certificate of Occupancy where required.",
+    "links": [
+     {
+      "l": "Schedule an inspection",
+      "u": "https://www.sandiego.gov/development-services/inspections",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Elyse Lowe",
+    "t": "Director, Development Services",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Leadership",
+    "n": "Gary Geiler",
+    "t": "Assistant Director",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Customer Service Line",
+    "t": "Monday to Friday, 8 a.m. to 3 p.m.",
+    "ph": "(619) 446-5000",
+    "em": ""
+   }
+  ],
+  "office": "Development Services Department, City of San Diego",
+  "links": [
+   {
+    "l": "Staff and service contacts",
+    "u": "https://www.sandiego.gov/development-services/contact",
+    "n": ""
+   },
+   {
+    "l": "Look up a project",
+    "u": "https://opendsd.sandiego.gov/web/approvals/",
+    "n": "OpenDSD"
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.sandiego.gov/development-services/permits/building-permit",
+   "https://www.sandiego.gov/development-services/virtual-appointments",
+   "https://www.sandiego.gov/development-services/about-us"
+  ],
+  "pin": true
+ },
+ {
+  "slug": "san-francisco",
+  "name": "San Francisco",
+  "full": "City and County of San Francisco",
+  "region": "ca",
+  "area": "bay",
+  "ll": [
+   37.77,
+   -122.42
+  ],
+  "aka": [
+   "sf",
+   "mission district",
+   "sunset",
+   "richmond district",
+   "dbi",
+   "94103",
+   "94110",
+   "94114",
+   "94117",
+   "94122"
+  ],
+  "line": "Planning approves first and gives you a letter. You attach that letter to a separate building application, and several agencies review it.",
+  "start": {
+   "l": "Email the Planning counter",
+   "u": "mailto:pic@sfgov.org",
+   "s": "pic@sfgov.org"
+  },
+  "facts": {
+   "first": "SF Planning",
+   "submit": "Project Application by email, then the DBI portal",
+   "account": "PermitSF / DBI portal",
+   "appt": "Walk-in counter. Paid project review by request"
+  },
+  "stages": [
+   {
+    "t": "Ask the Planning counter",
+    "who": "SF Planning",
+    "do": [
+     "Look the address up on the Property Information Map.",
+     "Ask if the project is over the counter or needs intake."
+    ],
+    "you": {
+     "l": "Planning counter",
+     "ph": "(628) 652-7300",
+     "em": "pic@sfgov.org"
+    },
+    "behind": "Planners sort small jobs from ones that need notice, hearings or environmental review.",
+    "get": "Your track.",
+    "links": [
+     {
+      "l": "Property Information Map",
+      "u": "https://sfplanninggis.org/pim/",
+      "n": ""
+     },
+     {
+      "l": "Where to start",
+      "u": "https://sfplanning.org/permits",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Neighbor outreach",
+    "who": "You",
+    "do": [
+     "Hold the pre-application meeting if your project type requires it."
+    ],
+    "you": {
+     "l": "Planning counter",
+     "ph": "(628) 652-7300",
+     "em": "pic@sfgov.org"
+    },
+    "behind": "Staff check the meeting record when you file.",
+    "get": "Proof of outreach for your application.",
+    "links": [
+     {
+      "l": "Pre-application meeting",
+      "u": "https://sfplanning.org/resource/pre-application-meeting",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Some new buildings and additions",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning application",
+    "who": "SF Planning",
+    "do": [
+     "Email the Project Application (PRJ), plans and any supplemental forms to intake."
+    ],
+    "you": {
+     "l": "Planning intake",
+     "ph": "(628) 652-7300",
+     "em": "CPC.Intake@sfgov.org"
+    },
+    "behind": "Staff check completeness, then code, design and environmental rules.",
+    "get": "A Planning Approval Letter.",
+    "links": [
+     {
+      "l": "Project Application",
+      "u": "https://sfplanning.org/resource/prj-application",
+      "n": ""
+     },
+     {
+      "l": "How approval works now",
+      "u": "https://sfplanning.org/updated-planning-approval",
+      "n": ""
+     }
+    ],
+    "time": "30 days for completeness, then 30 for compliance",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Building application",
+    "who": "Building Inspection (DBI)",
+    "do": [
+     "Choose Full Permit or Site Permit. You cannot switch later without refiling.",
+     "Submit PDFs online with the Planning letter attached."
+    ],
+    "you": {
+     "l": "DBI plan review",
+     "ph": "",
+     "em": "SFplanreview@sfgov.org"
+    },
+    "behind": "DBI checks completeness and then asks for the filing fee. Review waits for that payment.",
+    "get": "A permit application number.",
+    "links": [
+     {
+      "l": "In-House Review steps",
+      "u": "https://www.sf.gov/step-by-step--get-building-permit-house-review",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan check",
+    "who": "DBI and other agencies",
+    "do": [
+     "Track the application and answer each agency."
+    ],
+    "you": {
+     "l": "DBI plan review",
+     "ph": "",
+     "em": "SFplanreview@sfgov.org"
+    },
+    "behind": "Planning checks the set against its approval while the others review.",
+    "get": "Comments marked on the electronic set.",
+    "links": [],
+    "time": "Target of 30 business days for 1 to 10 new homes",
+    "cond": "",
+    "fan": [
+     "Building (DBI)",
+     "Planning",
+     "Fire",
+     "Public Works",
+     "Public Utilities (SFPUC)",
+     "Public Health"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then each agency",
+    "do": [
+     "Upload revised PDFs with the Back Check page."
+    ],
+    "you": {
+     "l": "DBI plan review",
+     "ph": "",
+     "em": "SFplanreview@sfgov.org"
+    },
+    "behind": "After three rounds of comments, the project goes to a DBI supervisor.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "DBI and the Permit Center",
+    "do": [
+     "Return the contractor statement and final forms.",
+     "Pay the remaining invoices, including school fees."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "",
+     "em": "PermitSF@sfgov.org"
+    },
+    "behind": "Site Permit holders still need addenda approved before most work can start.",
+    "get": "A Job Card for full permits.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "DBI Inspection",
+    "do": [
+     "Get trade permits at the Permit Center, then book inspections."
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "",
+     "em": "PermitSF@sfgov.org"
+    },
+    "behind": "District inspectors sign the Job Card.",
+    "get": "Final sign-off.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Planning",
+    "n": "Sarah Dennis Phillips",
+    "t": "Planning Director",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Building",
+    "n": "David Kane",
+    "t": "Interim Director, Building Inspection",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Planning counter",
+    "t": "2nd floor, Permit Center",
+    "ph": "(628) 652-7300",
+    "em": "pic@sfgov.org"
+   }
+  ],
+  "office": "49 South Van Ness Avenue, San Francisco, CA 94103",
+  "note": "The Mayor announced in November 2026 that Planning, Building Inspection and the Permit Center will merge into one department. Names and contacts may change.",
+  "links": [
+   {
+    "l": "Planning staff directory",
+    "u": "https://sfplanning.org/staff-directory",
+    "n": ""
+   },
+   {
+    "l": "Permit Center hours",
+    "u": "https://sfplanning.org/location",
+    "n": ""
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://sfplanning.org/permits",
+   "https://sfplanning.org/updated-planning-approval",
+   "https://www.sf.gov/step-by-step--get-building-permit-house-review"
+  ],
+  "pin": true
+ }
+]
