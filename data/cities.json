@@ -75,7 +75,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning applications",
+      "n": "Forms page, with ADU and Development Review applications",
+      "u": "https://www.monroviaca.gov/your-government/community-development/planning/forms-and-fees"
+     }
+    ]
    },
    {
     "t": "Submit to Building",
@@ -101,7 +108,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Plan review and permit applications",
+      "n": "Forms are under Supporting Documents",
+      "u": "https://www.monroviaca.gov/your-government/community-development/building"
+     }
+    ]
    },
    {
     "t": "Plan check",
@@ -283,9 +297,311 @@
   "sources": [
    "https://www.monroviaca.gov/your-government/community-development",
    "https://www.monroviaca.gov/your-government/staff-directory",
-   "https://www.monroviaca.gov/your-government/public-works/applications-permits"
+   "https://www.monroviaca.gov/your-government/public-works/applications-permits",
+   "https://www.monroviaca.gov/your-government/administrative-services/fees",
+   "https://www.monroviaca.gov/your-government/administrative-services/fees",
+   "https://www.monroviaca.gov/your-government/administrative-services/fees"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning review fee",
+    "amt": "Set by schedule",
+    "ex": "",
+    "rows": [
+     [
+      "Where it is listed",
+      "Charges for Services 2026-2027"
+     ],
+     [
+      "In effect since",
+      "July 7, 2026"
+     ],
+     [
+      "Ask for your amount",
+      "(626) 932-5565"
+     ]
+    ],
+    "how": "The City sets a charge for each type of planning application and updates the list every year. Email Planning your project type and ask for the exact amount before you file.",
+    "ul": "Monrovia fee schedule",
+    "u": "https://www.monroviaca.gov/your-government/administrative-services/fees",
+    "cond": ""
+   },
+   {
+    "a": 3,
+    "n": "Plan check fee",
+    "amt": "Set by schedule",
+    "ex": "",
+    "rows": [
+     [
+      "Where it is listed",
+      "Charges for Services 2026-2027"
+     ],
+     [
+      "Ask for your amount",
+      "(626) 932-5581"
+     ]
+    ],
+    "how": "Paid when your plans go in for plan check. Ask Building for an estimate with your square footage and construction cost.",
+    "ul": "Monrovia fee schedule",
+    "u": "https://www.monroviaca.gov/your-government/administrative-services/fees",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Building permit fee",
+    "amt": "Set by schedule",
+    "ex": "",
+    "rows": [
+     [
+      "Where it is listed",
+      "Charges for Services 2026-2027"
+     ],
+     [
+      "Ask for your amount",
+      "(626) 932-5581"
+     ]
+    ],
+    "how": "Paid when the permit is issued. School, water and other agency fees can be separate, so ask for the full list.",
+    "ul": "Monrovia fee schedule",
+    "u": "https://www.monroviaca.gov/your-government/administrative-services/fees",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City staff and departments",
+   "u": "https://www.monroviaca.gov/your-government/staff-directory",
+   "g": [
+    {
+     "g": "City Hall",
+     "p": [
+      {
+       "n": "City Hall",
+       "t": "Main line",
+       "ph": "(626) 932-5550",
+       "em": ""
+      },
+      {
+       "n": "Dylan Feik",
+       "t": "City Manager",
+       "ph": "(626) 932-5585",
+       "em": "dfeik@monroviaca.gov"
+      },
+      {
+       "n": "Lauren Vasquez",
+       "t": "Assistant City Manager",
+       "ph": "(626) 932-5506",
+       "em": "lvasquez@monroviaca.gov"
+      },
+      {
+       "n": "Jocelyn Casas",
+       "t": "Senior Management Analyst",
+       "ph": "(626) 932-5584",
+       "em": ""
+      },
+      {
+       "n": "Alice Atkins",
+       "t": "City Clerk",
+       "ph": "(626) 932-5505",
+       "em": ""
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(626) 932-5516",
+       "em": ""
+      },
+      {
+       "n": "Economic Development",
+       "t": "",
+       "ph": "(626) 932-5506",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "Main line",
+       "ph": "(626) 932-5565",
+       "em": "planning@monroviaca.gov"
+      },
+      {
+       "n": "Building Division",
+       "t": "Main line",
+       "ph": "(626) 932-5581",
+       "em": "building@monroviaca.gov"
+      },
+      {
+       "n": "Business License",
+       "t": "",
+       "ph": "(626) 932-5582",
+       "em": ""
+      },
+      {
+       "n": "Neighborhood Services",
+       "t": "",
+       "ph": "(626) 932-5563",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Public Works",
+     "p": [
+      {
+       "n": "Public Works",
+       "t": "Main line",
+       "ph": "(626) 932-5575",
+       "em": ""
+      },
+      {
+       "n": "Alex Tachiki",
+       "t": "Public Works Director",
+       "ph": "(626) 932-5553",
+       "em": ""
+      },
+      {
+       "n": "Victoria Rocha",
+       "t": "Deputy Director of Public Works",
+       "ph": "(626) 932-5522",
+       "em": ""
+      },
+      {
+       "n": "Christopher Castruita",
+       "t": "Project Manager",
+       "ph": "(626) 256-8224",
+       "em": ""
+      },
+      {
+       "n": "Lena Abdullah",
+       "t": "Management Analyst",
+       "ph": "(626) 932-5574",
+       "em": ""
+      },
+      {
+       "n": "Water counter",
+       "t": "Water service and payments",
+       "ph": "(626) 932-5517",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Fire",
+     "p": [
+      {
+       "n": "Fire Department",
+       "t": "Main line",
+       "ph": "(626) 256-8181",
+       "em": ""
+      },
+      {
+       "n": "Jeremy Sanchez",
+       "t": "Fire Chief",
+       "ph": "(626) 256-8101",
+       "em": "jsanchez@monroviaca.gov"
+      },
+      {
+       "n": "Shawn Morton",
+       "t": "Division Chief, Community Risk Reduction",
+       "ph": "(626) 256-8108",
+       "em": "smorton@monroviaca.gov"
+      },
+      {
+       "n": "Nicholas Board",
+       "t": "Division Chief, Operations",
+       "ph": "(626) 256-8104",
+       "em": "nboard@monroviaca.gov"
+      },
+      {
+       "n": "Christopher Huson",
+       "t": "Division Chief, Training and EMS",
+       "ph": "(626) 256-8113",
+       "em": "chuson@monroviaca.gov"
+      },
+      {
+       "n": "Laura Bednar",
+       "t": "Fire Inspector",
+       "ph": "(626) 256-8110",
+       "em": "lbednar@monroviaca.gov"
+      },
+      {
+       "n": "Julie Liang",
+       "t": "Senior Management Analyst",
+       "ph": "(626) 256-8102",
+       "em": "jliang@monroviaca.gov"
+      },
+      {
+       "n": "Faith Bennett-Dunn",
+       "t": "Administrative Assistant",
+       "ph": "(626) 256-8116",
+       "em": "fbennettdunn@monroviaca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Police and community",
+     "p": [
+      {
+       "n": "Police Department",
+       "t": "Main line",
+       "ph": "(626) 256-8000",
+       "em": ""
+      },
+      {
+       "n": "Sarah Covarrubias",
+       "t": "Chief of Police",
+       "ph": "(626) 256-8041",
+       "em": ""
+      },
+      {
+       "n": "Rebecca Sandoval",
+       "t": "Community Services Director",
+       "ph": "(626) 256-8232",
+       "em": "rsandoval@monroviaca.gov"
+      },
+      {
+       "n": "Community Center",
+       "t": "Recreation",
+       "ph": "(626) 256-8246",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    4
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning applications",
+       "n": "Forms page, with ADU and Development Review applications",
+       "u": "https://www.monroviaca.gov/your-government/community-development/planning/forms-and-fees"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Plan review and permit applications",
+       "n": "Forms are under Supporting Documents",
+       "u": "https://www.monroviaca.gov/your-government/community-development/building"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "la-county",
@@ -402,7 +718,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": "Intake and plan review are separate. Passing the completeness check does not mean the plans are approved."
+    "tip": "Intake and plan review are separate. Passing the completeness check does not mean the plans are approved.",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "DRP base application for filing in person. Online, EPIC-LA asks the same questions",
+      "u": "https://planning.lacounty.gov/wp-content/uploads/2022/10/in-person-base-application.pdf"
+     }
+    ]
    },
    {
     "t": "Certificate of Compliance",
@@ -680,9 +1003,377 @@
    "https://planning.lacounty.gov/epic-la/",
    "https://planning.lacounty.gov/how-do-i/file-an-application/",
    "https://permits.lacounty.gov/permits/building-and-safety/",
-   "https://pw.lacounty.gov/building-and-safety/contactus"
+   "https://pw.lacounty.gov/building-and-safety/contactus",
+   "https://planning.lacounty.gov/fees/",
+   "https://planning.lacounty.gov/fees/",
+   "https://pw.lacounty.gov/bsd/content/fees.aspx",
+   "https://pw.lacounty.gov/bsd/content/fees.aspx",
+   "https://lacounty.gov/government/departments-commissions-and-agencies/los-angeles-county-departments/"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning filing fee",
+    "amt": "$1,496",
+    "ex": "A new house with no exceptions",
+    "rows": [
+     [
+      "Residential site plan review, ministerial",
+      "$1,496"
+     ],
+     [
+      "Discretionary site plan review",
+      "$1,611"
+     ],
+     [
+      "Yard modification",
+      "$3,545"
+     ],
+     [
+      "Conditional use permit",
+      "$15,873"
+     ]
+    ],
+    "how": "A flat fee for each application type. Bigger cases add Fire, Public Works or environmental review fees on top. In effect since March 1, 2026.",
+    "ul": "DRP filing fees",
+    "u": "https://planning.lacounty.gov/fees/",
+    "cond": ""
+   },
+   {
+    "a": 3,
+    "n": "Certificate of Compliance fee",
+    "amt": "$3,196",
+    "ex": "",
+    "rows": [
+     [
+      "Certificate of Compliance",
+      "$3,196"
+     ],
+     [
+      "Later request that needs recording",
+      "$1,338"
+     ]
+    ],
+    "how": "A flat fee, charged only if your lot needs the certificate. In effect since March 1, 2026.",
+    "ul": "DRP filing fees",
+    "u": "https://planning.lacounty.gov/fees/",
+    "cond": "Only if your lot needs one"
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "$3,674",
+    "ex": "A new house the County values at $300,000",
+    "rows": [
+     [
+      "Plan check, energy check included",
+      "$3,674"
+     ]
+    ],
+    "how": "Read from the County table by construction value. The energy check adds 10 percent. Disabled access review adds more when it applies. In effect since July 1, 2026.",
+    "ul": "County building fees",
+    "u": "https://pw.lacounty.gov/bsd/content/fees.aspx",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Building permit fee",
+    "amt": "$7,019",
+    "ex": "A new house the County values at $300,000",
+    "rows": [
+     [
+      "Base permit from the table",
+      "$4,361"
+     ],
+     [
+      "House permit, all trades (1.6 times base)",
+      "$6,978"
+     ],
+     [
+      "Issuance fee",
+      "$41.35"
+     ]
+    ],
+    "how": "One combined permit covers building, electrical, plumbing and mechanical for a house, at 1.6 times the base fee. School, library, sewer and other agency fees are separate.",
+    "ul": "County building fees",
+    "u": "https://pw.lacounty.gov/bsd/content/fees.aspx",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "County departments",
+   "u": "https://lacounty.gov/government/departments-commissions-and-agencies/los-angeles-county-departments/",
+   "g": [
+    {
+     "g": "Every County department",
+     "p": [
+      {
+       "n": "Aging and Disabilities",
+       "t": "Maral Karaccusian, Director",
+       "ph": "(213) 291-0028",
+       "em": "info@ad.lacounty.gov"
+      },
+      {
+       "n": "Agricultural Commissioner / Weights & Measures",
+       "t": "Kurt Floren",
+       "ph": "(626) 575-5451",
+       "em": "feedback@acwm.lacounty.gov"
+      },
+      {
+       "n": "Alternate Public Defender",
+       "t": "Erika Anzoategui, Director, Alternate Public Defender",
+       "ph": "(213) 974-6626",
+       "em": "lacapd@apd.lacounty.gov"
+      },
+      {
+       "n": "Animal Care & Control",
+       "t": "Marcia Mayeda, Director",
+       "ph": "(562) 728-4610",
+       "em": "animalinfo@animalcare.lacounty.gov"
+      },
+      {
+       "n": "Arts and Culture",
+       "t": "Kristin Sakoda, Director",
+       "ph": "(213) 202-5858",
+       "em": "communications@arts.lacounty.gov"
+      },
+      {
+       "n": "Assessor",
+       "t": "Jeffrey Prang",
+       "ph": "(213) 974-3211",
+       "em": ""
+      },
+      {
+       "n": "Auditor-Controller",
+       "t": "Oscar Valdez, Auditor-Controller",
+       "ph": "(213) 974-8302",
+       "em": "constituent@auditor.lacounty.gov"
+      },
+      {
+       "n": "Beaches & Harbors",
+       "t": "Gary Jones, Director",
+       "ph": "(424) 526-7771",
+       "em": "info@bh.lacounty.gov"
+      },
+      {
+       "n": "Chief Executive Office",
+       "t": "Joseph M. Nicchitta, Chief Executive Officer",
+       "ph": "(213) 974-1101",
+       "em": "info@lacounty.gov"
+      },
+      {
+       "n": "Child Support Services",
+       "t": "Genie Chough, Interim Director",
+       "ph": "(323) 889-3400",
+       "em": "cservice@cssd.lacounty.gov"
+      },
+      {
+       "n": "Children & Family Services",
+       "t": "Lisa E. Mandel, Interim Director, DCFS",
+       "ph": "(213) 351-5507",
+       "em": "pinquiries@dcfs.lacounty.gov"
+      },
+      {
+       "n": "Consumer & Business Affairs",
+       "t": "Rafael Carbajal, Director",
+       "ph": "(213) 974-9750",
+       "em": "dcba@dcba.lacounty.gov"
+      },
+      {
+       "n": "County Counsel",
+       "t": "Dawyn R. Harrison, County Counsel",
+       "ph": "(213) 974-1811",
+       "em": "reply@counsel.lacounty.gov"
+      },
+      {
+       "n": "District Attorney",
+       "t": "Nathan J. Hochman, District Attorney",
+       "ph": "(213) 974-3512",
+       "em": "info@da.lacounty.gov"
+      },
+      {
+       "n": "Economic Opportunity",
+       "t": "Kelly LoBianco, Director",
+       "ph": "",
+       "em": "deo@opportunity.lacounty.gov"
+      },
+      {
+       "n": "Executive Office, Board of Supervisors",
+       "t": "Edward Yen, Executive Officer",
+       "ph": "(213) 974-1401",
+       "em": "executiveoffice@bos.lacounty.gov"
+      },
+      {
+       "n": "Fire Department",
+       "t": "Anthony C. Marrone, Fire Chief",
+       "ph": "(323) 881-2401",
+       "em": "info@fire.lacounty.gov"
+      },
+      {
+       "n": "Health Services",
+       "t": "Dr. Christina R. Ghaly, Director",
+       "ph": "(213) 240-8101",
+       "em": "dhsportal@dhs.lacounty.gov"
+      },
+      {
+       "n": "Homeless Services & Housing",
+       "t": "Sarah Mahin, Director",
+       "ph": "(213) 752-1900",
+       "em": "info@hsh.lacounty.gov"
+      },
+      {
+       "n": "Human Resources",
+       "t": "Lisa M. Garrett, Director",
+       "ph": "(213) 974-2406",
+       "em": "info@hr.lacounty.gov"
+      },
+      {
+       "n": "Internal Services",
+       "t": "Michael Owh, Director",
+       "ph": "(323) 267-2101",
+       "em": "isd@isd.lacounty.gov"
+      },
+      {
+       "n": "Justice Care and Opportunities",
+       "t": "Judge Songhai Armstead, Ret., Director",
+       "ph": "(213) 584-4316",
+       "em": "info@jcod.lacounty.gov"
+      },
+      {
+       "n": "Library",
+       "t": "Skye Patrick, Library Director",
+       "ph": "(562) 940-8400",
+       "em": "info@library.lacounty.gov"
+      },
+      {
+       "n": "Medical Examiner",
+       "t": "Dr. Odey C. Ukpo, Chief Medical Examiner/Coroner",
+       "ph": "(323) 343-0520",
+       "em": "info@me.lacounty.gov"
+      },
+      {
+       "n": "Mental Health",
+       "t": "Lisa H. Wong, PSY.D., Director",
+       "ph": "(213) 738-3700",
+       "em": "pio@dmh.lacounty.gov"
+      },
+      {
+       "n": "Military & Veterans Affairs",
+       "t": "Jim Zenner, LCSW, Director",
+       "ph": "(213) 765-9678",
+       "em": "jzenner@mva.lacounty.gov"
+      },
+      {
+       "n": "Museum of Art",
+       "t": "Michael Govan, Director & CEO",
+       "ph": "(323) 857-6001",
+       "em": "publicinfo@lacma.org"
+      },
+      {
+       "n": "Natural History Museum",
+       "t": "Dr. Lori Bettison-Varga, President and Director",
+       "ph": "(213) 763-3301",
+       "em": "info@nhm.org"
+      },
+      {
+       "n": "Parks & Recreation",
+       "t": "Norma García-González, Director",
+       "ph": "(626) 602-8711",
+       "em": ""
+      },
+      {
+       "n": "Probation",
+       "t": "Guillermo Viera Rosa, Chief Probation Officer",
+       "ph": "(562) 940-2501",
+       "em": ""
+      },
+      {
+       "n": "Public Defender",
+       "t": "Ricardo D. Garcia, Public Defender",
+       "ph": "(213) 974-2811",
+       "em": "pubdef@lacopubdef.gov"
+      },
+      {
+       "n": "Public Health",
+       "t": "Dr. Barbara Ferrer, Director",
+       "ph": "(213) 240-8117",
+       "em": "phwebmaster@ph.lacounty.gov"
+      },
+      {
+       "n": "Public Social Services",
+       "t": "Jackie Contreras, PhD, Director",
+       "ph": "(866) 613-3777",
+       "em": ""
+      },
+      {
+       "n": "Public Works",
+       "t": "Mark Pestrella, Director",
+       "ph": "(626) 458-4002",
+       "em": "info@dpw.lacounty.gov"
+      },
+      {
+       "n": "Regional Planning",
+       "t": "Amy J. Bodek, Director",
+       "ph": "(213) 974-6401",
+       "em": "info@planning.lacounty.gov"
+      },
+      {
+       "n": "Registrar-Recorder / County Clerk",
+       "t": "Dean C. Logan, Registrar-Recorder/County Clerk",
+       "ph": "(562) 462-2716",
+       "em": "recorder@rrcc.lacounty.gov"
+      },
+      {
+       "n": "Sheriff",
+       "t": "Robert G. Luna, Sheriff",
+       "ph": "(213) 229-1850",
+       "em": ""
+      },
+      {
+       "n": "Treasurer & Tax Collector",
+       "t": "Elizabeth Buenrostro Ginsberg, Treasurer & Tax Collector",
+       "ph": "(213) 974-2101",
+       "em": ""
+      },
+      {
+       "n": "Youth Development",
+       "t": "David J. Carroll, Director",
+       "ph": "",
+       "em": "info@dyd.lacounty.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "DRP base application for filing in person. Online, EPIC-LA asks the same questions",
+       "u": "https://planning.lacounty.gov/wp-content/uploads/2022/10/in-person-base-application.pdf"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application, online",
+       "n": "Filled in on the portal, no form to download",
+       "u": "https://losangelescountyca-energovweb.tylerhost.net/apps/selfservice#/home"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "los-angeles",
@@ -818,7 +1509,14 @@
     "time": "",
     "cond": "Only if you need an entitlement",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application forms",
+      "n": "City Planning forms page",
+      "u": "https://planning.lacity.gov/project-review/application-forms"
+     }
+    ]
    },
    {
     "t": "Submit to ePlanLA",
@@ -849,7 +1547,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "LADBS form PC/STR/App.01",
+      "u": "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/application-for-building-permit-or-grading-and-certificate-of-occupancy-pc-str-app01.pdf"
+     }
+    ]
    },
    {
     "t": "Pay and get assigned",
@@ -1058,9 +1763,228 @@
    "https://dbs.lacity.gov/services/plan-review-permitting",
    "https://planning.lacity.gov/project-review/appointments",
    "https://appointments.lacity.org/apptsys/Public/Account",
-   "https://dbs.lacity.gov/our-organization/ladbs-senior-managers"
+   "https://dbs.lacity.gov/our-organization/ladbs-senior-managers",
+   "https://planning.lacity.gov/project-review/fee-estimator",
+   "https://codelibrary.amlegal.com/codes/los_angeles/latest/lamc/0-0-0-173237",
+   "https://dbs.lacity.gov/services/pay-fees/permit-fee-calculator",
+   "https://lacity.gov/directory"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 2,
+    "n": "City Planning filing fee",
+    "amt": "$221 to $19,860",
+    "ex": "",
+    "rows": [
+     [
+      "Building permit clearance, minor",
+      "$221"
+     ],
+     [
+      "Building permit clearance, major",
+      "$1,214"
+     ],
+     [
+      "Class 2 conditional use permit",
+      "$19,860"
+     ]
+    ],
+    "how": "A base fee for each application type, plus City surcharges. These amounts are from the new zoning code schedule. Most of the city is still under the older code, which has its own table, so confirm with the counter. Updated February 23, 2026.",
+    "ul": "City Planning fee page",
+    "u": "https://planning.lacity.gov/project-review/fee-estimator",
+    "cond": "Only if you need City Planning"
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "$1,431",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "Base permit fee, with 10% energy",
+      "$1,590"
+     ],
+     [
+      "Plan check, 90% of that",
+      "$1,431"
+     ]
+    ],
+    "how": "Plan check is 90 percent of the building permit fee. The permit fee comes from Table 1-A of the City code, by construction value. City surcharges are added on top.",
+    "ul": "LAMC Table 1-A",
+    "u": "https://codelibrary.amlegal.com/codes/los_angeles/latest/lamc/0-0-0-173237",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Building permit fee",
+    "amt": "$2,623",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "Base: $395 plus $3.50 per $1,000",
+      "$1,445"
+     ],
+     [
+      "Energy, 10%",
+      "$145"
+     ],
+     [
+      "House permit, all trades (165%)",
+      "$2,623"
+     ]
+    ],
+    "how": "A house pays one combined permit at 165 percent of the base fee. School, sewer, park and housing fees are separate and can be larger than the permit itself. The LADBS calculator gives your own estimate.",
+    "ul": "LADBS fee calculator",
+    "u": "https://dbs.lacity.gov/services/pay-fees/permit-fee-calculator",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City departments",
+   "u": "https://lacity.gov/directory",
+   "g": [
+    {
+     "g": "Building and planning",
+     "p": [
+      {
+       "n": "LADBS",
+       "t": "Building and Safety",
+       "ph": "(888) 524-2845",
+       "em": ""
+      },
+      {
+       "n": "City Planning, Metro",
+       "t": "Public counter",
+       "ph": "(213) 482-7077",
+       "em": "planning.figcounter@lacity.org"
+      },
+      {
+       "n": "City Planning, Valley",
+       "t": "Public counter",
+       "ph": "(818) 374-5050",
+       "em": "planning.valleycounter@lacity.org"
+      },
+      {
+       "n": "City Planning, South LA",
+       "t": "Public counter",
+       "ph": "(213) 978-1465",
+       "em": "planning.southla@lacity.org"
+      },
+      {
+       "n": "Los Angeles Housing Department",
+       "t": "Rent, code and affordable housing",
+       "ph": "(866) 557-7368",
+       "em": ""
+      },
+      {
+       "n": "Housing Authority (HACLA)",
+       "t": "",
+       "ph": "(213) 252-2500",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Public Works",
+     "p": [
+      {
+       "n": "Bureau of Engineering",
+       "t": "Main line",
+       "ph": "(213) 485-5084",
+       "em": ""
+      },
+      {
+       "n": "Bureau of Engineering",
+       "t": "Street use permits",
+       "ph": "(213) 847-6000",
+       "em": ""
+      },
+      {
+       "n": "Bureau of Engineering",
+       "t": "West Los Angeles district",
+       "ph": "(310) 575-8384",
+       "em": ""
+      },
+      {
+       "n": "Bureau of Engineering",
+       "t": "Flood clearance",
+       "ph": "(213) 485-4820",
+       "em": "eng.nfip@lacity.org"
+      },
+      {
+       "n": "LA Sanitation",
+       "t": "Sewer, trash and stormwater",
+       "ph": "(800) 773-2489",
+       "em": ""
+      },
+      {
+       "n": "StreetsLA",
+       "t": "Street and tree services",
+       "ph": "(800) 996-2489",
+       "em": ""
+      },
+      {
+       "n": "Bureau of Contract Administration",
+       "t": "Public works inspection",
+       "ph": "(213) 847-1922",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Utilities and general",
+     "p": [
+      {
+       "n": "LADWP",
+       "t": "Customer service",
+       "ph": "(800) 342-5397",
+       "em": ""
+      },
+      {
+       "n": "LADWP",
+       "t": "Real Estate Division",
+       "ph": "(213) 367-0562",
+       "em": ""
+      },
+      {
+       "n": "311",
+       "t": "Any City service",
+       "ph": "(213) 473-3231",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application forms",
+       "n": "City Planning forms page",
+       "u": "https://planning.lacity.gov/project-review/application-forms"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "LADBS form PC/STR/App.01",
+       "u": "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/application-for-building-permit-or-grading-and-certificate-of-occupancy-pc-str-app01.pdf"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "pasadena",
@@ -1142,7 +2066,14 @@
     "time": "",
     "cond": "Older or larger projects",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "Planning Division master application",
+      "u": "https://www.cityofpasadena.net/wp-content/uploads/sites/30/Master-Application.pdf"
+     }
+    ]
    },
    {
     "t": "Submit online",
@@ -1331,9 +2262,283 @@
   "sources": [
    "https://www.cityofpasadena.net/planning/permit-center/apply-for-permit/",
    "https://www.cityofpasadena.net/planning/permit-center/permit-center-online/",
-   "https://www.cityofpasadena.net/planning/general-contact-information/"
+   "https://www.cityofpasadena.net/planning/general-contact-information/",
+   "https://www.cityofpasadena.net/finance/wp-content/uploads/sites/27/FY-2027-General-Fee-Schedule-Adopted.pdf",
+   "https://www.cityofpasadena.net/finance/wp-content/uploads/sites/27/FY-2027-General-Fee-Schedule-Adopted.pdf",
+   "https://www.cityofpasadena.net/finance/wp-content/uploads/sites/27/FY-2027-General-Fee-Schedule-Adopted.pdf",
+   "https://www.cityofpasadena.net/contact/"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 2,
+    "n": "Design review fee",
+    "amt": "$353 to $5,214",
+    "ex": "",
+    "rows": [
+     [
+      "Minor work, such as signs or paint",
+      "$353"
+     ],
+     [
+      "Major work on an existing building, staff",
+      "$2,921"
+     ],
+     [
+      "Major work, commission",
+      "$5,214"
+     ]
+    ],
+    "how": "A flat fee for each review type. Staff may add a preliminary plan check fee. Fiscal year 2027 amounts.",
+    "ul": "Pasadena fee schedule (PDF)",
+    "u": "https://www.cityofpasadena.net/finance/wp-content/uploads/sites/27/FY-2027-General-Fee-Schedule-Adopted.pdf",
+    "cond": "Only if you need design review"
+   },
+   {
+    "a": 3,
+    "n": "Plan check fee",
+    "amt": "$6,823",
+    "ex": "A new house the city values at $300,000, if all six review it",
+    "rows": [
+     [
+      "Building",
+      "$4,407"
+     ],
+     [
+      "Fire",
+      "$904"
+     ],
+     [
+      "Public Works",
+      "$521"
+     ],
+     [
+      "Current Planning",
+      "$397"
+     ],
+     [
+      "Transportation",
+      "$355"
+     ],
+     [
+      "Design and Historic",
+      "$239"
+     ]
+    ],
+    "how": "Each department charges its own plan check fee by construction value. Building is $2,607 for the first $100,000, then $9 for each extra $1,000. Not every project goes to all six. Some ADUs get half off.",
+    "ul": "Pasadena fee schedule (PDF)",
+    "u": "https://www.cityofpasadena.net/finance/wp-content/uploads/sites/27/FY-2027-General-Fee-Schedule-Adopted.pdf",
+    "cond": ""
+   },
+   {
+    "a": 5,
+    "n": "Building permit fee",
+    "amt": "$2,938",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "First $100,000 of value",
+      "$1,738"
+     ],
+     [
+      "$6 for each extra $1,000",
+      "$1,200"
+     ]
+    ],
+    "how": "Based on construction value. General plan and technology fees each add 0.5 percent of the value, and are waived for certain ADUs.",
+    "ul": "Pasadena fee schedule (PDF)",
+    "u": "https://www.cityofpasadena.net/finance/wp-content/uploads/sites/27/FY-2027-General-Fee-Schedule-Adopted.pdf",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City departments",
+   "u": "https://www.cityofpasadena.net/contact/",
+   "g": [
+    {
+     "g": "City departments",
+     "p": [
+      {
+       "n": "City Service Center",
+       "t": "Any City service",
+       "ph": "(626) 744-7311",
+       "em": ""
+      },
+      {
+       "n": "City Manager",
+       "t": "",
+       "ph": "(626) 744-4333",
+       "em": ""
+      },
+      {
+       "n": "City Attorney and Prosecutor",
+       "t": "",
+       "ph": "(626) 744-4141",
+       "em": ""
+      },
+      {
+       "n": "City Clerk",
+       "t": "",
+       "ph": "(626) 744-4124",
+       "em": ""
+      },
+      {
+       "n": "Finance",
+       "t": "",
+       "ph": "(626) 744-4355",
+       "em": ""
+      },
+      {
+       "n": "Fire Department",
+       "t": "",
+       "ph": "(626) 744-4655",
+       "em": ""
+      },
+      {
+       "n": "Housing",
+       "t": "",
+       "ph": "(626) 744-8300",
+       "em": ""
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(626) 744-4366",
+       "em": ""
+      },
+      {
+       "n": "Information Technology",
+       "t": "",
+       "ph": "(626) 744-4220",
+       "em": ""
+      },
+      {
+       "n": "Library",
+       "t": "",
+       "ph": "(626) 744-4066",
+       "em": ""
+      },
+      {
+       "n": "Parks and Recreation",
+       "t": "",
+       "ph": "(626) 744-4386",
+       "em": ""
+      },
+      {
+       "n": "Planning",
+       "t": "",
+       "ph": "(626) 744-6646",
+       "em": ""
+      },
+      {
+       "n": "Police",
+       "t": "",
+       "ph": "(626) 744-4501",
+       "em": ""
+      },
+      {
+       "n": "Public Health",
+       "t": "",
+       "ph": "(626) 744-6005",
+       "em": ""
+      },
+      {
+       "n": "Public Works",
+       "t": "",
+       "ph": "(626) 744-7311",
+       "em": ""
+      },
+      {
+       "n": "Rent Stabilization",
+       "t": "",
+       "ph": "(626) 744-7999",
+       "em": ""
+      },
+      {
+       "n": "Transportation",
+       "t": "",
+       "ph": "(626) 744-8747",
+       "em": ""
+      },
+      {
+       "n": "Water and Power",
+       "t": "Customer service",
+       "ph": "(626) 744-4005",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Useful for permits",
+     "p": [
+      {
+       "n": "Public Works permit counter",
+       "t": "175 N. Garfield Avenue",
+       "ph": "(626) 744-4195",
+       "em": ""
+      },
+      {
+       "n": "Historic Preservation",
+       "t": "",
+       "ph": "(626) 744-4011",
+       "em": ""
+      },
+      {
+       "n": "Code Enforcement",
+       "t": "",
+       "ph": "(626) 744-8633",
+       "em": ""
+      },
+      {
+       "n": "Business Licenses",
+       "t": "",
+       "ph": "(626) 744-4166",
+       "em": ""
+      },
+      {
+       "n": "Power emergencies",
+       "t": "",
+       "ph": "(626) 744-4673",
+       "em": ""
+      },
+      {
+       "n": "Water emergencies",
+       "t": "",
+       "ph": "(626) 744-4138",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    4
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "Planning Division master application",
+       "u": "https://www.cityofpasadena.net/wp-content/uploads/sites/30/Master-Application.pdf"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application, online",
+       "n": "Filled in on the portal, no form to download",
+       "u": "https://mypermits.cityofpasadena.net/EnerGov_Prod/SelfService#/"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "arcadia",
@@ -1412,7 +2617,19 @@
     "time": "",
     "cond": "If your project needs design or zoning approval",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "Single-family site plan and design review",
+      "u": "https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Building%20Services/Applications%20and%20Forms/Planning%20Services/Planning%20Apps%20and%20Forms%2026%20-27/SFADR%20Application%20-%207-%202026%20FILLABLE.pdf?t=202607201411380"
+     },
+     {
+      "l": "ADU application (PDF)",
+      "n": "Accessory dwelling unit permit",
+      "u": "https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Building%20Services/Applications%20and%20Forms/Planning%20Services/Planning%20Apps%20and%20Forms%2026%20-27/ADU%20Permit%207-2026%20FILLABLE.pdf?t=202607021423380"
+     }
+    ]
    },
    {
     "t": "Submit to Building",
@@ -1438,7 +2655,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "Building and plan check application",
+      "u": "https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Building%20Services/Applications%20and%20Forms/Building%20and%20Construction/Building-Plan%20Check%20Application.pdf?t=202512111246480"
+     }
+    ]
    },
    {
     "t": "Plan check",
@@ -1532,6 +2756,13 @@
   ],
   "people": [
    {
+    "n": "Lisa Flores",
+    "t": "Development Services Director",
+    "ph": "(626) 574-5445",
+    "em": "lflores@ArcadiaCA.gov",
+    "g": ""
+   },
+   {
     "g": "Planning",
     "n": "Jared Rosengren",
     "t": "Deputy Development Services Director",
@@ -1590,9 +2821,412 @@
   "checked": "2026-12-22",
   "sources": [
    "https://www.arcadiaca.gov/government/development_services/building_services/plan_check_information.php",
-   "https://www.arcadiaca.gov/government/development_services/planning_zoning_services/index.php"
+   "https://www.arcadiaca.gov/government/development_services/planning_zoning_services/index.php",
+   "https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Planning%20and%20Zoning%20Services/Planning%20Fees/Planning%20Fees%207-1-26.pdf",
+   "https://www.arcadiaca.gov/Document%20Center/Government/City%20Clerk/Agenda%20and%20Minutes/2026/2026-04-21_CC_Meeting_Agenda.pdf?t=202604162039360",
+   "https://www.arcadiaca.gov/Document%20Center/Government/City%20Clerk/Agenda%20and%20Minutes/2026/2026-04-21_CC_Meeting_Agenda.pdf?t=202604162039360",
+   "https://www.arcadiaca.gov/government/development_services/index.php"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning application fee",
+    "amt": "$2,882",
+    "ex": "A new house",
+    "rows": [
+     [
+      "New single-family house",
+      "$2,882"
+     ],
+     [
+      "House remodel or addition",
+      "$1,452"
+     ],
+     [
+      "SB 9 two-unit",
+      "$2,076"
+     ],
+     [
+      "New multifamily, up to 20 units",
+      "$3,530"
+     ]
+    ],
+    "how": "A flat fee for each type of site plan and design review. In effect since July 1, 2026.",
+    "ul": "Arcadia planning fees (PDF)",
+    "u": "https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Planning%20and%20Zoning%20Services/Planning%20Fees/Planning%20Fees%207-1-26.pdf",
+    "cond": ""
+   },
+   {
+    "a": 3,
+    "n": "Plan check fee",
+    "amt": "65% of the permit fee",
+    "ex": "",
+    "rows": [
+     [
+      "Plan review",
+      "65% of the permit fee"
+     ],
+     [
+      "Energy review",
+      "20% of the permit fee"
+     ],
+     [
+      "Fire review, house",
+      "$380"
+     ]
+    ],
+    "how": "Paid when plans go in. Building works it out from the fair market value of the project, then takes 65 percent for plan review and 20 percent for energy. The fire fee is on the Fire Prevention schedule.",
+    "ul": "Council report with the fee table (PDF)",
+    "u": "https://www.arcadiaca.gov/Document%20Center/Government/City%20Clerk/Agenda%20and%20Minutes/2026/2026-04-21_CC_Meeting_Agenda.pdf?t=202604162039360",
+    "cond": ""
+   },
+   {
+    "a": 5,
+    "n": "Building permit fee",
+    "amt": "From $1,441",
+    "ex": "",
+    "rows": [
+     [
+      "Base, at $100,000 of value",
+      "$1,441"
+     ],
+     [
+      "Then, for each extra $1,000",
+      "Ask Building"
+     ],
+     [
+      "Issuing fee",
+      "$70"
+     ]
+    ],
+    "how": "Based on construction value. Electrical, plumbing and mechanical permits are priced by the item. Call (626) 574-5416 with your value for the exact total.",
+    "ul": "Council report with the fee table (PDF)",
+    "u": "https://www.arcadiaca.gov/Document%20Center/Government/City%20Clerk/Agenda%20and%20Minutes/2026/2026-04-21_CC_Meeting_Agenda.pdf?t=202604162039360",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City staff and departments",
+   "u": "https://www.arcadiaca.gov/government/development_services/index.php",
+   "g": [
+    {
+     "g": "Development Services",
+     "p": [
+      {
+       "n": "Lisa Flores",
+       "t": "Development Services Director",
+       "ph": "(626) 574-5445",
+       "em": "lflores@ArcadiaCA.gov"
+      },
+      {
+       "n": "Administration",
+       "t": "General line",
+       "ph": "(626) 574-5415",
+       "em": "DSD@ArcadiaCA.gov"
+      },
+      {
+       "n": "Business License",
+       "t": "",
+       "ph": "(626) 574-5430",
+       "em": "BL@ArcadiaCA.gov"
+      },
+      {
+       "n": "Economic Development",
+       "t": "",
+       "ph": "(626) 574-5409",
+       "em": "EconDev@ArcadiaCA.gov"
+      },
+      {
+       "n": "Jeramie Brogan",
+       "t": "Housing",
+       "ph": "(626) 294-4844",
+       "em": "jbrogan@ArcadiaCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Jared Rosengren",
+       "t": "Deputy Development Services Director",
+       "ph": "(626) 821-4338",
+       "em": "jrosengren@ArcadiaCA.gov"
+      },
+      {
+       "n": "Fiona Graham",
+       "t": "Planning Services Manager",
+       "ph": "(626) 574-5442",
+       "em": "fgraham@ArcadiaCA.gov"
+      },
+      {
+       "n": "Edwin Arreola",
+       "t": "Senior Planner",
+       "ph": "(626) 821-4334",
+       "em": "earreola@ArcadiaCA.gov"
+      },
+      {
+       "n": "Melissa Chipres",
+       "t": "Senior Planner",
+       "ph": "(626) 574-5447",
+       "em": "mchipres@ArcadiaCA.gov"
+      },
+      {
+       "n": "Gary Yesayan",
+       "t": "Associate Planner",
+       "ph": "(626) 574-5422",
+       "em": "gyesayan@ArcadiaCA.gov"
+      },
+      {
+       "n": "Ivette Torres",
+       "t": "Senior Administrative Assistant",
+       "ph": "(626) 574-5423",
+       "em": "Planning@ArcadiaCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building",
+     "p": [
+      {
+       "n": "Matthew Brewer",
+       "t": "Senior Building Inspector",
+       "ph": "(626) 574-5418",
+       "em": "mbrewer@ArcadiaCA.gov"
+      },
+      {
+       "n": "Eric Pagliotti",
+       "t": "Building Inspector",
+       "ph": "(626) 574-5448",
+       "em": "epagliotti@ArcadiaCA.gov"
+      },
+      {
+       "n": "Christine Martinez",
+       "t": "Building Inspector",
+       "ph": "(626) 574-5449",
+       "em": "cmartinez@ArcadiaCA.gov"
+      },
+      {
+       "n": "Ali Doudar",
+       "t": "Building Plans Examiner",
+       "ph": "(626) 574-5419",
+       "em": "adoudar@ArcadiaCA.gov"
+      },
+      {
+       "n": "Mya Lopez",
+       "t": "Building Technician I",
+       "ph": "(626) 574-5417",
+       "em": "Mya.lopez@ArcadiaCA.gov"
+      },
+      {
+       "n": "George Murakami",
+       "t": "Building Technician",
+       "ph": "(626) 574-5413",
+       "em": "gmurakami@ArcadiaCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Engineering",
+     "p": [
+      {
+       "n": "Engineering",
+       "t": "Main line",
+       "ph": "(626) 574-5411",
+       "em": "DSD@ArcadiaCA.gov"
+      },
+      {
+       "n": "Johnathan Doojphibulpol",
+       "t": "Principal Civil Engineer",
+       "ph": "(626) 574-5484",
+       "em": "JDoojphibulpol@ArcadiaCA.gov"
+      },
+      {
+       "n": "Ryan Huey",
+       "t": "Associate Civil Engineer",
+       "ph": "(626) 574-5486",
+       "em": "rhuey@ArcadiaCA.gov"
+      },
+      {
+       "n": "Cong Chen",
+       "t": "Assistant Engineer",
+       "ph": "(626) 574-5488",
+       "em": "cchen@ArcadiaCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Code Services",
+     "p": [
+      {
+       "n": "Kenneth Fields, CBO, CASp",
+       "t": "Building Official",
+       "ph": "(626) 574-5432",
+       "em": "kfields@ArcadiaCA.gov"
+      },
+      {
+       "n": "Iris Cisneros",
+       "t": "Administrative Assistant",
+       "ph": "(626) 574-5493",
+       "em": "icisneros@ArcadiaCA.gov"
+      },
+      {
+       "n": "Matthew Perreault",
+       "t": "Code Services Supervisor",
+       "ph": "(626) 574-5436",
+       "em": "mperreault@ArcadiaCA.gov"
+      },
+      {
+       "n": "Gustavo Villa",
+       "t": "Code Services Officer",
+       "ph": "(626) 574-5421",
+       "em": "gvilla@ArcadiaCA.gov"
+      },
+      {
+       "n": "Mark Rodriguez",
+       "t": "Senior Code Services Officer",
+       "ph": "(626) 574-5452",
+       "em": "marodriguez@ArcadiaCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "City Hall and other departments",
+     "p": [
+      {
+       "n": "City Hall",
+       "t": "Main line",
+       "ph": "(626) 574-5400",
+       "em": ""
+      },
+      {
+       "n": "Dominic Lazzaretto",
+       "t": "City Manager",
+       "ph": "(626) 574-5401",
+       "em": "domlazz@ArcadiaCA.gov"
+      },
+      {
+       "n": "Justine Bruno",
+       "t": "Deputy City Manager",
+       "ph": "(626) 574-5433",
+       "em": "jbruno@ArcadiaCA.gov"
+      },
+      {
+       "n": "Linda Rodriguez, CMC",
+       "t": "City Clerk",
+       "ph": "(626) 574-5454",
+       "em": "lrodriguez@ArcadiaCA.gov"
+      },
+      {
+       "n": "Rachelle Arellano, CMC",
+       "t": "Assistant City Clerk",
+       "ph": "(626) 574-5453",
+       "em": "rarellano@ArcadiaCA.gov"
+      },
+      {
+       "n": "Finance",
+       "t": "",
+       "ph": "(626) 574-5424",
+       "em": "ASD@ArcadiaCA.gov"
+      },
+      {
+       "n": "Information Technology",
+       "t": "",
+       "ph": "(626) 574-5489",
+       "em": "IT@ArcadiaCA.gov"
+      },
+      {
+       "n": "Purchasing",
+       "t": "",
+       "ph": "(626) 574-5429",
+       "em": "Purchasing@ArcadiaCA.gov"
+      },
+      {
+       "n": "Daniel Durham",
+       "t": "Human Resources Director",
+       "ph": "(626) 574-5405",
+       "em": "HR@ArcadiaCA.gov"
+      },
+      {
+       "n": "Fire Department",
+       "t": "Non-emergency",
+       "ph": "(626) 574-5111",
+       "em": "ArcadiaFire@ArcadiaCA.gov"
+      },
+      {
+       "n": "Fire Prevention",
+       "t": "",
+       "ph": "(626) 574-5104",
+       "em": "FirePrevention@ArcadiaCA.gov"
+      },
+      {
+       "n": "Police",
+       "t": "Dispatch",
+       "ph": "(626) 574-5123",
+       "em": ""
+      },
+      {
+       "n": "Public Works Services",
+       "t": "Water service and meters",
+       "ph": "(626) 254-2720",
+       "em": ""
+      },
+      {
+       "n": "Utility Billing",
+       "t": "",
+       "ph": "(626) 254-2700",
+       "em": ""
+      },
+      {
+       "n": "Recreation",
+       "t": "",
+       "ph": "(626) 574-5113",
+       "em": "recreation@arcadiaca.gov"
+      },
+      {
+       "n": "Library",
+       "t": "",
+       "ph": "(626) 821-5567",
+       "em": "PublicLibrary@ArcadiaCA.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    4
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "Single-family site plan and design review",
+       "u": "https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Building%20Services/Applications%20and%20Forms/Planning%20Services/Planning%20Apps%20and%20Forms%2026%20-27/SFADR%20Application%20-%207-%202026%20FILLABLE.pdf?t=202607201411380"
+      },
+      {
+       "l": "ADU application (PDF)",
+       "n": "Accessory dwelling unit permit",
+       "u": "https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Building%20Services/Applications%20and%20Forms/Planning%20Services/Planning%20Apps%20and%20Forms%2026%20-27/ADU%20Permit%207-2026%20FILLABLE.pdf?t=202607021423380"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "Building and plan check application",
+       "u": "https://www.arcadiaca.gov/Document%20Center/Government/Development%20Services/Building%20Services/Applications%20and%20Forms/Building%20and%20Construction/Building-Plan%20Check%20Application.pdf?t=202512111246480"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "culver-city",
@@ -1644,7 +3278,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application checklist (PDF)",
+      "n": "Current Planning submittal checklist",
+      "u": "https://www.culvercity.gov/files/assets/public/v/3/documents/planning-amp-development/updates-handouts/application-checklist-2025.pdf"
+     }
+    ]
    },
    {
     "t": "Gather the extras",
@@ -1701,7 +3342,14 @@
     "time": "2 to 3 business days",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "Building and demolition permit",
+      "u": "https://www.culvercity.gov/files/assets/public/v/3/documents/building-development/building-demo-permit-application.pdf"
+     }
+    ]
    },
    {
     "t": "Plan check",
@@ -1794,8 +3442,8 @@
     "g": "Leadership",
     "n": "Emily Stadnicki, AICP",
     "t": "Director of Planning and Development",
-    "ph": "",
-    "em": ""
+    "ph": "(310) 253-5700",
+    "em": "emily.stadnicki@culvercity.gov"
    },
    {
     "g": "Planning",
@@ -1828,9 +3476,248 @@
   "checked": "2026-12-22",
   "sources": [
    "https://www.culvercity.gov/Services/Building-Development/10-Building-Permit-Application",
-   "https://www.culvercity.gov/City-Hall/City-Departments/Planning-and-Development/Building-Safety"
+   "https://www.culvercity.gov/City-Hall/City-Departments/Planning-and-Development/Building-Safety",
+   "https://www.culvercity.gov/files/assets/public/v/1/documents/planning-amp-development/fee-schedule/planning-division-fee-schedule-fy-26-27.pdf",
+   "https://www.culvercity.gov/files/assets/public/v/1/documents/finance/finance-dept-page/fiscal-year-2026-2027-comprehensive-fee-schedule.pdf",
+   "https://www.culvercity.gov/files/assets/public/v/1/documents/finance/finance-dept-page/fiscal-year-2026-2027-comprehensive-fee-schedule.pdf",
+   "https://www.culvercity.gov/City-Hall/City-Departments"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 1,
+    "n": "Planning application fee",
+    "amt": "$2,104 to $25,504",
+    "ex": "",
+    "rows": [
+     [
+      "Administrative modification, one or two units",
+      "$2,104"
+     ],
+     [
+      "Administrative site plan review",
+      "$10,042"
+     ],
+     [
+      "Site plan review",
+      "$25,504"
+     ]
+    ],
+    "how": "A flat fee for each application type. Technology (5.44%) and general plan (4.97%) fees are added to most of them. Fiscal year 2026-27.",
+    "ul": "Culver City planning fees (PDF)",
+    "u": "https://www.culvercity.gov/files/assets/public/v/1/documents/planning-amp-development/fee-schedule/planning-division-fee-schedule-fy-26-27.pdf",
+    "cond": "Only if you need planning approval"
+   },
+   {
+    "a": 3,
+    "n": "Plan check fee",
+    "amt": "$3,680",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "First $100,000 of value",
+      "$1,930"
+     ],
+     [
+      "$8.75 for each extra $1,000",
+      "$1,750"
+     ]
+    ],
+    "how": "Based on construction value. Technology adds 5.44 percent, and the general plan fee adds 4.97 percent above $100,000 of value. Outside consultants can cost extra.",
+    "ul": "Culver City fee schedule (PDF)",
+    "u": "https://www.culvercity.gov/files/assets/public/v/1/documents/finance/finance-dept-page/fiscal-year-2026-2027-comprehensive-fee-schedule.pdf",
+    "cond": ""
+   },
+   {
+    "a": 5,
+    "n": "Building permit fee",
+    "amt": "$3,569",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "First $100,000 of value",
+      "$1,769"
+     ],
+     [
+      "$9 for each extra $1,000",
+      "$1,800"
+     ]
+    ],
+    "how": "Based on construction value, with the same technology and general plan fees on top. School fees are $5.17 a square foot for homes of 500 sq ft and up.",
+    "ul": "Culver City fee schedule (PDF)",
+    "u": "https://www.culvercity.gov/files/assets/public/v/1/documents/finance/finance-dept-page/fiscal-year-2026-2027-comprehensive-fee-schedule.pdf",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City departments",
+   "u": "https://www.culvercity.gov/City-Hall/City-Departments",
+   "g": [
+    {
+     "g": "Planning and Development",
+     "p": [
+      {
+       "n": "Emily Stadnicki, AICP",
+       "t": "Director of Planning and Development",
+       "ph": "(310) 253-5700",
+       "em": "emily.stadnicki@culvercity.gov"
+      },
+      {
+       "n": "Current Planning",
+       "t": "Zoning, setbacks and applications",
+       "ph": "(310) 253-5725",
+       "em": ""
+      },
+      {
+       "n": "Advance Planning",
+       "t": "General Plan and housing element",
+       "ph": "(310) 253-5740",
+       "em": ""
+      },
+      {
+       "n": "Building Safety",
+       "t": "Permits and inspections",
+       "ph": "(310) 253-5800",
+       "em": "building.safety@culvercity.org"
+      }
+     ]
+    },
+    {
+     "g": "Fire, Public Works and transportation",
+     "p": [
+      {
+       "n": "Kenneth Powell",
+       "t": "Fire Department head",
+       "ph": "(310) 253-5900",
+       "em": "fire.department@culvercity.org"
+      },
+      {
+       "n": "Fire Prevention",
+       "t": "Community Risk Reduction",
+       "ph": "(310) 253-5925",
+       "em": ""
+      },
+      {
+       "n": "Public Works Engineering",
+       "t": "Main line",
+       "ph": "(310) 253-5600",
+       "em": "engineering@culvercity.org"
+      },
+      {
+       "n": "Mobility and Traffic Engineering",
+       "t": "",
+       "ph": "(310) 253-5600",
+       "em": "traffic.engineering@culvercity.org"
+      },
+      {
+       "n": "Transportation",
+       "t": "Culver CityBus",
+       "ph": "(310) 253-6500",
+       "em": "citybus@culvercity.org"
+      }
+     ]
+    },
+    {
+     "g": "City Hall",
+     "p": [
+      {
+       "n": "City Manager",
+       "t": "",
+       "ph": "(310) 253-6000",
+       "em": "odis.jones@culvercity.gov"
+      },
+      {
+       "n": "Jeremy Bocchino",
+       "t": "City Clerk",
+       "ph": "(310) 253-5851",
+       "em": "city.clerk@culvercity.gov"
+      },
+      {
+       "n": "Heather Baker",
+       "t": "City Attorney",
+       "ph": "(310) 253-5660",
+       "em": "city.attorney@culvercity.org"
+      },
+      {
+       "n": "Erin Spragan",
+       "t": "Chief Financial Officer",
+       "ph": "(310) 253-5865",
+       "em": "finance.dept@culvercity.org"
+      },
+      {
+       "n": "Economic and Cultural Development",
+       "t": "",
+       "ph": "(310) 253-6000",
+       "em": ""
+      },
+      {
+       "n": "Housing and Human Services",
+       "t": "",
+       "ph": "(310) 253-5780",
+       "em": "housingandhumanservices@culvercity.gov"
+      },
+      {
+       "n": "Enforcement Services",
+       "t": "Code enforcement",
+       "ph": "(310) 253-5940",
+       "em": "Enforcement.Services@CulverCity.gov"
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(310) 253-5640",
+       "em": ""
+      },
+      {
+       "n": "Information Technology",
+       "t": "",
+       "ph": "(310) 253-5950",
+       "em": "it.department@culvercity.org"
+      },
+      {
+       "n": "Parks, Recreation and Community Services",
+       "t": "",
+       "ph": "(310) 253-6650",
+       "em": ""
+      },
+      {
+       "n": "Police",
+       "t": "Non-emergency",
+       "ph": "(310) 253-6208",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    1,
+    4
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application checklist (PDF)",
+       "n": "Current Planning submittal checklist",
+       "u": "https://www.culvercity.gov/files/assets/public/v/3/documents/planning-amp-development/updates-handouts/application-checklist-2025.pdf"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "Building and demolition permit",
+       "u": "https://www.culvercity.gov/files/assets/public/v/3/documents/building-development/building-demo-permit-application.pdf"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "glendale",
@@ -1914,7 +3801,14 @@
     "time": "",
     "cond": "Not needed for ADUs",
     "fan": [],
-    "tip": "For single-family projects the City voids a building application filed before Planning pre-screening is approved."
+    "tip": "For single-family projects the City voids a building application filed before Planning pre-screening is approved.",
+    "forms": [
+     {
+      "l": "Planning applications",
+      "n": "Forms page, listed under Planning",
+      "u": "https://www.glendaleca.gov/government/departments/community-development/development-services/forms"
+     }
+    ]
    },
    {
     "t": "Clear Water and Power",
@@ -2106,9 +4000,271 @@
   "sources": [
    "https://www.glendaleca.gov/government/departments/community-development/development-services/permit-guidance",
    "https://www.glendaleca.gov/government/departments/community-development/development-services/frequently-asked-questions",
-   "https://www.glendaleca.gov/government/departments/community-development/connect"
+   "https://www.glendaleca.gov/government/departments/community-development/connect",
+   "https://www.glendaleca.gov/government/departments/finance/revenue/citywide-fee-schedule",
+   "https://www.glendaleca.gov/government/departments/finance/revenue/citywide-fee-schedule",
+   "https://www.glendaleca.gov/government/departments/finance/revenue/citywide-fee-schedule",
+   "https://www.glendaleca.gov/government/contact-us"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning fees",
+    "amt": "Set by schedule",
+    "ex": "",
+    "rows": [
+     [
+      "Where it is listed",
+      "Citywide Fee Schedule"
+     ],
+     [
+      "Adopted",
+      "June 23, 2026"
+     ],
+     [
+      "Ask for your amount",
+      "(818) 548-2140"
+     ]
+    ],
+    "how": "Pre-application review has its own fee. The City credits it toward your design review application for up to one year.",
+    "ul": "Glendale fee schedule",
+    "u": "https://www.glendaleca.gov/government/departments/finance/revenue/citywide-fee-schedule",
+    "cond": ""
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "Set by schedule",
+    "ex": "",
+    "rows": [
+     [
+      "Where it is listed",
+      "Citywide Fee Schedule"
+     ],
+     [
+      "Ask for your amount",
+      "(818) 548-3200"
+     ]
+    ],
+    "how": "Plan check starts counting from the day you pay. ADU projects also pay an ADU review fee with the building permit.",
+    "ul": "Glendale fee schedule",
+    "u": "https://www.glendaleca.gov/government/departments/finance/revenue/citywide-fee-schedule",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Building permit fee",
+    "amt": "Set by schedule",
+    "ex": "",
+    "rows": [
+     [
+      "Where it is listed",
+      "Citywide Fee Schedule"
+     ],
+     [
+      "Ask for your amount",
+      "(818) 548-3200"
+     ]
+    ],
+    "how": "Paid when the permit is issued. ADUs under 750 sq ft do not pay the development impact fee.",
+    "ul": "Glendale fee schedule",
+    "u": "https://www.glendaleca.gov/government/departments/finance/revenue/citywide-fee-schedule",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City departments",
+   "u": "https://www.glendaleca.gov/government/contact-us",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Administration and Planning",
+       "t": "Room 103",
+       "ph": "(818) 548-2140",
+       "em": ""
+      },
+      {
+       "n": "Planning and Zoning information",
+       "t": "",
+       "ph": "(818) 548-2115",
+       "em": ""
+      },
+      {
+       "n": "Building and Safety",
+       "t": "Room 101",
+       "ph": "(818) 548-3200",
+       "em": ""
+      },
+      {
+       "n": "Permit account linking",
+       "t": "Building permits",
+       "ph": "(818) 548-4836",
+       "em": ""
+      },
+      {
+       "n": "Economic Development",
+       "t": "",
+       "ph": "(818) 548-2005",
+       "em": ""
+      },
+      {
+       "n": "Housing",
+       "t": "",
+       "ph": "(818) 548-3936",
+       "em": ""
+      },
+      {
+       "n": "Neighborhood Services",
+       "t": "Code enforcement",
+       "ph": "(818) 548-3700",
+       "em": ""
+      },
+      {
+       "n": "Licensing",
+       "t": "",
+       "ph": "(818) 937-8300",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Fire",
+     "p": [
+      {
+       "n": "Fire Engineering",
+       "t": "Plan check and permits",
+       "ph": "(818) 548-3207",
+       "em": ""
+      },
+      {
+       "n": "Fire Prevention",
+       "t": "",
+       "ph": "(818) 548-4810",
+       "em": ""
+      },
+      {
+       "n": "Fire Administration",
+       "t": "",
+       "ph": "(818) 548-4814",
+       "em": ""
+      },
+      {
+       "n": "Fire Department",
+       "t": "Non-emergency",
+       "ph": "(818) 956-4800",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Public Works and utilities",
+     "p": [
+      {
+       "n": "Daniel Hernandez",
+       "t": "Director of Public Works",
+       "ph": "(818) 548-3900",
+       "em": ""
+      },
+      {
+       "n": "Public Works Engineering",
+       "t": "",
+       "ph": "(818) 548-3945",
+       "em": ""
+      },
+      {
+       "n": "Integrated Waste",
+       "t": "",
+       "ph": "(818) 548-3916",
+       "em": ""
+      },
+      {
+       "n": "Glendale Water and Power",
+       "t": "Customer service",
+       "ph": "(855) 550-4497",
+       "em": ""
+      },
+      {
+       "n": "Glendale Water and Power",
+       "t": "Administration",
+       "ph": "(818) 548-2107",
+       "em": ""
+      },
+      {
+       "n": "Beeline Bus",
+       "t": "",
+       "ph": "(818) 548-3960",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "City Hall",
+     "p": [
+      {
+       "n": "City Manager's Office",
+       "t": "",
+       "ph": "(818) 548-4844",
+       "em": ""
+      },
+      {
+       "n": "City Clerk",
+       "t": "",
+       "ph": "(818) 548-2090",
+       "em": ""
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(818) 548-2110",
+       "em": ""
+      },
+      {
+       "n": "Community Services and Parks",
+       "t": "",
+       "ph": "(818) 548-2000",
+       "em": ""
+      },
+      {
+       "n": "Police",
+       "t": "Non-emergency",
+       "ph": "(818) 548-4911",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning applications",
+       "n": "Forms page, listed under Planning",
+       "u": "https://www.glendaleca.gov/government/departments/community-development/development-services/forms"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application, online",
+       "n": "Filled in on the portal, no form to download",
+       "u": "https://glendaleca-energovweb.tylerhost.net/apps/selfservice"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "long-beach",
@@ -2196,7 +4352,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application",
+      "n": "Online form",
+      "u": "https://longbeachcity.formstack.com/forms/planning_permit_application"
+     }
+    ]
    },
    {
     "t": "Submit in person",
@@ -2222,7 +4385,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "Development Permit Application, APP-001",
+      "u": "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/formsapplications/app/app-001"
+     }
+    ]
    },
    {
     "t": "Plan check",
@@ -2395,9 +4565,289 @@
   "sources": [
    "https://www.longbeach.gov/lbcd/building/plan-review-service/",
    "https://www.longbeach.gov/lbcd/building/permit-center/vms/",
-   "https://www.longbeach.gov/lbcd/contact/"
+   "https://www.longbeach.gov/lbcd/contact/",
+   "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/formsapplications/planning---permit-application/planning-bureau-fees-2026-10-01",
+   "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/building--safety/fee-schedules/building-permit--plan-review-fees-october-1-2026",
+   "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/building--safety/fee-schedules/building-permit--plan-review-fees-october-1-2026",
+   "https://www.longbeach.gov/whodoicall/"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning application fee",
+    "amt": "$7,604 to $17,331",
+    "ex": "",
+    "rows": [
+     [
+      "Administrative use permit",
+      "$7,604"
+     ],
+     [
+      "First standards variance",
+      "$7,942"
+     ],
+     [
+      "Site plan review, 5 to 12 units",
+      "$10,641"
+     ],
+     [
+      "Conditional use permit",
+      "$17,331"
+     ]
+    ],
+    "how": "A flat fee for each permit type, with the 12 percent surcharge already included. In effect since October 1, 2026.",
+    "ul": "Long Beach planning fees (PDF)",
+    "u": "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/formsapplications/planning---permit-application/planning-bureau-fees-2026-10-01",
+    "cond": "Only if you need planning approval"
+   },
+   {
+    "a": 3,
+    "n": "Plan check fee",
+    "amt": "$3,594",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "Building plan check, 85% of the base permit",
+      "$2,094"
+     ],
+     [
+      "Zoning plan check, 0.5% of value",
+      "$1,500"
+     ]
+    ],
+    "how": "Building review is 85 percent of the permit fee. Zoning review is 0.5 percent of value up to $750,000. Energy, access and stormwater reviews add more. In effect since October 1, 2026.",
+    "ul": "Long Beach building fees (PDF)",
+    "u": "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/building--safety/fee-schedules/building-permit--plan-review-fees-october-1-2026",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Building permit fee",
+    "amt": "$3,696",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "Base: $1,264, plus $6 per extra $1,000",
+      "$2,464"
+     ],
+     [
+      "House permit, all trades (150%)",
+      "$3,696"
+     ]
+    ],
+    "how": "A house pays one combined permit at 150 percent of the base fee. Impact, school and utility fees are separate.",
+    "ul": "Long Beach building fees (PDF)",
+    "u": "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/building--safety/fee-schedules/building-permit--plan-review-fees-october-1-2026",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City departments",
+   "u": "https://www.longbeach.gov/whodoicall/",
+   "g": [
+    {
+     "g": "City departments",
+     "p": [
+      {
+       "n": "City Clerk",
+       "t": "",
+       "ph": "(562) 570-6101",
+       "em": ""
+      },
+      {
+       "n": "City Manager's Office",
+       "t": "",
+       "ph": "(562) 570-6711",
+       "em": ""
+      },
+      {
+       "n": "Community Development",
+       "t": "",
+       "ph": "(562) 570-5223",
+       "em": ""
+      },
+      {
+       "n": "Disaster Preparedness and Emergency Communications",
+       "t": "",
+       "ph": "(562) 570-9250",
+       "em": ""
+      },
+      {
+       "n": "Economic Development & Opportunity",
+       "t": "",
+       "ph": "(562) 570-6099",
+       "em": ""
+      },
+      {
+       "n": "Energy Resources",
+       "t": "",
+       "ph": "(562) 570-2000",
+       "em": ""
+      },
+      {
+       "n": "Financial Management",
+       "t": "",
+       "ph": "(562) 570-6237",
+       "em": ""
+      },
+      {
+       "n": "Fire",
+       "t": "",
+       "ph": "(562) 570-2500",
+       "em": ""
+      },
+      {
+       "n": "Harbor",
+       "t": "",
+       "ph": "(562) 283-7000",
+       "em": ""
+      },
+      {
+       "n": "Health and Human Services",
+       "t": "",
+       "ph": "(562) 570-4000",
+       "em": ""
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(562) 570-6621",
+       "em": ""
+      },
+      {
+       "n": "Library, Arts, and Culture",
+       "t": "",
+       "ph": "(562) 570-7500",
+       "em": ""
+      },
+      {
+       "n": "Long Beach Airport",
+       "t": "",
+       "ph": "(562) 570-2619",
+       "em": ""
+      },
+      {
+       "n": "Parks, Recreation and Marine",
+       "t": "",
+       "ph": "(562) 570-3100",
+       "em": ""
+      },
+      {
+       "n": "Police",
+       "t": "",
+       "ph": "(562) 570-7260",
+       "em": ""
+      },
+      {
+       "n": "Police Oversight",
+       "t": "",
+       "ph": "(562) 570-6891",
+       "em": ""
+      },
+      {
+       "n": "Public Works",
+       "t": "",
+       "ph": "(562) 570-6383",
+       "em": ""
+      },
+      {
+       "n": "Technology & Innovation",
+       "t": "",
+       "ph": "(562) 570-6455",
+       "em": ""
+      },
+      {
+       "n": "Water",
+       "t": "",
+       "ph": "(562) 570-2300",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Useful for permits",
+     "p": [
+      {
+       "n": "Building Permits",
+       "t": "",
+       "ph": "(562) 570-5237",
+       "em": ""
+      },
+      {
+       "n": "Code Enforcement",
+       "t": "",
+       "ph": "(562) 570-2633",
+       "em": ""
+      },
+      {
+       "n": "Fire Prevention",
+       "t": "",
+       "ph": "(562) 570-2560",
+       "em": ""
+      },
+      {
+       "n": "Sewer Problems",
+       "t": "",
+       "ph": "(562) 570-2390",
+       "em": ""
+      },
+      {
+       "n": "Sidewalk and Curb Repair",
+       "t": "",
+       "ph": "(562) 570-2700",
+       "em": ""
+      },
+      {
+       "n": "Tree Trimming",
+       "t": "",
+       "ph": "(562) 570-2770",
+       "em": ""
+      },
+      {
+       "n": "Stormwater Pollution Prevention",
+       "t": "",
+       "ph": "(562) 570-3867",
+       "em": ""
+      },
+      {
+       "n": "Business Licenses",
+       "t": "",
+       "ph": "(562) 570-6211",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    4
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application",
+       "n": "Online form",
+       "u": "https://longbeachcity.formstack.com/forms/planning_permit_application"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "Development Permit Application, APP-001",
+       "u": "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/formsapplications/app/app-001"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "san-diego",
@@ -2554,7 +5004,19 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Project contacts form (PDF)",
+      "n": "DS-345. The application itself is filled in online",
+      "u": "https://www.sandiego.gov/sites/default/files/ds345.pdf"
+     },
+     {
+      "l": "Building application guide (PDF)",
+      "n": "Screen by screen",
+      "u": "https://www.sandiego.gov/sites/default/files/apply-for-building-construction-permit.pdf"
+     }
+    ]
    },
    {
     "t": "Plan check",
@@ -2662,14 +5124,14 @@
     "g": "Leadership",
     "n": "Elyse Lowe",
     "t": "Director, Development Services",
-    "ph": "",
+    "ph": "(619) 446-5423",
     "em": ""
    },
    {
     "g": "Leadership",
     "n": "Gary Geiler",
     "t": "Assistant Director",
-    "ph": "",
+    "ph": "(619) 446-5366",
     "em": ""
    },
    {
@@ -2697,9 +5159,454 @@
   "sources": [
    "https://www.sandiego.gov/development-services/permits/building-permit",
    "https://www.sandiego.gov/development-services/virtual-appointments",
-   "https://www.sandiego.gov/development-services/about-us"
+   "https://www.sandiego.gov/development-services/about-us",
+   "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/503",
+   "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/501",
+   "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/501",
+   "https://www.sandiego.gov/sites/default/files/2026-08/dsd_staff_directory.pdf"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 1,
+    "n": "Development permit fee",
+    "amt": "$14,838 to $30,914",
+    "ex": "",
+    "rows": [
+     [
+      "Neighborhood Development Permit",
+      "$14,838"
+     ],
+     [
+      "Coastal permit, one house (Process 2)",
+      "$30,914"
+     ],
+     [
+      "Closeout and mapping",
+      "$1,277"
+     ]
+    ],
+    "how": "Charged only when the project needs a decision by staff or a hearing before the building permit. Some types work from a deposit instead of a flat fee.",
+    "ul": "Information Bulletin 503",
+    "u": "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/503",
+    "cond": "Only if you need a development permit"
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "$8,834",
+    "ex": "A new 1,500 sq ft house",
+    "rows": [
+     [
+      "Plan check, up to 3,000 sq ft",
+      "$8,085"
+     ],
+     [
+      "General plan maintenance",
+      "$737"
+     ],
+     [
+      "Mapping",
+      "$12"
+     ]
+    ],
+    "how": "San Diego charges houses by square footage, not value. The base rate covers up to 3,000 sq ft, then $4.10 for each extra square foot.",
+    "ul": "Information Bulletin 501",
+    "u": "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/501",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Inspection fee",
+    "amt": "$8,402",
+    "ex": "A new 1,500 sq ft house",
+    "rows": [
+     [
+      "Inspections, up to 3,000 sq ft",
+      "$8,402"
+     ],
+     [
+      "Each extra square foot",
+      "$4.21"
+     ]
+    ],
+    "how": "Paid when the permit is issued. State, school, impact, water and sewer fees are separate. A refundable debris deposit may apply.",
+    "ul": "Information Bulletin 501",
+    "u": "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/501",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "Development Services managers and City departments",
+   "u": "https://www.sandiego.gov/sites/default/files/2026-08/dsd_staff_directory.pdf",
+   "g": [
+    {
+     "g": "Development Services managers",
+     "p": [
+      {
+       "n": "Raynard Abalos",
+       "t": "Deputy Director, LDR division",
+       "ph": "(619) 446-5377",
+       "em": "rabalos@sandiego.gov"
+      },
+      {
+       "n": "Nicholas Abboud",
+       "t": "Assistant Deputy Director, TUD division",
+       "ph": "(619) 446-1007",
+       "em": "nnabboud@sandiego.gov"
+      },
+      {
+       "n": "Mazen Abugharbieh",
+       "t": "Program Manager, UID division",
+       "ph": "(619) 533-4712",
+       "em": "mabugharbieh@sandiego.gov"
+      },
+      {
+       "n": "Jessica Austin",
+       "t": "Principal Plan Review Specialist, PSCE division",
+       "ph": "(619) 446-5203",
+       "em": "jlaustin@sandiego.gov"
+      },
+      {
+       "n": "Michael Baccarella",
+       "t": "Assistant Deputy Director, BCS division",
+       "ph": "(858) 627-2062",
+       "em": "mbaccarella@sandiego.gov"
+      },
+      {
+       "n": "Kelly Charles",
+       "t": "Deputy Director, BCS division",
+       "ph": "(619) 446-5413",
+       "em": "kecharles@sandiego.gov"
+      },
+      {
+       "n": "Ali Fattah",
+       "t": "Assistant Deputy Director, BCS division",
+       "ph": "(619) 446-5092",
+       "em": "afattah@sandiego.gov"
+      },
+      {
+       "n": "Leslie Gallagher",
+       "t": "Deputy Director, PSCE division",
+       "ph": "(619) 557-7995",
+       "em": "lgallagher@sandiego.gov"
+      },
+      {
+       "n": "Lara Gates",
+       "t": "Deputy Director, PM division",
+       "ph": "(619) 446-5107",
+       "em": "lngates@sandiego.gov"
+      },
+      {
+       "n": "Gary Geiler",
+       "t": "Assistant Development Services Director",
+       "ph": "(619) 446-5366",
+       "em": ""
+      },
+      {
+       "n": "Paul Godwin",
+       "t": "Assistant Deputy Director, ENG division",
+       "ph": "(619) 446-5190",
+       "em": "pgodwin@sandiego.gov"
+      },
+      {
+       "n": "Samir Hajjiri",
+       "t": "Deputy Director, ENG division",
+       "ph": "(619) 446-5231",
+       "em": "shajjiri@sandiego.gov"
+      },
+      {
+       "n": "Keely Halsey",
+       "t": "Assistant Development Services Director",
+       "ph": "(619) 446-5253",
+       "em": ""
+      },
+      {
+       "n": "Barbara Jacala",
+       "t": "Program Manager, BLUE division",
+       "ph": "(619) 446-5303",
+       "em": "bjacala@sandiego.gov"
+      },
+      {
+       "n": "Rimah Khouri-Velez",
+       "t": "Assistant Development Services Director",
+       "ph": "(619) 446-5007",
+       "em": ""
+      },
+      {
+       "n": "Carrie Lindsay",
+       "t": "Program Manager, BLUE division",
+       "ph": "(619) 446-5220",
+       "em": "clindsay@sandiego.gov"
+      },
+      {
+       "n": "Elise Lowe",
+       "t": "Development Services Director",
+       "ph": "(619) 446-5423",
+       "em": ""
+      },
+      {
+       "n": "Norma Medina",
+       "t": "Program Manager, BLUE division",
+       "ph": "(619) 236-6831",
+       "em": "nmedina@sandiego.gov"
+      },
+      {
+       "n": "Marcos Miranda",
+       "t": "Principal Plan Review Specialist, PSCE division",
+       "ph": "(619) 446-5435",
+       "em": "mmiranda@sandiego.gov"
+      },
+      {
+       "n": "Christopher Naval",
+       "t": "Assistant Deputy Director, BCS division",
+       "ph": "(619) 557-7980",
+       "em": "cnaval@sandiego.gov"
+      },
+      {
+       "n": "Gino Olivari",
+       "t": "Assistant Deputy Director, BCS division",
+       "ph": "(619) 533-6404",
+       "em": "golivari@sandiego.gov"
+      },
+      {
+       "n": "Lanny Post",
+       "t": "Assistant Deputy Director, PM division",
+       "ph": "(619) 446-5105",
+       "em": "lrpost@sandiego.gov"
+      },
+      {
+       "n": "Lisa Poston",
+       "t": "Assistant Deputy Director, BLUE division",
+       "ph": "(619) 236-7706",
+       "em": "lposton@sandiego.gov"
+      },
+      {
+       "n": "Michael Prinz",
+       "t": "Assistant Deputy Director, PM division",
+       "ph": "(619) 446-5304",
+       "em": "mprinz@sandiego.gov"
+      },
+      {
+       "n": "Daniel Scherer",
+       "t": "Assistant Deputy Director, BCS division",
+       "ph": "(858) 573-1235",
+       "em": "dscherer@sandiego.gov"
+      },
+      {
+       "n": "Brian Schoenfisch",
+       "t": "Deputy Director, UID division",
+       "ph": "(619) 533-6457",
+       "em": "bschoenfisch@sandiego.gov"
+      },
+      {
+       "n": "Leslie Sennett",
+       "t": "Deputy Director, BLUE division",
+       "ph": "(619) 446-5278",
+       "em": "lsennett@sandiego.gov"
+      },
+      {
+       "n": "Lilia Shearer-Nguyen",
+       "t": "Program Manager, LDR division",
+       "ph": "(619) 446-5369",
+       "em": "eshearer@sandiego.gov"
+      },
+      {
+       "n": "Manjit Singh",
+       "t": "Deputy Director, TUD division",
+       "ph": "(619) 446-5314",
+       "em": "singhm@sandiego.gov"
+      },
+      {
+       "n": "Michael Strizic",
+       "t": "Assistant Deputy Director, ENG division",
+       "ph": "(619) 236-6921",
+       "em": "mstrizic@sandiego.gov"
+      },
+      {
+       "n": "John Thomas III",
+       "t": "Assistant Development Services Director",
+       "ph": "(619) 236-6552",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Development Services lines",
+     "p": [
+      {
+       "n": "Customer Service Line",
+       "t": "Monday to Friday, 8 a.m. to 3 p.m.",
+       "ph": "(619) 446-5000",
+       "em": ""
+      },
+      {
+       "n": "Building and Land Use Enforcement",
+       "t": "",
+       "ph": "(619) 236-5500",
+       "em": ""
+      },
+      {
+       "n": "Engineering inspections",
+       "t": "Grading and right-of-way",
+       "ph": "(619) 446-5242",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "City departments",
+     "p": [
+      {
+       "n": "City Planning",
+       "t": "",
+       "ph": "(619) 235-5200",
+       "em": "planning@sandiego.gov"
+      },
+      {
+       "n": "Fire-Rescue",
+       "t": "",
+       "ph": "(619) 533-4300",
+       "em": "sdfd@sandiego.gov"
+      },
+      {
+       "n": "Transportation",
+       "t": "Report a street problem",
+       "ph": "(619) 527-7500",
+       "em": ""
+      },
+      {
+       "n": "Public Utilities",
+       "t": "Water and sewer trouble line",
+       "ph": "(619) 515-3525",
+       "em": ""
+      },
+      {
+       "n": "Stormwater",
+       "t": "",
+       "ph": "(619) 235-1000",
+       "em": "swppp@sandiego.gov"
+      },
+      {
+       "n": "Environmental Services",
+       "t": "",
+       "ph": "(858) 694-7000",
+       "em": ""
+      },
+      {
+       "n": "Economic Development",
+       "t": "",
+       "ph": "(619) 236-6700",
+       "em": "sdbusiness@sandiego.gov"
+      },
+      {
+       "n": "City Attorney",
+       "t": "",
+       "ph": "(619) 236-6220",
+       "em": "cityattorney@sandiego.gov"
+      },
+      {
+       "n": "City Clerk",
+       "t": "",
+       "ph": "(619) 533-4000",
+       "em": "cityclerk@sandiego.gov"
+      },
+      {
+       "n": "City Treasurer",
+       "t": "",
+       "ph": "(619) 236-6112",
+       "em": ""
+      },
+      {
+       "n": "City Auditor",
+       "t": "",
+       "ph": "(619) 533-3165",
+       "em": "cityauditor@sandiego.gov"
+      },
+      {
+       "n": "Mayor's Office",
+       "t": "",
+       "ph": "(619) 236-6330",
+       "em": ""
+      },
+      {
+       "n": "General Services",
+       "t": "",
+       "ph": "(619) 527-7590",
+       "em": ""
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(619) 236-6313",
+       "em": "HumanResources@sandiego.gov"
+      },
+      {
+       "n": "Information Technology",
+       "t": "",
+       "ph": "(619) 533-3750",
+       "em": "DeptOfIT@sandiego.gov"
+      },
+      {
+       "n": "Purchasing and Contracting",
+       "t": "",
+       "ph": "(619) 236-6000",
+       "em": "purchasing@sandiego.gov"
+      },
+      {
+       "n": "Risk Management",
+       "t": "",
+       "ph": "(619) 236-7300",
+       "em": "riskmanagement@sandiego.gov"
+      },
+      {
+       "n": "Police",
+       "t": "Non-emergency",
+       "ph": "(619) 531-2000",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    1,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application, online",
+       "n": "Filled in on the portal, no form to download",
+       "u": "https://aca-prod.accela.com/SANDIEGO/Default.aspx"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application, online",
+       "n": "Filled in on the portal, no form to download",
+       "u": "https://aca-prod.accela.com/SANDIEGO/Default.aspx"
+      },
+      {
+       "l": "Project contacts form (PDF)",
+       "n": "DS-345. The application itself is filled in online",
+       "u": "https://www.sandiego.gov/sites/default/files/ds345.pdf"
+      },
+      {
+       "l": "Building application guide (PDF)",
+       "n": "Screen by screen",
+       "u": "https://www.sandiego.gov/sites/default/files/apply-for-building-construction-permit.pdf"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "san-francisco",
@@ -2820,7 +5727,14 @@
     "time": "30 days for completeness, then 30 for compliance",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "Small residential projects, up to six units",
+      "u": "https://sfplanning.org/sites/default/files/forms/PRJ_Residential_Application.pdf"
+     }
+    ]
    },
    {
     "t": "Building application",
@@ -2846,7 +5760,14 @@
     "time": "",
     "cond": "",
     "fan": [],
-    "tip": ""
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building application forms",
+      "n": "Form 1/2 for new buildings, Form 3/8 for existing ones",
+      "u": "https://www.sf.gov/resource--2022--building-permit-application-forms"
+     }
+    ]
    },
    {
     "t": "Plan check",
@@ -2938,8 +5859,8 @@
     "g": "Planning",
     "n": "Sarah Dennis Phillips",
     "t": "Planning Director",
-    "ph": "",
-    "em": ""
+    "ph": "(628) 652-7411",
+    "em": "sarah.dennis-phillips@sfgov.org"
    },
    {
     "g": "Building",
@@ -2974,8 +5895,289 @@
   "sources": [
    "https://sfplanning.org/permits",
    "https://sfplanning.org/updated-planning-approval",
-   "https://www.sf.gov/step-by-step--get-building-permit-house-review"
+   "https://www.sf.gov/step-by-step--get-building-permit-house-review",
+   "https://feecalculator.sfplanning.org",
+   "https://media.api.sf.gov/documents/Table_1A-A_-_Building_Permit_Fees_2026.pdf",
+   "https://media.api.sf.gov/documents/Table_1A-A_-_Building_Permit_Fees_2026.pdf",
+   "https://sfplanning.org/staff-directory"
   ],
-  "pin": true
+  "pin": true,
+  "fees": [
+   {
+    "a": 3,
+    "n": "Planning fee",
+    "amt": "By construction cost",
+    "ex": "",
+    "rows": [
+     [
+      "How it is set",
+      "Your estimated construction cost"
+     ],
+     [
+      "When it is due",
+      "In full, when you apply"
+     ],
+     [
+      "Get your number",
+      "Online fee calculator"
+     ]
+    ],
+    "how": "The Planning Department uses your estimated construction cost. Its calculator gives the exact amount. Fiscal year 2026-27 rates.",
+    "ul": "SF Planning fee calculator",
+    "u": "https://feecalculator.sfplanning.org",
+    "cond": ""
+   },
+   {
+    "a": 4,
+    "n": "DBI plan review fee",
+    "amt": "$5,342",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "First $200,000 of value",
+      "$4,011"
+     ],
+     [
+      "$13.31 for each extra $1,000",
+      "$1,331"
+     ]
+    ],
+    "how": "Based on construction value. Planning, Fire, Public Works and Public Health charge their own fees. In effect since July 12, 2026.",
+    "ul": "DBI Table 1A-A (PDF)",
+    "u": "https://media.api.sf.gov/documents/Table_1A-A_-_Building_Permit_Fees_2026.pdf",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "DBI permit issuance fee",
+    "amt": "$1,823",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "First $200,000 of value",
+      "$1,402"
+     ],
+     [
+      "$4.21 for each extra $1,000",
+      "$421"
+     ]
+    ],
+    "how": "Based on construction value. Electrical, plumbing and mechanical permits are extra. In effect since July 12, 2026.",
+    "ul": "DBI Table 1A-A (PDF)",
+    "u": "https://media.api.sf.gov/documents/Table_1A-A_-_Building_Permit_Fees_2026.pdf",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "Planning managers and permit agencies",
+   "u": "https://sfplanning.org/staff-directory",
+   "g": [
+    {
+     "g": "Permit agencies",
+     "p": [
+      {
+       "n": "Department of Building Inspection",
+       "t": "Main line",
+       "ph": "(628) 652-3200",
+       "em": "dbicustomerservice@sfgov.org"
+      },
+      {
+       "n": "Central Permit Bureau",
+       "t": "DBI",
+       "ph": "(628) 652-3240",
+       "em": ""
+      },
+      {
+       "n": "Fire plan check",
+       "t": "Permit Center, Suite 560",
+       "ph": "(628) 652-3472",
+       "em": "permitcenter@sfgov.org"
+      },
+      {
+       "n": "SFPUC",
+       "t": "Water, power and sewer review",
+       "ph": "(628) 652-6040",
+       "em": ""
+      },
+      {
+       "n": "SF Planning counter",
+       "t": "2nd floor, Permit Center",
+       "ph": "(628) 652-7300",
+       "em": "pic@sfgov.org"
+      }
+     ]
+    },
+    {
+     "g": "Planning leadership",
+     "p": [
+      {
+       "n": "Sarah Dennis Phillips",
+       "t": "Director",
+       "ph": "(628) 652-7411",
+       "em": "sarah.dennis-phillips@sfgov.org"
+      },
+      {
+       "n": "Daniel Sider",
+       "t": "Chief of Staff",
+       "ph": "(628) 652-7539",
+       "em": "dan.sider@sfgov.org"
+      },
+      {
+       "n": "Elizabeth Watty",
+       "t": "Director of PermitSF",
+       "ph": "(628) 652-7362",
+       "em": "elizabeth.watty@sfgov.org"
+      },
+      {
+       "n": "Corey Teague",
+       "t": "Zoning Administrator",
+       "ph": "(628) 652-7328",
+       "em": "corey.teague@sfgov.org"
+      },
+      {
+       "n": "Rachael Tanner",
+       "t": "Director, Community Planning",
+       "ph": "(628) 652-7471",
+       "em": "rachael.tanner@sfgov.org"
+      },
+      {
+       "n": "Lisa Gibson",
+       "t": "Director of Environmental Planning",
+       "ph": "(628) 652-7571",
+       "em": "lisa.gibson@sfgov.org"
+      },
+      {
+       "n": "Kate Conner",
+       "t": "Director, Housing Development Review",
+       "ph": "(628) 652-7535",
+       "em": "kate.conner@sfgov.org"
+      },
+      {
+       "n": "Richard Sucré",
+       "t": "Director, Preservation and Compliance",
+       "ph": "(628) 652-7364",
+       "em": "richard.sucre@sfgov.org"
+      },
+      {
+       "n": "Lisa Chen",
+       "t": "Deputy Director, Community Planning",
+       "ph": "(628) 652-7422",
+       "em": "lisa.chen@sfgov.org"
+      },
+      {
+       "n": "Joshua Switzky",
+       "t": "Deputy Director, Community Planning",
+       "ph": "(628) 652-7464",
+       "em": "joshua.switzky@sfgov.org"
+      }
+     ]
+    },
+    {
+     "g": "Current Planning team managers",
+     "p": [
+      {
+       "n": "Gus Bojorquez",
+       "t": "Permit Center Manager",
+       "ph": "(628) 652-4990",
+       "em": "gustavo.bojorquez@sfgov.org"
+      },
+      {
+       "n": "Nicholas Foster",
+       "t": "Principal Planner",
+       "ph": "(628) 652-7330",
+       "em": "nicholas.foster@sfgov.org"
+      },
+      {
+       "n": "Elizabeth Gordon-Jonckheer",
+       "t": "Principal Planner",
+       "ph": "(628) 652-7365",
+       "em": "elizabeth.gordon-jonckheer@sfgov.org"
+      },
+      {
+       "n": "Carly Grob",
+       "t": "Principal Planner",
+       "ph": "(628) 652-7532",
+       "em": "carly.grob@sfgov.org"
+      },
+      {
+       "n": "Sylvia Jimenez",
+       "t": "Principal Planner",
+       "ph": "(628) 652-7348",
+       "em": "sylvia.jimenez@sfgov.org"
+      },
+      {
+       "n": "Xinyu Liang",
+       "t": "Principal Planner",
+       "ph": "(628) 652-7316",
+       "em": "xinyu.liang@sfgov.org"
+      },
+      {
+       "n": "Tina Tam",
+       "t": "Principal Planner",
+       "ph": "(628) 652-7385",
+       "em": "tina.tam@sfgov.org"
+      },
+      {
+       "n": "Kelly Wong",
+       "t": "Principal Planner",
+       "ph": "(628) 652-7397",
+       "em": "kelly.wong@sfgov.org"
+      },
+      {
+       "n": "David Winslow",
+       "t": "Principal Planner (acting)",
+       "ph": "(628) 652-7335",
+       "em": "david.winslow@sfgov.org"
+      },
+      {
+       "n": "Natalia Fossi",
+       "t": "Principal Planner",
+       "ph": "(628) 652-7306",
+       "em": "natalia.fossi@sfgov.org"
+      },
+      {
+       "n": "Diego Sánchez",
+       "t": "Manager",
+       "ph": "(628) 652-7523",
+       "em": "diego.sanchez@sfgov.org"
+      },
+      {
+       "n": "Erica Russell",
+       "t": "Planner Technician, Team Manager",
+       "ph": "(628) 652-7377",
+       "em": "erica.russell@sfgov.org"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    3,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "Small residential projects, up to six units",
+       "u": "https://sfplanning.org/sites/default/files/forms/PRJ_Residential_Application.pdf"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application forms",
+       "n": "Form 1/2 for new buildings, Form 3/8 for existing ones",
+       "u": "https://www.sf.gov/resource--2022--building-permit-application-forms"
+      }
+     ]
+    }
+   ]
+  }
  }
 ]

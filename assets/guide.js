@@ -17,6 +17,15 @@
     form.addEventListener('submit', e => { e.preventDefault(); const a = $$('.res>a')[sel]; if (a) a.click(); });
     document.addEventListener('pointerdown', e => { if (!form.contains(e.target)) res.hidden = true; });
   }
+  /* ---------- directory filter ---------- */
+  const df = $('.df'); if (df) df.addEventListener('input', () => { const t = norm(df.value).trim(); let any = false;
+    $$('.dir section').forEach(s => { const head = norm($('h3', s).textContent).includes(t); let n = 0; $$('li', s).forEach(l => { const ok = !t || head || norm(l.textContent).includes(t); l.hidden = !ok; n += ok; }); s.hidden = !n; any = any || n; }); $('.dn').hidden = !!any; });
+  /* ---------- fee cards: beside the i on a wide screen, a sheet from the bottom on a phone ---------- */
+  let opener = null; $$('[popovertarget]').forEach(b => b.addEventListener('click', () => { if (!b.classList.contains('px')) opener = b; }));
+  $$('.pop').forEach(p => p.addEventListener('toggle', e => { if (e.newState !== 'open') return;
+    if (innerWidth <= 640) { p.style.left = 0; p.style.top = 'auto'; p.style.bottom = 0; return; }
+    const r = (opener ? $('i', opener) || opener : p).getBoundingClientRect(), w = p.offsetWidth, h = p.offsetHeight; p.style.bottom = 'auto';
+    p.style.left = Math.max(12, Math.min(innerWidth - w - 12, r.left + r.width / 2 - w / 2)) + 'px'; p.style.top = (r.bottom + 12 + h < innerHeight ? r.bottom + 12 : Math.max(12, r.top - h - 12 > 12 ? r.top - h - 12 : innerHeight - h - 12)) + 'px'; }));
   /* ---------- route ---------- */
   const map = $('.map'); if (!map) return;
   const st = $$('.st', map), key = 'rp-here-' + map.dataset.slug, wide = matchMedia('(min-width:1200px)'), RM = matchMedia('(prefers-reduced-motion: reduce)');
@@ -39,6 +48,8 @@
         else d += `<path class="loop" marker-end="url(#ar)" d="M${b.x - 14},${b.y - 6}C${b.x - 27},${b.y - 40} ${a.x - 27},${a.y + 40} ${a.x - 15},${a.y + 10}"/>`;
       } else d += W ? `<path class="${c}" d="M${a.x + 20},${a.y}H${b.x - 20}"/>` : `<path class="${c}" d="M${a.x},${a.y + 18}V${b.y - 20}"/>`;
     }
+    $$('.fbw', map).forEach(b => { if (!W) return b.removeAttribute('style'); const s = b.closest('.st'), i = st.indexOf(s), low = Math.max(...$$('.n,.o,.if', $('button', s)).map(e => { const r = at(e); return r.y + r.h; })); b.style.left = nodes[i].x + 'px'; b.style.top = low + 10 + 'px'; });
+    st.forEach((s, i) => { const e = $('.fee', s); if (!e || !nodes[i + 1]) return; if (W) { e.style.left = (nodes[i].x + nodes[i + 1].x) / 2 + 'px'; e.style.top = nodes[i].y + 'px'; } else e.removeAttribute('style'); });
     svg.innerHTML = '<defs><marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z"/></marker></defs>' + d + (W ? KOI : '');
     koi = $('#koi', svg); if (koi) put(pos === null ? cur : pos);
   }
