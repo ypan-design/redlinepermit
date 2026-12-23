@@ -6828,7 +6828,12 @@
      ]
     }
    ]
-  }
+  },
+  "evidence": [
+   "https://www.fountainvalley.gov/Directory.aspx?DID=10",
+   "https://www.fountainvalley.gov/Directory.aspx?DID=50",
+   "https://www.fountainvalley.gov/Directory.aspx?DID=24"
+  ]
  },
  {
   "slug": "lake-forest",
@@ -8848,7 +8853,12 @@
      ]
     }
    ]
-  }
+  },
+  "evidence": [
+   "https://www.sanjuancapistrano.gov/m/directory",
+   "https://www.sanjuancapistrano.gov/m/directory/department?did=10",
+   "https://www.sanjuancapistrano.gov/m/directory/department?did=24"
+  ]
  },
  {
   "slug": "tustin",
@@ -9468,6 +9478,2598 @@
      ]
     }
    ]
-  }
+  },
+  "evidence": [
+   "https://www.tustinca.org/m/directory",
+   "https://www.tustinca.org/m/directory/department?did=14",
+   "https://www.tustinca.org/m/directory/department?did=41"
+  ]
+ },
+ {
+  "slug": "huntington-beach",
+  "name": "Huntington Beach",
+  "full": "City of Huntington Beach",
+  "region": "ca",
+  "ll": [
+   33.6603,
+   -117.9992
+  ],
+  "aka": [
+   "92646",
+   "92647",
+   "92648",
+   "92649",
+   "Surf City USA"
+  ],
+  "line": "Huntington Beach runs permitting through its own online HB ACA (Accela Citizen Access) portal, with all building, planning, and public works plan check routed through the Permit Center at City Hall rather than through a contracted third-party plan-check firm.",
+  "start": {
+   "l": "Create an account on the HB ACA Portal",
+   "u": "https://huntingtonbeachca.gov/aca",
+   "s": "HB ACA Portal (Customer Self Service)"
+  },
+  "facts": {
+   "first": "Permit Center (Community Development, 3rd floor) for building questions; Planning & Zoning counter for zoning questions",
+   "submit": "HB ACA Portal, or in person at City Hall",
+   "account": "Yes - the City's portal requires you to register and create a user account before you can apply, pay fees, request inspections, or check status",
+   "appt": "No stated appointment requirement; Permit Center counter is open Monday-Friday 8:00 am-3:00 pm, (714) 536-5271"
+  },
+  "stages": [
+   {
+    "t": "Pre-App Question",
+    "who": "Permit Center / Planning & Zoning counter",
+    "do": [
+     "Call or email the Permit Center to confirm zoning and whether a permit is required",
+     "Check the zoning viewer/GIS for the parcel",
+     "Ask which divisions (Building, Planning, Fire, Public Works) will need to review"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(714) 536-5271",
+     "em": "permitcenter@surfcity-hb.org"
+    },
+    "behind": "Counter staff confirm zoning designation and flag which divisions must review your scope of work before you prepare drawings.",
+    "get": "Confirmation of required permits and which divisions will review the project",
+    "links": [
+     {
+      "l": "Planning & Zoning",
+      "u": "https://www.huntingtonbeachca.gov/departments/community_development/planning_zoning/index.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Confirm zoning compliance with Planning before signing a lease or hiring a design professional.",
+    "forms": []
+   },
+   {
+    "t": "Zoning Clearance",
+    "who": "Planning & Zoning Division",
+    "do": [
+     "Submit a planning entitlement application (e.g. Conditional Use Permit, Coastal Development Permit, variance) if your project needs one",
+     "Obtain Planning sign-off before building plan check begins"
+    ],
+    "you": {
+     "l": "Planning & Zoning Counter",
+     "ph": "(714) 536-5271",
+     "em": "permitcenter@surfcity-hb.org"
+    },
+    "behind": "Planning staff and, for discretionary items, the Zoning Administrator, Design Review Board, or Planning Commission review the entitlement against the zoning and subdivision ordinance.",
+    "get": "An approved planning entitlement / zoning clearance needed before a building permit can be issued",
+    "links": [
+     {
+      "l": "Planning Services",
+      "u": "https://www.huntingtonbeachca.gov/departments/community_development/planning_zoning/services.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if entitlement is required",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Residential Plan Check form",
+      "n": "Planning & Zoning plan check worksheet used at the counter (PDF)",
+      "u": "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Community%20Development/Planning%20Zonning/Applications%20%26%20Form/Code%20Requirements/Plan-Check-Residential.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building Division / Permit Center",
+    "do": [
+     "Register for an HB ACA Portal account",
+     "Upload construction documents and application online (or bring to the 3rd floor counter)",
+     "Pay the initial submittal fee"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 536-5241",
+     "em": "permitcenter@surfcity-hb.org"
+    },
+    "behind": "Permit Center staff log the application, assign a project/permit number, and route the plan set to every division that needs to review it.",
+    "get": "An accepted application with a permit number, routed for plan check",
+    "links": [
+     {
+      "l": "HB ACA Portal",
+      "u": "https://huntingtonbeachca.gov/aca",
+      "n": ""
+     },
+     {
+      "l": "Submit Online",
+      "u": "https://www.huntingtonbeachca.gov/departments/community_development/apply_now/submit_online/building_permit_application/index.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Electronic submittal is preferred; call the Building Division first to confirm your document set is complete.",
+    "forms": [
+     {
+      "l": "Owner-Builder Verification Form",
+      "n": "Required if the property owner, not a licensed contractor, is pulling the permit (PDF)",
+      "u": "https://www.huntingtonbeachca.gov/Documents/Departments/Community%20Development/Building%20Inspections/Permit%20Centre/Applications%20%26%20Forms/Supplemental%20Forms/Owner-Builder-Verification-Form.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building, Planning, Fire, Public Works",
+    "do": [
+     "Wait for each division's review",
+     "Respond to plan checker calls/emails with clarifications"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 536-5241",
+     "em": "permitcenter@surfcity-hb.org"
+    },
+    "behind": "Building, Planning & Zoning, Fire, and Public Works each review the plan set in parallel for code compliance in their area; the Building Division coordinates the overall review.",
+    "get": "Either approval from all reviewing divisions, or a correction list",
+    "links": [
+     {
+      "l": "Plan Review Process",
+      "u": "https://www.huntingtonbeachca.gov/departments/community_development/building___inspection/permit_center/plan_review_process.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire",
+     "Public Works"
+    ],
+    "tip": "The City states review-time objectives are targets, not guarantees, and can vary with project size and staff workload.",
+    "forms": []
+   },
+   {
+    "t": "Corrections",
+    "who": "Building Division (routes to reviewing divisions)",
+    "do": [
+     "Review the correction list from each division",
+     "Revise plans and resubmit through the HB ACA Portal"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 536-5241",
+     "em": "permitcenter@surfcity-hb.org"
+    },
+    "behind": "Each division re-checks only the sheets/items that were corrected; the City tracks first, second, and third-and-subsequent submittals separately.",
+    "get": "Cleared corrections, moving the project toward permit issuance",
+    "links": [
+     {
+      "l": "Plan Review Process",
+      "u": "https://www.huntingtonbeachca.gov/departments/community_development/building___inspection/permit_center/plan_review_process.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if corrections are issued",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Other Agencies",
+    "who": "Public Works Development Services (and California Coastal Commission for coastal-zone projects)",
+    "do": [
+     "Submit a Grading Permit Application or Encroachment Permit Application alongside the building submittal if required",
+     "Obtain a Coastal Development Permit if the site is in the Coastal Zone"
+    ],
+    "you": {
+     "l": "Public Works Development Services",
+     "ph": "714-536-5431",
+     "em": ""
+    },
+    "behind": "Public Works reviews grading, drainage, and right-of-way work; it requires a grading permit and soils report for new foundations of 650 sq ft or more.",
+    "get": "Public Works / Coastal approval needed before the building permit is finaled",
+    "links": [
+     {
+      "l": "Public Works Development Services",
+      "u": "https://www.huntingtonbeachca.gov/departments/public_works/development_services.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if grading or Coastal Zone",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Permit Center",
+    "do": [
+     "Pay all plan check and permit fees",
+     "Receive the issued building permit"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(714) 536-5271",
+     "em": "permitcenter@surfcity-hb.org"
+    },
+    "behind": "Permit Center staff confirm every reviewing division has signed off, then calculate and collect final fees before releasing the permit.",
+    "get": "An issued building permit, ready for construction to begin",
+    "links": [
+     {
+      "l": "Building Permit Fee Schedule",
+      "u": "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Community%20Development/Building%20Inspections/Permit%20Centre/Building%20Permit%20Fee%20Schedule.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Credit/debit card payments carry a 3.00% service fee; cash and check have no surcharge.",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Division inspectors",
+    "do": [
+     "Request inspections at each construction stage through the HB ACA Portal",
+     "Resolve any items noted at inspection",
+     "Request final inspection / Certificate of Occupancy once all trades are finaled"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 536-5241",
+     "em": "permitcenter@surfcity-hb.org"
+    },
+    "behind": "An inspector visits the site, then posts either a list of outstanding items or a sign-off to the portal; related electrical, mechanical, plumbing, and fire permits must be finaled before the final building inspection.",
+    "get": "Final inspection sign-off and, where required, a Certificate of Occupancy",
+    "links": [
+     {
+      "l": "HB ACA Portal",
+      "u": "https://huntingtonbeachca.gov/aca",
+      "n": ""
+     },
+     {
+      "l": "New Business & Certificate of Occupancy",
+      "u": "https://www.huntingtonbeachca.gov/departments/community_development/building_inspection/permit_center/new_business_certificate_of_occupancy.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 2,
+    "n": "Building Permit Fee",
+    "amt": "$2,797.34",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Valuation",
+      "$300,000"
+     ],
+     [
+      "Base fee (first $100,000)",
+      "$1,339.00"
+     ],
+     [
+      "Additional valuation over $100,000",
+      "$200,000"
+     ],
+     [
+      "Additional fee ($6.50 per $1,000)",
+      "$1,300.00"
+     ],
+     [
+      "Subtotal",
+      "$2,639.00"
+     ],
+     [
+      "Automation fee (6%, Resolution 2023-21)",
+      "$158.34"
+     ],
+     [
+      "Total",
+      "$2,797.34"
+     ]
+    ],
+    "how": "The fee schedule charges a flat base fee for the first $100,000 of construction valuation, then adds a per-$1,000-or-fraction rate for the remainder, with the rate stepping down as valuation rises (the $100,001-$500,000 tier is $6.50 per $1,000). A $300,000 project is $1,339 plus $6.50 x 200 ($1,300) = $2,639, and the City adds a 6% automation surcharge on top of all fees.",
+    "ul": "Building Permit Fee Schedule",
+    "u": "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Community%20Development/Building%20Inspections/Permit%20Centre/Building%20Permit%20Fee%20Schedule.pdf"
+   },
+   {
+    "a": 3,
+    "n": "Building Plan Check Fee",
+    "amt": "$1,706.38",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Building permit fee (subtotal)",
+      "$2,639.00"
+     ],
+     [
+      "Plan check rate",
+      "61% ($137 minimum)"
+     ],
+     [
+      "Plan check fee",
+      "$1,609.79"
+     ],
+     [
+      "Automation fee (6%)",
+      "$96.59"
+     ],
+     [
+      "Total",
+      "$1,706.38"
+     ]
+    ],
+    "how": "Building plan check for new residential construction is billed at 61% of the building permit fee (before the automation surcharge), with a $137 minimum; 61% of $2,639 is $1,609.79. The City's 6% automation fee is then added on top. Production units reviewed after the first model unit are billed at a reduced 26% rate.",
+    "ul": "Building Permit Fee Schedule",
+    "u": "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Community%20Development/Building%20Inspections/Permit%20Centre/Building%20Permit%20Fee%20Schedule.pdf"
+   },
+   {
+    "a": 1,
+    "n": "Planning Plan Review Fee",
+    "amt": "$1,286.78",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Building permit fee (subtotal)",
+      "$2,639.00"
+     ],
+     [
+      "Planning plan review rate",
+      "46%"
+     ],
+     [
+      "Planning plan review fee",
+      "$1,213.94"
+     ],
+     [
+      "Automation fee (6%)",
+      "$72.84"
+     ],
+     [
+      "Total",
+      "$1,286.78"
+     ]
+    ],
+    "how": "Planning's plan review fee is billed at 46% of the building permit fee (20% for production units reviewed after the first model unit), plus the City's 6% automation surcharge. For a $300,000 project, 46% of $2,639 is $1,213.94.",
+    "ul": "Building Permit Fee Schedule",
+    "u": "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Community%20Development/Building%20Inspections/Permit%20Centre/Building%20Permit%20Fee%20Schedule.pdf"
+   }
+  ],
+  "people": [
+   {
+    "n": "Jennifer Villasenor",
+    "t": "Community Development Director",
+    "ph": "(714) 536-5271",
+    "em": "permitcenter@surfcity-hb.org"
+   }
+  ],
+  "office": "2000 Main Street, Huntington Beach, CA 92648 (3rd Floor - Permit Center, Planning & Zoning, Code Enforcement). Monday-Friday, 8:00 am-3:00 pm.",
+  "links": [
+   {
+    "l": "Community Development Department",
+    "u": "https://www.huntingtonbeachca.gov/departments/community_development/index.php",
+    "n": "Planning, Building, Code Enforcement"
+   },
+   {
+    "l": "Permit Center",
+    "u": "https://www.huntingtonbeachca.gov/departments/community_development/building_inspection/permit_center/index.php",
+    "n": "Building permits and inspections"
+   },
+   {
+    "l": "HB ACA Portal (apply/pay/inspect online)",
+    "u": "https://huntingtonbeachca.gov/aca",
+    "n": "Apply, pay, schedule inspections"
+   },
+   {
+    "l": "Building Permit Fee Schedule",
+    "u": "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Community%20Development/Building%20Inspections/Permit%20Centre/Building%20Permit%20Fee%20Schedule.pdf",
+    "n": "Fee tables by valuation (PDF)"
+   },
+   {
+    "l": "Plan Review Process",
+    "u": "https://www.huntingtonbeachca.gov/departments/community_development/building___inspection/permit_center/plan_review_process.php",
+    "n": "How plan check is routed"
+   },
+   {
+    "l": "Planning & Zoning",
+    "u": "https://www.huntingtonbeachca.gov/departments/community_development/planning_zoning/index.php",
+    "n": "Zoning info and entitlements"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning & Zoning Division",
+       "n": "Zoning info, entitlements, plan check counter",
+       "u": "https://www.huntingtonbeachca.gov/departments/community_development/planning_zoning/index.php"
+      },
+      {
+       "l": "Planning Services",
+       "n": "Zoning viewer, General Plan, applications & forms",
+       "u": "https://www.huntingtonbeachca.gov/departments/community_development/planning_zoning/services.php"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building & Inspections",
+       "n": "Permits, inspections, plan review",
+       "u": "https://www.huntingtonbeachca.gov/departments/community_development/building_inspection/index.php"
+      },
+      {
+       "l": "HB ACA Portal",
+       "n": "Apply, pay, request inspections, check status",
+       "u": "https://huntingtonbeachca.gov/aca"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Community Development Department",
+   "u": "https://www.huntingtonbeachca.gov/departments/community_development/index.php",
+   "g": [
+    {
+     "g": "Leadership",
+     "p": [
+      {
+       "n": "Jennifer Villasenor",
+       "t": "Community Development Director",
+       "ph": "(714) 536-5271",
+       "em": "permitcenter@surfcity-hb.org"
+      }
+     ]
+    },
+    {
+     "g": "Planning & Zoning",
+     "p": [
+      {
+       "t": "",
+       "ph": "(714) 536-5271",
+       "em": "permitcenter@surfcity-hb.org",
+       "n": "Planning & Zoning Counter"
+      }
+     ]
+    },
+    {
+     "g": "Building & Inspections / Permit Center",
+     "p": [
+      {
+       "t": "",
+       "ph": "(714) 536-5271",
+       "em": "permitcenter@surfcity-hb.org",
+       "n": "Permit Center"
+      },
+      {
+       "t": "",
+       "ph": "(714) 536-5241",
+       "em": "permitcenter@surfcity-hb.org",
+       "n": "Building Division"
+      }
+     ]
+    },
+    {
+     "g": "Public Works Development Services",
+     "p": [
+      {
+       "t": "",
+       "ph": "714-536-5431",
+       "em": "",
+       "n": "Development Services (grading, encroachment, Public Works plan check)"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://www.huntingtonbeachca.gov/departments/community_development/index.php",
+   "https://www.huntingtonbeachca.gov/departments/community_development/building_inspection/index.php",
+   "https://www.huntingtonbeachca.gov/departments/community_development/building_inspection/permit_center/index.php",
+   "https://www.huntingtonbeachca.gov/departments/community_development/building___inspection/permit_center/plan_review_process.php",
+   "https://www.huntingtonbeachca.gov/departments/community_development/building_inspection/permit_center/new_business_certificate_of_occupancy.php",
+   "https://www.huntingtonbeachca.gov/departments/community_development/planning_zoning/index.php",
+   "https://www.huntingtonbeachca.gov/departments/community_development/planning_zoning/services.php",
+   "https://www.huntingtonbeachca.gov/departments/community_development/apply_now/index.php",
+   "https://www.huntingtonbeachca.gov/departments/community_development/apply_now/submit_online/building_permit_application/index.php",
+   "https://www.huntingtonbeachca.gov/departments/public_works/development_services.php",
+   "https://huntingtonbeachca.gov/aca",
+   "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Community%20Development/Building%20Inspections/Permit%20Centre/Building%20Permit%20Fee%20Schedule.pdf",
+   "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Community%20Development/Planning%20Zonning/Applications%20%26%20Form/Code%20Requirements/Plan-Check-Residential.pdf",
+   "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Business/hb-permit-retail.pdf",
+   "https://www.huntingtonbeachca.gov/Documents/Departments/Community%20Development/Building%20Inspections/Permit%20Centre/Applications%20%26%20Forms/Supplemental%20Forms/Owner-Builder-Verification-Form.pdf",
+   "https://ceqanet.lci.ca.gov/2026090728"
+  ],
+  "disqualified": false,
+  "area": "oc",
+  "checked": "2026-12-23"
+ },
+ {
+  "slug": "san-clemente",
+  "name": "San Clemente",
+  "full": "City of San Clemente",
+  "region": "ca",
+  "ll": [
+   33.4269,
+   -117.612
+  ],
+  "aka": [
+   "92672",
+   "92673",
+   "92674"
+  ],
+  "line": "San Clemente runs permitting through the eTRAKiT (CentralSquare) online portal with an Owner/Builder or Contractor account, correction notices and invoices come by email, and a published per-square-foot valuation schedule drives building permit fees; projects inside the Coastal Zone need an additional Coastal Review In-Concept and often California Coastal Commission approval.",
+  "start": {
+   "l": "Create an eTRAKiT account and submit your application online",
+   "u": "https://cdweb.san-clemente.org/eTRAKiT/login.aspx",
+   "s": "eTRAKiT portal (cdweb.san-clemente.org)"
+  },
+  "facts": {
+   "first": "Community Development Department - Building Services counter (Planning Division for zoning/coastal questions)",
+   "submit": "eTRAKiT portal, email, or in person",
+   "account": "Yes - an eTRAKiT Owner/Builder or Contractor login is required to apply, track status, pay fees, and schedule inspections online",
+   "appt": "In-person or virtual counter appointments are available; call the Community Development Liaison at (949) 361-6100 (staff ask for at least 30 minutes per visitor)"
+  },
+  "stages": [
+   {
+    "t": "First Question",
+    "who": "Community Development Department (Planning or Building counter)",
+    "do": [
+     "Call or email Planning/Building with your project scope",
+     "Ask whether the site is in the Coastal Zone or Coastal Overlay",
+     "Set up an eTRAKiT account if you plan to apply online"
+    ],
+    "you": {
+     "l": "Community Development Liaison",
+     "ph": "(949) 361-6100",
+     "em": ""
+    },
+    "behind": "Staff route your question to the correct division (Planning for zoning/coastal, Building for permit/plan check scope) and flag whether discretionary review is needed.",
+    "get": "A sense of what approvals (zoning clearance, Coastal review, discretionary permit) your project will need before you submit",
+    "links": [
+     {
+      "l": "Building Services",
+      "u": "https://www.sanclemente.gov/258/Permits",
+      "n": ""
+     },
+     {
+      "l": "Planning Services",
+      "u": "https://san-clemente.org/department-services/planning-services",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Ask specifically whether your parcel sits in the Coastal Overlay zone - it changes which review track you're on.",
+    "forms": []
+   },
+   {
+    "t": "Planning Review",
+    "who": "Planning Division",
+    "do": [
+     "Confirm zoning compliance (setbacks, height, use)",
+     "File a Coastal Review In-Concept application if in the Coastal Zone",
+     "Apply for any required discretionary permit (variance, CUP, site plan)"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(949) 361-6197",
+     "em": ""
+    },
+    "behind": "A project planner reviews the Coastal Review In-Concept (or discretionary application) under Table 17.12.020; most in-concept reviews are a staff-level Process 1 decision with no public hearing, though some require Planning Commission or Coastal Commission action.",
+    "get": "Planning clearance/zoning sign-off (and, for Coastal Zone sites, an in-concept approval) needed before building plan check",
+    "links": [
+     {
+      "l": "Planning Fee Schedule",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/1361/Fee-Schedule-Updated-Effective-07-01-2026-PDF",
+      "n": "(PDF)"
+     }
+    ],
+    "time": "",
+    "cond": "Required in the Coastal Zone",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "ADU Application Packet",
+      "n": "includes in-concept/Coastal process for ADUs (PDF)",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/694/ADU-Application-Packet-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building Services Division",
+    "do": [
+     "Create/use your eTRAKiT Owner/Builder or Contractor account",
+     "Upload the building permit application and plan set",
+     "Include HOA confirmation and any required supplemental forms"
+    ],
+    "you": {
+     "l": "Building Services",
+     "ph": "(949) 361-6100",
+     "em": ""
+    },
+    "behind": "A permit technician logs the application in eTRAKiT and routes the plan set to the Building, Planning, Fire, and Engineering reviewers.",
+    "get": "An assigned permit/project number you can track in eTRAKiT",
+    "links": [
+     {
+      "l": "Submit Application (eTRAKiT)",
+      "u": "https://cdweb.san-clemente.org/eTRAKiT/login.aspx?lt=either&rd=~/ProjectApplication/confirmation.aspx",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building Permit Application",
+      "n": "(PDF)",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/699/Building-Permit-Application-PDF"
+     },
+     {
+      "l": "HOA Confirmation Form",
+      "n": "(PDF)",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/657/HOA-Confirmation-Form-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building, Planning, OCFA, PW",
+    "do": [
+     "Wait for each reviewing department to clear the plans",
+     "Monitor status in eTRAKiT",
+     "Respond to any requests from individual reviewers"
+    ],
+    "you": {
+     "l": "Building Services",
+     "ph": "(949) 361-6100",
+     "em": ""
+    },
+    "behind": "Plans route in parallel to Building, Planning, Orange County Fire Authority (for applicable occupancies), and Public Works/Engineering; each division checks the scope relevant to it.",
+    "get": "Plan check comments, or full approval if no corrections are needed",
+    "links": [
+     {
+      "l": "OCFA Fillable SFD Form",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/589/OCFA-Fillable-SFD-Form-PDF",
+      "n": "(PDF)"
+     },
+     {
+      "l": "OCFA Form for Commercial Projects",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/588/OCFA-Form-for-Commercial-Projects-PDF",
+      "n": "(PDF)"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Orange County Fire Authority (OCFA)",
+     "Public Works/Engineering"
+    ],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Corrections",
+    "who": "Building Services Division",
+    "do": [
+     "Review correction/comment letters emailed by the City",
+     "Revise plans and resubmit through eTRAKiT",
+     "Use the Revision Submittal Form for changes after initial approval"
+    ],
+    "you": {
+     "l": "Building Services",
+     "ph": "(949) 361-6100",
+     "em": ""
+    },
+    "behind": "A permit technician emails any remaining requirements in queue order once each division finishes its review; resubmittals are re-routed to the departments that had comments.",
+    "get": "Cleared plan check once all corrections are resolved",
+    "links": [],
+    "time": "",
+    "cond": "Only if corrections are issued",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Revision Submittal Form",
+      "n": "(PDF)",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/686/Revision-Submittal-Form-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Other Agencies",
+    "who": "California Coastal Commission / OCFA / school district",
+    "do": [
+     "Apply to the Coastal Commission if the project needs Commission-level CDP approval",
+     "Submit OCFA forms for fire review where required",
+     "Pay school impact fees directly to Capistrano Unified School District"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(949) 361-6197",
+     "em": ""
+    },
+    "behind": "The City's in-concept approval is forwarded to the Coastal Commission when the project isn't covered by the City's certified Local Coastal Program exemptions; school fees are collected and paid separately from City permits.",
+    "get": "Outside-agency clearance needed before the City can issue the permit",
+    "links": [],
+    "time": "",
+    "cond": "Only for Coastal/school fees",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building Services Division",
+    "do": [
+     "Wait for the emailed invoice once plans clear all approvals",
+     "Pay by check payable to City of San Clemente (or online)",
+     "Pick up the issued permit and approved plans"
+    ],
+    "you": {
+     "l": "Building Services",
+     "ph": "(949) 361-6100",
+     "em": ""
+    },
+    "behind": "Staff finalize the valuation-based building permit fee, plan check fee, impact fees (TCA, sewer, parks), and any waste-management deposit, then email the invoice.",
+    "get": "An issued building permit and approved, stamped plan set",
+    "links": [
+     {
+      "l": "Current Building Fees and Valuation",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/627/Current-Building-Fees-and-Valuation-PDF",
+      "n": "(PDF)"
+     },
+     {
+      "l": "How Valuations Are Calculated",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/687/How-Valuations-Are-Calculated-PDF",
+      "n": "(PDF)"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Payment must be received before the permit is issued.",
+    "forms": [
+     {
+      "l": "Waste Management Plan Application",
+      "n": "(PDF)",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/679/Waste-Management-Plan-Application-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Services - Inspection Services",
+    "do": [
+     "Schedule inspections online in eTRAKiT or by phone",
+     "Call the automated line before 6:00 a.m. for same-day inspection",
+     "Complete required special/structural observation inspections if applicable"
+    ],
+    "you": {
+     "l": "Inspection Request Line",
+     "ph": "(949) 361-3366",
+     "em": ""
+    },
+    "behind": "Field inspectors verify work against the approved plans at each required milestone and sign off in eTRAKiT.",
+    "get": "Signed-off inspections leading to final approval/Certificate of Occupancy",
+    "links": [
+     {
+      "l": "Schedule/Check Inspections (eTRAKiT)",
+      "u": "https://cdweb.san-clemente.org/eTRAKiT/Search/permit.aspx",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Request before 6:00 a.m. by phone for same-day inspection.",
+    "forms": [
+     {
+      "l": "Special Inspections Form",
+      "n": "(PDF)",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/696/Special-Inspections-form-PDF"
+     },
+     {
+      "l": "Engineers Structural Observation Inspection Form",
+      "n": "(PDF)",
+      "u": "https://www.sanclemente.gov/DocumentCenter/View/695/Engineers-Structural-Observation-Inspection-form-PDF"
+     }
+    ]
+   }
+  ],
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit Fee",
+    "amt": "$2,268.50",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Valuation bracket",
+      "$100,001-$500,000"
+     ],
+     [
+      "Base fee",
+      "$1,068.50"
+     ],
+     [
+      "Additional ($6.00 per $1,000 over $100,000 x 200)",
+      "$1,200.00"
+     ],
+     [
+      "Total Building Permit Fee",
+      "$2,268.50"
+     ]
+    ],
+    "how": "The City's Current Building Fees and Valuation schedule sets a base fee plus a per-$1,000 rate for each valuation bracket. A $300,000 valuation falls in the $100,001-$500,000 bracket, which starts at $1,068.50 and adds $6.00 for each $1,000 above $100,000. $300,000 minus $100,000 is $200,000, or 200 increments of $1,000, so 200 x $6.00 = $1,200.00 is added to the $1,068.50 base for a total of $2,268.50.",
+    "ul": "Current Building Fees and Valuation",
+    "u": "https://www.sanclemente.gov/DocumentCenter/View/627/Current-Building-Fees-and-Valuation-PDF"
+   },
+   {
+    "a": 6,
+    "n": "Building Plan Check Fee",
+    "amt": "$1,474.53",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Building plan check (65% of permit fee)",
+      "$1,474.53"
+     ]
+    ],
+    "how": "The City charges a combined plan check fee as a percentage of the Building Permit Fee: 65% for the base building plan check, plus 10% for energy (Title 24) review if applicable, and 10% for accessibility review on multi-family buildings of three or more units. For the $300,000 example, 65% of the $2,268.50 permit fee is $1,474.53.",
+    "ul": "Current Building Fees and Valuation",
+    "u": "https://www.sanclemente.gov/DocumentCenter/View/627/Current-Building-Fees-and-Valuation-PDF"
+   },
+   {
+    "a": 1,
+    "n": "Coastal Review In-Concept",
+    "amt": "$736.68",
+    "ex": "a new house valued at $300,000",
+    "cond": "For projects located in the Coastal Zone",
+    "rows": [
+     [
+      "Processing fee",
+      "$710.68"
+     ],
+     [
+      "Imaging fee",
+      "$26.00"
+     ],
+     [
+      "Total",
+      "$736.68"
+     ]
+    ],
+    "how": "The Planning Fee Schedule (effective July 1, 2026) charges a flat In-Concept Review fee for Coastal Commission-area projects, the same for commercial and residential: $710.68, plus a flat $26 imaging fee. This fee does not scale with project valuation.",
+    "ul": "Planning Fee Schedule",
+    "u": "https://www.sanclemente.gov/DocumentCenter/View/1361/Fee-Schedule-Updated-Effective-07-01-2026-PDF"
+   }
+  ],
+  "people": [
+   {
+    "n": "Adam Atamian",
+    "t": "Community Development Director",
+    "ph": "(949) 361-8200",
+    "em": ""
+   }
+  ],
+  "office": "910 Calle Negocio, Suite 100, San Clemente, CA 92673. Monday-Thursday 7:30am-12:30pm and 2:30-5:30pm; alternating Fridays 8:00am-12:30pm and 2:30-5:00pm (1:30-2:30pm by appointment only).",
+  "links": [
+   {
+    "l": "Permits (Building Services)",
+    "u": "https://www.sanclemente.gov/258/Permits",
+    "n": "Building permit process overview"
+   },
+   {
+    "l": "Community Development Department",
+    "u": "https://www.sanclemente.gov/162/Community-Development",
+    "n": "Planning and Building Services"
+   },
+   {
+    "l": "Planning Services",
+    "u": "https://san-clemente.org/department-services/planning-services",
+    "n": "Zoning, Coastal Review, entitlements"
+   },
+   {
+    "l": "eTRAKiT Portal",
+    "u": "https://cdweb.san-clemente.org/eTRAKiT/login.aspx",
+    "n": "Apply, pay, track permits online"
+   },
+   {
+    "l": "Current Building Fees and Valuation (PDF)",
+    "u": "https://www.sanclemente.gov/DocumentCenter/View/627/Current-Building-Fees-and-Valuation-PDF",
+    "n": "Fee tables by valuation"
+   },
+   {
+    "l": "How Valuations Are Calculated (PDF)",
+    "u": "https://www.sanclemente.gov/DocumentCenter/View/687/How-Valuations-Are-Calculated-PDF",
+    "n": "Explains the valuation method"
+   },
+   {
+    "l": "Planning Fee Schedule (PDF)",
+    "u": "https://www.sanclemente.gov/DocumentCenter/View/1361/Fee-Schedule-Updated-Effective-07-01-2026-PDF",
+    "n": "Planning application fees"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning Services",
+       "n": "Zoning, discretionary permits, Coastal Review",
+       "u": "https://san-clemente.org/department-services/planning-services"
+      },
+      {
+       "l": "Planning Fee Schedule",
+       "n": "Fee amounts by application type (PDF)",
+       "u": "https://www.sanclemente.gov/DocumentCenter/View/1361/Fee-Schedule-Updated-Effective-07-01-2026-PDF"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Permits",
+       "n": "Building permit process and eTRAKiT links",
+       "u": "https://www.sanclemente.gov/258/Permits"
+      },
+      {
+       "l": "Current Building Fees and Valuation",
+       "n": "Fee schedule and valuation rates (PDF)",
+       "u": "https://www.sanclemente.gov/DocumentCenter/View/627/Current-Building-Fees-and-Valuation-PDF"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Community Development Department",
+   "u": "https://www.sanclemente.gov/162/Community-Development",
+   "g": [
+    {
+     "g": "Administration",
+     "p": [
+      {
+       "n": "Adam Atamian",
+       "t": "Community Development Director",
+       "ph": "(949) 361-8200",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://cdweb.san-clemente.org/eTRAKiT/login.aspx",
+   "https://san-clemente.org/department-services/planning-services",
+   "https://san-clemente.org/departments-services/building-services/permits",
+   "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/ordinance-review-letters/san-clemente-adu-findings-101425.pdf",
+   "https://www.sanclemente.gov/162/Community-Development",
+   "https://www.sanclemente.gov/248/Building-Services",
+   "https://www.sanclemente.gov/258/Permits",
+   "https://www.sanclemente.gov/DocumentCenter/View/1361/Fee-Schedule-Updated-Effective-07-01-2026-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/588/OCFA-Form-for-Commercial-Projects-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/589/OCFA-Fillable-SFD-Form-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/627/Current-Building-Fees-and-Valuation-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/657/HOA-Confirmation-Form-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/679/Waste-Management-Plan-Application-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/686/Revision-Submittal-Form-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/687/How-Valuations-Are-Calculated-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/694/ADU-Application-Packet-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/695/Engineers-Structural-Observation-Inspection-form-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/696/Special-Inspections-form-PDF",
+   "https://www.sanclemente.gov/DocumentCenter/View/699/Building-Permit-Application-PDF"
+  ],
+  "disqualified": false,
+  "area": "oc",
+  "checked": "2026-12-23"
+ },
+ {
+  "slug": "placentia",
+  "name": "Placentia",
+  "full": "City of Placentia",
+  "region": "ca",
+  "ll": [
+   33.8722,
+   -117.8703
+  ],
+  "aka": [
+   "92870",
+   "92871"
+  ],
+  "line": "Placentia keeps building, planning and fire plan check in-house - there's no outside plan-check firm - and has moved intake online via its SmartGov Public Portal for Planning, Building & Safety, and Public Works, though ADU applications still must be submitted in person; fire construction plans go through the city's own Placentia Fire & Life Safety Department (Placentia left OCFA and started its own fire department in 2020) by email rather than through the portal.",
+  "start": {
+   "l": "Register and apply through the SmartGov Online Permit Center",
+   "u": "https://ci-placentia-ca.smartgovcommunity.com/Public/Home",
+   "s": "SmartGov Public Portal (ci-placentia-ca.smartgovcommunity.com)"
+  },
+  "facts": {
+   "first": "Development Services Department - Planning Division confirms zoning before Building Division intake",
+   "submit": "SmartGov portal; in person for ADUs",
+   "account": "Yes - create a SmartGov Public Portal account before applying online; an optional access code can link it to an existing contact record",
+   "appt": "No appointment system published; counter service is walk-in, Building/Planning questions (714) 993-8124"
+  },
+  "stages": [
+   {
+    "t": "Pre-Application",
+    "who": "Development Services Department",
+    "do": [
+     "Call or visit the counter to confirm zoning and what plans/permits the project needs",
+     "Check whether the work qualifies for an over-the-counter permit with no plan check (e.g. water heaters, HVAC, electrical)",
+     "Note that ADU applications must be submitted in person, not online"
+    ],
+    "you": {
+     "l": "Development Services counter",
+     "ph": "(714) 993-8124",
+     "em": "dsd@placentia.org"
+    },
+    "behind": "Counter staff log the inquiry and route it to the Planning, Building, or Public Works division.",
+    "get": "Clarity on which division handles the project and whether plans are required",
+    "links": [
+     {
+      "l": "Building and Safety",
+      "u": "https://placentia.org/58/Building-and-Safety",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "The counter closes at 6 PM Mon-Thu and is closed Fridays, with limited staff 12-1 PM.",
+    "forms": []
+   },
+   {
+    "t": "Planning Review",
+    "who": "Planning Division",
+    "do": [
+     "Obtain zoning/planning clearance before the building permit is submitted",
+     "Submit any required Planning application (site plan review, use permit, variance, etc.) over the counter or via the portal",
+     "For ADU/JADU and larger projects, submit Planning and Public Works materials together for a completeness review"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 993-8124",
+     "em": "dsd@placentia.org"
+    },
+    "behind": "Planning and Public Works review the submittal for completeness and zoning compliance and issue approval letters before Building intake.",
+    "get": "Planning/zoning clearance or approval letter needed to submit for a building permit",
+    "links": [
+     {
+      "l": "Planning Division",
+      "u": "https://placentia.org/59/Planning",
+      "n": ""
+     },
+     {
+      "l": "Zoning",
+      "u": "https://placentia.org/758/Zoning",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Before building submittal",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "ADU/JADU Submittal Requirements",
+      "n": "site plan, grading, landscape, elevation requirements (PDF)",
+      "u": "https://placentia.org/DocumentCenter/View/12261/Submittal-Requirements---ADU-JADU"
+     }
+    ]
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building Division",
+    "do": [
+     "Submit the combined building/electrical/plumbing/HVAC application and plans via the SmartGov portal or in person",
+     "Bring ID, contractor license, proof of workers' comp, and a Placentia business license number",
+     "Provide required plan sets: 3 wet-stamped sets plus 2 sets of structural calcs and 2 sets of Title 24 calcs (ADUs require 4 full sets, submitted in person)"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 993-8124",
+     "em": ""
+    },
+    "behind": "Staff log the submittal, assign a plan check number, and route plans to the Building plan checker and any required outside reviewers (Fire, Public Works).",
+    "get": "A plan check number and submittal date",
+    "links": [
+     {
+      "l": "Building Permit Submittal",
+      "u": "https://placentia.org/370",
+      "n": ""
+     },
+     {
+      "l": "SmartGov Online Permit Center",
+      "u": "https://ci-placentia-ca.smartgovcommunity.com/Public/Home",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "ADU applications currently must be submitted in person at City Hall until the online ADU intake is ready.",
+    "forms": [
+     {
+      "l": "Building Permit Application",
+      "n": "combined building/electrical/plumbing/HVAC application (PDF)",
+      "u": "https://placentia.org/DocumentCenter/View/8003"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building Division, with Planning, Fire, and Public Works",
+    "do": [
+     "Building Division checks plans against the California Building Code and zoning conditions",
+     "Projects needing fire review (new construction, special equipment, hazardous materials) are reviewed separately by the Fire Department via email",
+     "Public Works reviews grading, drainage, and utility plans for larger projects"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 993-8124",
+     "em": ""
+    },
+    "behind": "City plan checkers (no outside plan-check contractor) review concurrently with Fire; the Fire Department targets 3 weeks for new submittals and 2 weeks for resubmittals.",
+    "get": "Plan check corrections, or approval to issue the permit",
+    "links": [
+     {
+      "l": "Fire Plan Submittals & Guidelines",
+      "u": "https://placentia.org/1030/Fire-Plan-Submittals-Guidelines",
+      "n": ""
+     }
+    ],
+    "time": "Fire plan review: ~3 weeks new, ~2 weeks resubmittal",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Placentia Fire & Life Safety",
+     "Public Works"
+    ],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Fire Plan Check Application",
+      "n": "PFLSD application for plan review (PDF)",
+      "u": "https://placentia.org/DocumentCenter/View/10687/PFLSD-Application-for-Plan-Review-2024_FILLABLE"
+     }
+    ]
+   },
+   {
+    "t": "Corrections",
+    "who": "Building Division / Fire & Life Safety",
+    "do": [
+     "Address correction comments from each reviewing division",
+     "For fire corrections, resubmit with changes clouded and delta-marked plus a response letter, by email",
+     "Resubmit revised plans for re-check"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 993-8124",
+     "em": ""
+    },
+    "behind": "Reviewers re-check only the revised sheets or items flagged in the correction letter.",
+    "get": "Plans marked approved, or another correction letter",
+    "links": [],
+    "time": "",
+    "cond": "Only if corrections are issued",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Other Agencies",
+    "who": "South Coast AQMD / outside agencies",
+    "do": [
+     "Complete the AQMD checklist for certain commercial equipment or operations (e.g. spray booths, charbroilers)",
+     "Contact AQMD directly if the checklist shows a permit may be required",
+     "Provide proof of any required county/state approval before final city sign-off"
+    ],
+    "you": {
+     "l": "Development Services",
+     "ph": "(714) 993-8124",
+     "em": "dsd@placentia.org"
+    },
+    "behind": "City staff confirm outside-agency clearance is on file before final approval.",
+    "get": "Outside-agency clearance documentation",
+    "links": [
+     {
+      "l": "Buildings/Zoning Compliance with AQMD & Fire checklist",
+      "u": "https://placentia.org/DocumentCenter/View/9640/B-and-Z-with-AQMD-and-FIRE",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Certain commercial projects only",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building Division / Finance",
+    "do": [
+     "Pay the building permit fee, plan check fee, and applicable surcharges",
+     "Pay online through SmartGov or in person at City Hall",
+     "Permit becomes void if work doesn't start within 365 days"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 993-8124",
+     "em": ""
+    },
+    "behind": "Finance records payment and the Building Division issues the permit card/number.",
+    "get": "An issued building permit",
+    "links": [
+     {
+      "l": "Master Schedule of Fees",
+      "u": "https://placentia.org/DocumentCenter/View/12572",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Division (Fire for fire-related work)",
+    "do": [
+     "Call the Building Division during business hours to request inspections (no same-day scheduling)",
+     "Have the contractor on site; give 24 hours' notice to cancel or pay a re-inspection fee",
+     "Keep the permit card and approved plans on site for inspectors"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 993-8124",
+     "em": ""
+    },
+    "behind": "Inspectors work from the published inspection schedule; failed items require a re-inspection fee.",
+    "get": "Signed-off inspections and, ultimately, final approval or a certificate of occupancy",
+    "links": [
+     {
+      "l": "Building and Safety",
+      "u": "https://placentia.org/58/Building-and-Safety",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Schedule inspections at least a day ahead - same-day requests aren't accommodated.",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit Fee",
+    "amt": "$3,052.00",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "First $100,000",
+      "$1,404.00"
+     ],
+     [
+      "Remaining $200,000 x $8.24/$1,000",
+      "$1,648.00"
+     ],
+     [
+      "Total Building Permit Fee",
+      "$3,052.00"
+     ]
+    ],
+    "how": "The Master Schedule of Fees charges a base amount for the first $100,000 of valuation, then an added rate per $1,000 above that. For the $100,001-$500,000 band, the fee is $1,404.00 for the first $100,000, plus $8.24 per additional $1,000 or fraction. A $300,000 project is $200,000 into that band, so the fee is $1,404.00 + (200 x $8.24) = $3,052.00.",
+    "ul": "Master Schedule of User and Regulatory Fees",
+    "u": "https://placentia.org/DocumentCenter/View/12572"
+   },
+   {
+    "a": 6,
+    "n": "Building Plan Check Fee",
+    "amt": "$1,983.80",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "65% of Building Permit Fee ($3,052.00)",
+      "$1,983.80"
+     ]
+    ],
+    "how": "The fee schedule sets the Building/Building Official Plan Check fee as a flat 65% of the Building Permit Fee rather than its own valuation table. Applied to the $3,052.00 permit fee above, that's $3,052.00 x 0.65 = $1,983.80.",
+    "ul": "Master Schedule of User and Regulatory Fees",
+    "u": "https://placentia.org/DocumentCenter/View/12572"
+   },
+   {
+    "a": 6,
+    "n": "Valuation Surcharges (General Plan Update + Technology Enhancement)",
+    "amt": "$2,400.00",
+    "ex": "a new house valued at $300,000",
+    "cond": "Added to building permits citywide",
+    "rows": [
+     [
+      "General Plan Update Fee: $4.00 x 300",
+      "$1,200.00"
+     ],
+     [
+      "Technology Enhancement Fee: $4.00 x 300",
+      "$1,200.00"
+     ],
+     [
+      "Total surcharges",
+      "$2,400.00"
+     ]
+    ],
+    "how": "Separate from the permit and plan check fees, the schedule adds two flat per-$1,000-of-valuation surcharges - a General Plan Update Fee and a Technology Enhancement Fee - each $4.00 per $1,000 of valuation. For a $300,000 project that's 300 x $4.00 = $1,200.00 each, or $2,400.00 combined.",
+    "ul": "Master Schedule of User and Regulatory Fees",
+    "u": "https://placentia.org/DocumentCenter/View/12572"
+   }
+  ],
+  "people": [
+   {
+    "n": "Joseph Lambert",
+    "t": "Director of Development Services",
+    "ph": "(714) 993-8127",
+    "em": "dsd@placentia.org"
+   },
+   {
+    "n": "Jason Dobine",
+    "t": "Fire Chief, Placentia Fire & Life Safety Department",
+    "ph": "(714) 993-8135",
+    "em": "fire@placentia.org"
+   },
+   {
+    "n": "Amanda Horner",
+    "t": "Fire Marshal, Placentia Fire & Life Safety Department",
+    "ph": "(714) 993-8135",
+    "em": "FireCRR@placentia.org"
+   }
+  ],
+  "office": "401 E Chapman Avenue, Placentia, CA 92870. Monday-Thursday, 7:30 AM-6:00 PM (closed Fridays; limited counter staff 12-1 PM).",
+  "links": [
+   {
+    "l": "Development Services Department",
+    "u": "https://placentia.org/57",
+    "n": "Planning, Building, Public Works"
+   },
+   {
+    "l": "Building and Safety",
+    "u": "https://placentia.org/58/Building-and-Safety",
+    "n": "Permits and inspections"
+   },
+   {
+    "l": "Building Permit Submittal",
+    "u": "https://placentia.org/370",
+    "n": "What to bring, plan sets needed"
+   },
+   {
+    "l": "Planning Division",
+    "u": "https://placentia.org/59/Planning",
+    "n": "Zoning, use permits, variances"
+   },
+   {
+    "l": "Zoning",
+    "u": "https://placentia.org/758/Zoning",
+    "n": "Zoning map and questions"
+   },
+   {
+    "l": "SmartGov Online Permit Center",
+    "u": "https://ci-placentia-ca.smartgovcommunity.com/Public/Home",
+    "n": "Apply, pay, track permits online"
+   },
+   {
+    "l": "Permits Online / SmartGov Citizens Portal",
+    "u": "https://placentia.org/1053/PERMITS-ONLINE--SMARTGOV-CITIZENS-PORTAL",
+    "n": "How to use the online portal"
+   },
+   {
+    "l": "Fire Plan Submittals & Guidelines",
+    "u": "https://placentia.org/1030/Fire-Plan-Submittals-Guidelines",
+    "n": "Placentia Fire & Life Safety plan review"
+   },
+   {
+    "l": "Master Schedule of Fees",
+    "u": "https://placentia.org/DocumentCenter/View/12572",
+    "n": "Fee tables by valuation (PDF)"
+   },
+   {
+    "l": "Handouts",
+    "u": "https://placentia.org/775/Handouts",
+    "n": "Applications and submittal guides"
+   },
+   {
+    "l": "Placentia Fire and Life Safety Department",
+    "u": "https://placentia.org/24",
+    "n": "City's own fire department"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning Division",
+       "n": "zoning, use permits, variances, site plan review",
+       "u": "https://placentia.org/59/Planning"
+      },
+      {
+       "l": "Zoning",
+       "n": "zoning map and questions",
+       "u": "https://placentia.org/758/Zoning"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building Permit Submittal",
+       "n": "application and plan requirements",
+       "u": "https://placentia.org/370"
+      },
+      {
+       "l": "SmartGov Online Permit Center",
+       "n": "apply online, pay fees, track permits",
+       "u": "https://ci-placentia-ca.smartgovcommunity.com/Public/Home"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Development Services Department",
+   "u": "https://placentia.org/57",
+   "g": [
+    {
+     "g": "Development Services",
+     "p": [
+      {
+       "n": "Joseph Lambert",
+       "t": "Director of Development Services",
+       "ph": "(714) 993-8127",
+       "em": "dsd@placentia.org"
+      }
+     ]
+    },
+    {
+     "g": "Placentia Fire & Life Safety Department",
+     "p": [
+      {
+       "n": "Jason Dobine",
+       "t": "Fire Chief",
+       "ph": "(714) 993-8135",
+       "em": "fire@placentia.org"
+      },
+      {
+       "n": "Amanda Horner",
+       "t": "Fire Marshal",
+       "ph": "(714) 993-8135",
+       "em": "FireCRR@placentia.org"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://placentia.org/57",
+   "https://placentia.org/58/Building-and-Safety",
+   "https://placentia.org/370",
+   "https://placentia.org/372",
+   "https://placentia.org/59/Planning",
+   "https://placentia.org/758/Zoning",
+   "https://placentia.org/1053/PERMITS-ONLINE--SMARTGOV-CITIZENS-PORTAL",
+   "https://ci-placentia-ca.smartgovcommunity.com/Public/Home",
+   "https://placentia.org/905/Fire-Plan-Submittal",
+   "https://placentia.org/1030/Fire-Plan-Submittals-Guidelines",
+   "https://placentia.org/24",
+   "https://placentia.org/DocumentCenter/View/8003",
+   "https://placentia.org/DocumentCenter/View/9640/B-and-Z-with-AQMD-and-FIRE",
+   "https://placentia.org/DocumentCenter/View/12572",
+   "https://placentia.org/DocumentCenter/View/15918/Building-Fees-2025-JULY",
+   "https://placentia.org/775/Handouts",
+   "https://placentia.org/DocumentCenter/View/12261/Submittal-Requirements---ADU-JADU",
+   "https://www.placentia.org/DocumentCenter/View/10686"
+  ],
+  "disqualified": false,
+  "area": "oc",
+  "checked": "2026-12-23"
+ },
+ {
+  "slug": "seal-beach",
+  "name": "Seal Beach",
+  "full": "City of Seal Beach",
+  "region": "ca",
+  "ll": [
+   33.7414,
+   -118.1048
+  ],
+  "aka": [
+   "90740",
+   "Old Town",
+   "The Hill",
+   "Leisure World"
+  ],
+  "line": "Seal Beach's Building & Safety Division is run in-house (not contracted out): applications go through Tyler Technologies' EnerGov Citizen Self Service portal, with a separate 'GoPost' portal for uploading plan-check documents, or by email to comdev@sealbeachca.gov. Because the city's Local Coastal Program still isn't certified by the California Coastal Commission, most Coastal Zone projects need the Commission's own review in addition to the city's local 'Concept Approval' step.",
+  "start": {
+   "l": "Register in the Citizen Self Service permit portal",
+   "u": "https://sealbeachca-energovpub.tylerhost.net/apps/selfservice#/home",
+   "s": "EnerGov Citizen Self Service portal (or email comdev@sealbeachca.gov)"
+  },
+  "facts": {
+   "first": "Building & Safety Division of the Community Development Department; projects needing entitlements check with the Planning Division first",
+   "submit": "Citizen Self Service portal, or by email",
+   "account": "Yes - a free account in the Citizen Self Service portal to apply, plus a separate GoPost account to upload plan-check documents",
+   "appt": "No appointment system is published; the public counter at City Hall is open 8:00 a.m.-12:00 p.m. and 1:00-5:00 p.m., Monday-Friday, (562) 431-2527"
+  },
+  "stages": [
+   {
+    "t": "Pre-App Check",
+    "who": "Planning Division",
+    "do": [
+     "Confirm with Planning whether the project needs zoning entitlements or Coastal Commission review before applying for a building permit",
+     "Minor interior remodels and some Leisure World HVAC projects can skip ahead to the building permit application"
+    ],
+    "you": {
+     "l": "Patricia Garcia, Senior Planner",
+     "ph": "(562) 431-2527 x1324",
+     "em": "pgarcia@sealbeachca.gov"
+    },
+    "behind": "Planning staff determine whether the scope triggers a Use Permit, Variance, Site Plan Review, or Coastal 'Concept Approval' before Building & Safety will accept the permit application.",
+    "get": "Confirmation of what entitlements, if any, are required before the building permit can move forward",
+    "links": [
+     {
+      "l": "Planning & Development",
+      "u": "https://sealbeachca.gov/departments/community-development/planning-development/",
+      "n": ""
+     },
+     {
+      "l": "Local Coastal Program Project",
+      "u": "https://sealbeachca.gov/departments/community-development/local-coastal-plan-lcp-project/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Seal Beach's LCP isn't certified yet, so Coastal Zone parcels may still need direct California Coastal Commission sign-off, not just a city permit.",
+    "forms": []
+   },
+   {
+    "t": "Apply For Permit",
+    "who": "Building & Safety Division",
+    "do": [
+     "Create an account in the Citizen Self Service portal (or email comdev@sealbeachca.gov with the project address and a detailed scope of work)",
+     "City staff review the request and send a fee estimate, usually within 1-3 business days",
+     "Pay the invoiced fee to receive an application/plan-check number"
+    ],
+    "you": {
+     "l": "Reanna Gonzales, Senior Building Technician",
+     "ph": "(562) 431-2527 x1323",
+     "em": "comdev@sealbeachca.gov"
+    },
+    "behind": "Staff log the application in EnerGov, confirm contractor licensing or owner-builder paperwork, and calculate the fee estimate.",
+    "get": "An application/plan-check number and payment instructions",
+    "links": [
+     {
+      "l": "How to Obtain a Building Permit",
+      "u": "https://sealbeachca.gov/departments/community-development/building-safety/permit-contractors-license/",
+      "n": ""
+     },
+     {
+      "l": "Form A - How to Apply for an E-Permit",
+      "u": "https://sealbeachca.gov/wp-content/uploads/2026/04/FORM-A-HOW-TO-APPLY-FOR-E-PERMIT.pdf",
+      "n": "(PDF)"
+     }
+    ],
+    "time": "1-3 business days for a fee estimate",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Contractor Declaration Form",
+      "n": "workers' comp & authorization of entry (PDF)",
+      "u": "https://sealbeachca.gov/wp-content/uploads/2026/04/CONTRACTORS-DECLARATION-WORKERSCOMPAUTHORIZATION-OF-ENTRY.pdf"
+     },
+     {
+      "l": "Owner/Builder Declaration Form",
+      "n": "workers' comp declaration (PDF)",
+      "u": "https://sealbeachca.gov/wp-content/uploads/2026/04/OWNER-BUILDER-DECWORKERS-COMP-DECAUTHORIZATION-OF-ENTRY.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Submit Plan Check",
+    "who": "Building & Safety Division",
+    "do": [
+     "Pay the initial plan review fee in the portal",
+     "Create a GoPost account and upload plans and supporting documents as PDFs",
+     "Plans are routed to the applicable departments for review"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "(562) 431-2527 x1323",
+     "em": "comdev@sealbeachca.gov"
+    },
+    "behind": "Each reviewing department (Building, Planning, Public Works, Fire) checks the plans against its codes and either approves or issues written corrections.",
+    "get": "An email with either plan-check corrections or approval to proceed",
+    "links": [
+     {
+      "l": "Form B - Getting Started for Electronic Plan Submittal",
+      "u": "https://sealbeachca.gov/wp-content/uploads/2026/04/FORM-B-Getting-Started-for-Electronic-Plan-Submittal-Seal-Beach-1-17-25.pdf",
+      "n": "(PDF)"
+     }
+    ],
+    "time": "2 to 4 weeks for first review",
+    "cond": "if plan check is required",
+    "fan": [
+     "Planning",
+     "Building",
+     "Public Works",
+     "Orange County Fire Authority"
+    ],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Corrections",
+    "who": "Building & Safety Division",
+    "do": [
+     "Review the correction comments emailed by staff",
+     "Resubmit corrected plans through the GoPost plan-check portal"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "(562) 431-2527 x1323",
+     "em": "comdev@sealbeachca.gov"
+    },
+    "behind": "Reviewers re-check only the corrected sheets against their comments and move the project to approved once resolved.",
+    "get": "Plan check approval once all corrections are resolved",
+    "links": [],
+    "time": "",
+    "cond": "if corrections are issued",
+    "fan": [],
+    "tip": "Submittals that go beyond two review rounds incur additional plan-check fees.",
+    "forms": []
+   },
+   {
+    "t": "Agency Approvals",
+    "who": "Outside agencies",
+    "do": [
+     "Obtain any required sign-off from the Orange County Fire Authority, OC Sanitation, SCAQMD, OC Health Care Agency, Southern California Edison, SoCalGas, an HOA, or Los Alamitos USD before the permit can issue"
+    ],
+    "you": {
+     "l": "Community Development Department",
+     "ph": "(562) 431-2527",
+     "em": "comdev@sealbeachca.gov"
+    },
+    "behind": "The city holds permit issuance until proof of the needed outside agency clearances is on file.",
+    "get": "Clearances needed for the permit to be issued",
+    "links": [
+     {
+      "l": "Post-Entitlement Phase Permits",
+      "u": "https://sealbeachca.gov/departments/community-development/planning-development/post-entitlement-phase-permits/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "for outside agency sign-off",
+    "fan": [
+     "Orange County Fire Authority",
+     "OC San",
+     "SCAQMD",
+     "OC Health Care Agency"
+    ],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Permit Issuance",
+    "who": "Building & Safety Division",
+    "do": [
+     "Pay the permit fee invoiced in the portal",
+     "Permit is issued to the licensed contractor or owner-builder",
+     "Approved plan and permit package is emailed to the applicant"
+    ],
+    "you": {
+     "l": "Bill Dorman, Building Official",
+     "ph": "(562) 431-2527 x1327",
+     "em": "comdev@sealbeachca.gov"
+    },
+    "behind": "Staff finalize the fee invoice, verify all required approvals are on file, and issue the permit record in EnerGov.",
+    "get": "Issued building permit and approved, stamped plan set",
+    "links": [
+     {
+      "l": "Building Safety",
+      "u": "https://sealbeachca.gov/City-Services/Building-Safety",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building & Safety Division",
+    "do": [
+     "Request inspections online through the portal",
+     "Check the posted daily inspection schedule the evening before or morning of",
+     "Call or email Building & Safety with questions during office hours (8-9 a.m. and 4-5 p.m.)"
+    ],
+    "you": {
+     "l": "Edgar Ortega, Building Inspector",
+     "ph": "(562) 431-2527 x1315",
+     "em": "bldg1@sealbeachca.gov"
+    },
+    "behind": "An inspector is assigned the daily route and signs off (or issues a correction notice) on site before the card is updated in EnerGov.",
+    "get": "Signed-off inspection cards toward final approval",
+    "links": [
+     {
+      "l": "Building Safety",
+      "u": "https://sealbeachca.gov/City-Services/Building-Safety",
+      "n": ""
+     }
+    ],
+    "time": "Inspection requests are usually performed within two business days",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Final Closeout",
+    "who": "Building & Safety Division / Community Development",
+    "do": [
+     "Obtain final inspection approval",
+     "Email Community Development with the permit number for any plan revisions; revision fees are invoiced in the portal",
+     "Permit is closed and filed in city records"
+    ],
+    "you": {
+     "l": "Community Development Department",
+     "ph": "(562) 431-2527",
+     "em": "comdev@sealbeachca.gov"
+    },
+    "behind": "Staff close the permit record once final inspection is passed and file the approved documents in the city's permanent record.",
+    "get": "A finaled, closed-out permit on record with the city",
+    "links": [
+     {
+      "l": "Community Development",
+      "u": "https://sealbeachca.gov/departments/community-development/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 5,
+    "n": "Building Permit Fee",
+    "amt": "$4,123.00",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Valuation bracket",
+      "$100,001-$500,000"
+     ],
+     [
+      "Base fee (first $100,000)",
+      "$1,963.00"
+     ],
+     [
+      "Additional ($10.80 per $1,000 over $100,000 x 200)",
+      "$2,160.00"
+     ],
+     [
+      "Total Building Permit Fee",
+      "$4,123.00"
+     ]
+    ],
+    "how": "The Cost Recovery Schedule's Building Fees section prices the general Building Permit Fee on a graduated valuation table: for the $100,001-$500,000 bracket, it is $1,963.00 for the first $100,000 plus $10.80 for each additional $1,000 (or fraction). A $300,000 project is $200,000 into that bracket, so 200 x $10.80 = $2,160.00 is added to the $1,963.00 base for a total of $4,123.00. (The flat 10%-of-valuation rate elsewhere in the same schedule applies only to combined Mechanical/Electrical/Plumbing permits, not to the general Building Permit Fee.)",
+    "ul": "Cost Recovery Schedule FY 2025-2026 (Building Fees)",
+    "u": "https://sealbeachca.gov/wp-content/uploads/2026/03/Cost-Recovery-Schedule-FY-2025-2026.pdf"
+   },
+   {
+    "a": 2,
+    "n": "Building Plan Review Fee",
+    "amt": "$2,679.95",
+    "ex": "a new house valued at $300,000",
+    "cond": "when plan check is required",
+    "rows": [
+     [
+      "Building permit fee",
+      "$4,123.00"
+     ],
+     [
+      "Plan review rate",
+      "65%"
+     ],
+     [
+      "Plan check fee",
+      "$2,679.95"
+     ]
+    ],
+    "how": "The Cost Recovery Schedule sets the Building Plan Review Fee at 65% of the Building Permit Fee. Using the $4,123.00 building permit fee above, the plan check fee is 65% x $4,123.00 = $2,679.95, due at plan-check submittal; mechanical/electrical/plumbing plan review is billed the same way where it applies.",
+    "ul": "Cost Recovery Schedule FY 2025-2026 (Building Fees)",
+    "u": "https://sealbeachca.gov/wp-content/uploads/2026/03/Cost-Recovery-Schedule-FY-2025-2026.pdf"
+   }
+  ],
+  "people": [
+   {
+    "n": "Shaun Temple",
+    "t": "Community Development Director",
+    "ph": "(562) 431-2527 x1316",
+    "em": "stemple@sealbeachca.gov"
+   },
+   {
+    "n": "Bill Dorman",
+    "t": "Building Official",
+    "ph": "(562) 431-2527 x1327",
+    "em": "comdev@sealbeachca.gov"
+   },
+   {
+    "n": "Patricia Garcia",
+    "t": "Senior Planner",
+    "ph": "(562) 431-2527 x1324",
+    "em": "pgarcia@sealbeachca.gov"
+   },
+   {
+    "n": "Edgar Ortega",
+    "t": "Building Inspector",
+    "ph": "(562) 431-2527 x1315",
+    "em": "bldg1@sealbeachca.gov"
+   },
+   {
+    "n": "Reanna Gonzales",
+    "t": "Senior Building Technician",
+    "ph": "(562) 431-2527 x1323",
+    "em": "comdev@sealbeachca.gov"
+   },
+   {
+    "n": "Joshua Hernandez",
+    "t": "Code Enforcement Officer",
+    "ph": "(562) 431-2527 x1342",
+    "em": "jhernandez@sealbeachca.gov"
+   }
+  ],
+  "office": "211 Eighth Street, Seal Beach, CA 90740. Public counter: Mon-Fri 8:00 a.m.-12:00 p.m. & 1:00-5:00 p.m.; building inspections: Mon-Fri 9:00 a.m.-12:00 p.m. & 1:00-5:00 p.m..",
+  "links": [
+   {
+    "l": "Community Development Department",
+    "u": "https://sealbeachca.gov/departments/community-development/",
+    "n": "Planning and Building & Safety"
+   },
+   {
+    "l": "Building Safety",
+    "u": "https://sealbeachca.gov/City-Services/Building-Safety",
+    "n": "Portal, inspections, permit info"
+   },
+   {
+    "l": "How to Obtain a Building Permit",
+    "u": "https://sealbeachca.gov/departments/community-development/building-safety/permit-contractors-license/",
+    "n": "Step-by-step permit guide"
+   },
+   {
+    "l": "Building Forms & Requirements",
+    "u": "https://sealbeachca.gov/departments/community-development/building-safety/forms-requirements/",
+    "n": "Declaration and application forms"
+   },
+   {
+    "l": "Post-Entitlement Phase Permits",
+    "u": "https://sealbeachca.gov/departments/community-development/planning-development/post-entitlement-phase-permits/",
+    "n": "Outside agency clearances"
+   },
+   {
+    "l": "Planning & Development",
+    "u": "https://sealbeachca.gov/departments/community-development/planning-development/",
+    "n": "Entitlements and zoning"
+   },
+   {
+    "l": "Local Coastal Program Project",
+    "u": "https://sealbeachca.gov/departments/community-development/local-coastal-plan-lcp-project/",
+    "n": "Status of LCP certification"
+   },
+   {
+    "l": "Fee Schedule",
+    "u": "https://sealbeachca.gov/about-us/fee-schedule/",
+    "n": "Cost Recovery Schedule (fees)"
+   },
+   {
+    "l": "Citizen Self Service Permit Portal",
+    "u": "https://sealbeachca-energovpub.tylerhost.net/apps/selfservice#/home",
+    "n": "Apply and manage permits online"
+   }
+  ],
+  "quick": {
+   "at": [
+    0,
+    2
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning & Development",
+       "n": "Entitlements, zoning, Coastal review",
+       "u": "https://sealbeachca.gov/departments/community-development/planning-development/"
+      },
+      {
+       "l": "Local Coastal Program Project",
+       "n": "Status of LCP certification",
+       "u": "https://sealbeachca.gov/departments/community-development/local-coastal-plan-lcp-project/"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building Safety",
+       "n": "Portal, inspections, permit info",
+       "u": "https://sealbeachca.gov/City-Services/Building-Safety"
+      },
+      {
+       "l": "Forms & Requirements",
+       "n": "Owner/contractor declaration forms",
+       "u": "https://sealbeachca.gov/departments/community-development/building-safety/forms-requirements/"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Community Development Department",
+   "u": "https://sealbeachca.gov/departments/community-development/",
+   "g": [
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Shaun Temple",
+       "t": "Community Development Director",
+       "ph": "(562) 431-2527 x1316",
+       "em": "stemple@sealbeachca.gov"
+      },
+      {
+       "n": "Patricia Garcia",
+       "t": "Senior Planner",
+       "ph": "(562) 431-2527 x1324",
+       "em": "pgarcia@sealbeachca.gov"
+      },
+      {
+       "n": "Laura Rodriguez",
+       "t": "Associate Planner",
+       "ph": "(562) 431-2527 x1313",
+       "em": "lrodriguez@sealbeachca.gov"
+      },
+      {
+       "n": "James Miclat",
+       "t": "Assistant Planner",
+       "ph": "(562) 431-2527 x1317",
+       "em": "jmiclat@sealbeachca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building & Safety Division",
+     "p": [
+      {
+       "n": "Bill Dorman",
+       "t": "Building Official",
+       "ph": "(562) 431-2527 x1327",
+       "em": "comdev@sealbeachca.gov"
+      },
+      {
+       "n": "Edgar Ortega",
+       "t": "Building Inspector",
+       "ph": "(562) 431-2527 x1315",
+       "em": "bldg1@sealbeachca.gov"
+      },
+      {
+       "n": "Reanna Gonzales",
+       "t": "Senior Building Technician",
+       "ph": "(562) 431-2527 x1323",
+       "em": "comdev@sealbeachca.gov"
+      },
+      {
+       "n": "Joshua Hernandez",
+       "t": "Code Enforcement Officer",
+       "ph": "(562) 431-2527 x1342",
+       "em": "jhernandez@sealbeachca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://ocfa.org/?p=280644",
+   "https://sealbeachca-energovpub.tylerhost.net/apps/selfservice#/home",
+   "https://sealbeachca.gov/City-Services/Building-Safety",
+   "https://sealbeachca.gov/about-us/fee-schedule/",
+   "https://sealbeachca.gov/departments/community-development/",
+   "https://sealbeachca.gov/departments/community-development/building-safety/forms-requirements/",
+   "https://sealbeachca.gov/departments/community-development/building-safety/permit-contractors-license/",
+   "https://sealbeachca.gov/departments/community-development/local-coastal-plan-lcp-project/",
+   "https://sealbeachca.gov/departments/community-development/planning-development/",
+   "https://sealbeachca.gov/departments/community-development/planning-development/post-entitlement-phase-permits/",
+   "https://sealbeachca.gov/wp-content/uploads/2026/03/Cost-Recovery-Schedule-FY-2025-2026.pdf",
+   "https://sealbeachca.gov/wp-content/uploads/2026/04/BUILDING-and-SAFETY-WORKFLOW.pdf",
+   "https://sealbeachca.gov/wp-content/uploads/2026/04/FORM-A-HOW-TO-APPLY-FOR-E-PERMIT.pdf",
+   "https://sealbeachca.gov/wp-content/uploads/2026/04/FORM-B-Getting-Started-for-Electronic-Plan-Submittal-Seal-Beach-1-17-25.pdf"
+  ],
+  "disqualified": false,
+  "area": "oc",
+  "checked": "2026-12-23"
+ },
+ {
+  "slug": "irvine",
+  "name": "Irvine",
+  "full": "City of Irvine",
+  "region": "ca",
+  "ll": [
+   33.6846,
+   -117.8265
+  ],
+  "aka": [
+   "Woodbury",
+   "Turtle Rock",
+   "Northwood",
+   "Quail Hill",
+   "Great Park Neighborhoods"
+  ],
+  "line": "Irvine runs plan check and permitting in-house through its Community Development Department, using the IrvineREADY!/goPost portal for full electronic plan check and the Symbium-powered PermitsDIRECT! portal for same-day issuance of minor no-plan-check permits, with Orange County Fire Authority reviewing fire/life-safety as a parallel agency.",
+  "start": {
+   "l": "Email Permit Services to confirm what your project needs",
+   "u": "mailto:irvinepermits@cityofirvine.org",
+   "s": "irvinepermits@cityofirvine.org"
+  },
+  "facts": {
+   "first": "Community Development Department - Permit Processing / Building & Safety",
+   "submit": "IrvineREADY! portal, or PermitsDIRECT! for minor permits",
+   "account": "Yes - a goPost account is required to submit plans through IrvineREADY!; Symbium account for PermitsDIRECT!",
+   "appt": "In-person appointments available Mon-Fri 8 a.m.-5 p.m. for Permit Services, Building & Safety Plan Check, and the Planning & Zoning/Development Assistance Counter; call (949) 724-6313 (permits) or (949) 724-6308 (planning/zoning)."
+  },
+  "stages": [
+   {
+    "t": "First Question",
+    "who": "Community Development - Permit Processing / Development Assistance Counter",
+    "do": [
+     "Check whether your project needs a permit",
+     "Review the exempt-work list for minor items",
+     "Call the Development Assistance Counter for zoning/setback questions"
+    ],
+    "you": {
+     "l": "Permit Services",
+     "ph": "(949) 724-6313",
+     "em": "irvinepermits@cityofirvine.org"
+    },
+    "behind": "Staff check the request against the city's exempt-work list and zoning code to decide whether formal plan check, planning entitlement, or neither is required.",
+    "get": "Confirmation of whether a building permit and/or planning approval is required, and which application package to use.",
+    "links": [
+     {
+      "l": "Items That Do Not Require a Building Permit",
+      "u": "https://cityofirvine.gov/node/69411",
+      "n": ""
+     },
+     {
+      "l": "Permitting Process 101",
+      "u": "https://cityofirvine.gov/node/69416",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Call the Development Assistance Counter ((949) 724-6308) for quick setback/zoning questions before drawing plans.",
+    "forms": []
+   },
+   {
+    "t": "Planning Review",
+    "who": "Community Development - Planning & Zoning Counter",
+    "do": [
+     "Confirm zoning, setback, and specific-plan requirements",
+     "Submit an entitlement/zoning clearance application if your project needs one (e.g., Use Permit, Variance)"
+    ],
+    "you": {
+     "l": "Planning & Zoning Counter",
+     "ph": "(949) 724-6308",
+     "em": "planning@cityofirvine.org"
+    },
+    "behind": "Planning staff verify the project complies with Irvine's zoning code and any applicable specific plan before it can proceed to building plan check.",
+    "get": "Zoning clearance or entitlement approval (when required) that clears the way for building plan check.",
+    "links": [
+     {
+      "l": "Entitlement/Planning Checklist (All Applications)",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/plan_entitlement-planning-checklist.pdf",
+      "n": ""
+     },
+     {
+      "l": "Use Permit",
+      "u": "https://cityofirvine.gov/node/2096",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Only if entitlement needed",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Entitlement/Planning Application Checklist",
+      "n": "All Applications checklist (PDF)",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/plan_entitlement-planning-checklist.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Submit Online",
+    "who": "Community Development - Permit Services",
+    "do": [
+     "Create a goPost account on the IrvineREADY! portal",
+     "Select the correct electronic submittal application package for your project type",
+     "Upload plans and documents and pay initial fees"
+    ],
+    "you": {
+     "l": "Permit Services",
+     "ph": "(949) 724-6313",
+     "em": "irvinepermits@cityofirvine.org"
+    },
+    "behind": "The Permit Processing Counter logs the application, usually within 1 to 3 working days of submittal and payment, and routes it to the applicable plan check disciplines.",
+    "get": "An assigned plan check/permit number and projected review timeline.",
+    "links": [
+     {
+      "l": "IrvineREADY! Online Plan Submission Portal (goPost)",
+      "u": "https://gopost-irvine.eplansoftreview.com/#/login?portal=irvine",
+      "n": ""
+     },
+     {
+      "l": "Electronic Submittal Packages and News",
+      "u": "https://cityofirvine.gov/node/79226",
+      "n": ""
+     },
+     {
+      "l": "PermitsDIRECT! (Symbium, same-day permits)",
+      "u": "https://symbium.com/inspect/#jurisdiction=city_0636770&search=Irvine",
+      "n": ""
+     }
+    ],
+    "time": "Application typically logged 1-3 working days after submittal/payment",
+    "cond": "",
+    "fan": [],
+    "tip": "Electronic plan check submittal requires Google Chrome.",
+    "forms": [
+     {
+      "l": "New Residential Construction Package",
+      "n": "Models/Production/Condos/Apartments (PDF)",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/residential-new-construction-packet-4.14.23-edit.pdf"
+     },
+     {
+      "l": "Residential Remodel/Addition Package",
+      "n": "(PDF)",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/residential-remodel-addition-application-package_updated-2025.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building & Safety, Planning, Public Works Engineering, and OCFA (parallel review)",
+    "do": [
+     "Each discipline reviews plans for code, zoning, and fire/life-safety compliance",
+     "Track status in the goPost dashboard",
+     "Respond to any requests for additional information"
+    ],
+    "you": {
+     "l": "Building & Safety Plan Check",
+     "ph": "(949) 724-6313",
+     "em": "irvinepermits@cityofirvine.org"
+    },
+    "behind": "Plan reviewers in each routed discipline check the drawings against the California Building Code, Irvine's local amendments, zoning, and fire/life-safety standards, producing either an approval or a correction list.",
+    "get": "A completed first plan check cycle: approved, or a correction list identifying what must be revised.",
+    "links": [
+     {
+      "l": "Local Amendments to the California Building Standards Code",
+      "u": "https://www.cityofirvine.gov/node/2156",
+      "n": ""
+     },
+     {
+      "l": "OCFA Fee Schedule",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/ocfa-2026_2027-p-d-fee-schedule-update-customer-handout_080126.pdf",
+      "n": ""
+     }
+    ],
+    "time": "New single-family model/custom home: 20 working days; production (previously-approved model/grading): 10 days; commercial new construction under 4 stories: 20 days; tenant improvements: 5 days (10 if in IBC or 15,000+ sq ft)",
+    "cond": "",
+    "fan": [
+     "Building & Safety",
+     "Planning",
+     "Public Works Engineering",
+     "Orange County Fire Authority (OCFA)"
+    ],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant / design professional, via goPost",
+    "do": [
+     "Review the plan check correction list for each discipline",
+     "Revise and resubmit plans through goPost",
+     "Repeat until every discipline approves"
+    ],
+    "you": {
+     "l": "Permit Services",
+     "ph": "(949) 724-6313",
+     "em": "irvinepermits@cityofirvine.org"
+    },
+    "behind": "Each reviewing discipline re-checks only the resubmitted sheets/items against its prior corrections.",
+    "get": "Plan check cleared across all reviewing disciplines.",
+    "links": [
+     {
+      "l": "Video: Permit Revision Submittal Process",
+      "u": "http://youtu.be/BCZwoKvGLVQ",
+      "n": ""
+     }
+    ],
+    "time": "Subsequent submittals: 5-10 working days depending on project type",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Residential Revision/Deferred Submittal Package",
+      "n": "(PDF)",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/residential-revision-document-package-updated-2024.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Other Agencies",
+    "who": "OCFA, Public Works (right-of-way), Transportation Corridor Agencies, school district",
+    "do": [
+     "Obtain OCFA fire/life-safety sign-off for applicable projects",
+     "Email encroachment/wide-load/right-of-way requests separately",
+     "Pay applicable School Facilities and TCA Development Impact Fees"
+    ],
+    "you": {
+     "l": "Right-of-Way Permits",
+     "ph": "(949) 724-6313",
+     "em": "ROWPermit@cityofirvine.org"
+    },
+    "behind": "Outside agencies (OCFA, TCA, school district) issue their own clearances or fee assessments that the city requires before it will issue the building permit.",
+    "get": "Outside-agency clearances/fee assessments needed before permit issuance.",
+    "links": [
+     {
+      "l": "OCFA Fee Schedule",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/ocfa-2026_2027-p-d-fee-schedule-update-customer-handout_080126.pdf",
+      "n": ""
+     },
+     {
+      "l": "TCA Development Impact Fee Schedule",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/tca-dif-rate-fy27.pdf",
+      "n": ""
+     },
+     {
+      "l": "School Facilities Fee Information Sheet",
+      "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/civica-34165-school_facilities_fees_information_sheet-6.22.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "For fire, ROW, school, or TCA",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Community Development - Permit Processing Counter",
+    "do": [
+     "City calculates final plan check, permit, and impact fees",
+     "Pay fees online",
+     "Permit is issued electronically"
+    ],
+    "you": {
+     "l": "Permit Processing Counter",
+     "ph": "(949) 724-6313",
+     "em": "irvinepermits@cityofirvine.org"
+    },
+    "behind": "Staff calculate total fees once all disciplines have approved, typically within 1 to 3 working days, then generate the permit.",
+    "get": "An issued building permit, ready for construction.",
+    "links": [
+     {
+      "l": "Fee Schedule",
+      "u": "https://cityofirvine.gov/node/4706",
+      "n": ""
+     },
+     {
+      "l": "Permit Fee Holiday (homes built in/before 1975)",
+      "u": "https://cityofirvine.gov/node/4766",
+      "n": ""
+     }
+    ],
+    "time": "Fees typically calculated 1-3 working days after final plan check approval",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building & Safety - Inspection Services",
+    "do": [
+     "Schedule inspections online through Irvine Permits, by SelecTXT, or by automated phone",
+     "Meet the inspector on-site at each required milestone",
+     "Obtain final inspection / closeout"
+    ],
+    "you": {
+     "l": "Inspection Services",
+     "ph": "(949) 724-6396",
+     "em": ""
+    },
+    "behind": "Field inspectors verify each phase of construction against the approved plans and code before allowing work to proceed to the next phase.",
+    "get": "Final sign-off and closeout of the building permit.",
+    "links": [
+     {
+      "l": "Irvine Permits (schedule/status)",
+      "u": "https://permits.cityofirvine.org/irvinepermits/Default.asp",
+      "n": ""
+     },
+     {
+      "l": "Required Inspections List",
+      "u": "https://cityofirvine.gov/sites/default/files/legacy-documents/civica-18950-reqd-inspections.pdf",
+      "n": "(PDF)"
+     },
+     {
+      "l": "Schedule by Text or Phone Guide",
+      "u": "https://irvineca.seamlessdocs.com/f/InspectionSystemGuide",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit Fee (plan check + inspection + issuance + automation)",
+    "amt": "$2,119.08",
+    "ex": "1,500 sq ft",
+    "cond": "New single-family dwelling (model/custom home)",
+    "rows": [
+     [
+      "Model plan check (Sched. II §3: $0.68/sq ft x 1,500 sq ft)",
+      "$1,020.00"
+     ],
+     [
+      "Inspection (Sched. II §3: $0.56/sq ft x 1,500 sq ft)",
+      "$840.00"
+     ],
+     [
+      "Permit issuance fee (new residential construction, flat)",
+      "$73.08"
+     ],
+     [
+      "Automation fee (Sched. II §21: 10% of plan check + inspection)",
+      "$186.00"
+     ],
+     [
+      "Total",
+      "$2,119.08"
+     ]
+    ],
+    "how": "Schedule II, Section 3 ('Residential Single Family Dwellings / Detached Condominiums and Detached Apartments - Includes plumbing, mechanical & electrical fees') prices model/custom-home plan check at $0.68 per sq ft and inspection at $0.56 per sq ft. For 1,500 sq ft that is $1,020.00 plan check + $840.00 inspection = $1,860.00. The separate Permit Issuance table adds a flat $73.08 for 'All Commercial, New Residential Construction.' Section 21's Automation Fee then adds 10% of the combined plan check and inspection fees (new construction is not exempt; the schedule excepts only residential remodels), i.e. 10% x $1,860.00 = $186.00. Total: $1,860.00 + $73.08 + $186.00 = $2,119.08. (Not included: the state-mandated SMIP fee, which is based on construction valuation rather than square footage, so it cannot be added to this square-footage example.)",
+    "ul": "Schedule II - Building Safety and Grading Fees (FY2026-27)",
+    "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/schedule-ii-building-safety-and-grading-fees-august-15_2026-27.pdf"
+   }
+  ],
+  "people": [
+   {
+    "n": "Stephanie Frady",
+    "t": "Community Development Department Contact",
+    "ph": "(949) 724-6470",
+    "em": "cd@cityofirvine.org"
+   }
+  ],
+  "office": "1 Civic Center Plaza, Irvine, CA 92606-5207. Mon-Thu 7:30 a.m.-5:30 p.m.; Fri 8 a.m.-5 p.m..",
+  "links": [
+   {
+    "l": "Building Permits and Inspections",
+    "u": "https://cityofirvine.gov/building-permits-and-inspections",
+    "n": "Permit process overview"
+   },
+   {
+    "l": "Building Safety",
+    "u": "https://cityofirvine.gov/building-safety",
+    "n": "Plan check and inspections"
+   },
+   {
+    "l": "Codes, Licenses & Permits",
+    "u": "https://cityofirvine.gov/work/codes-licenses-permits",
+    "n": "Local code amendments"
+   },
+   {
+    "l": "Irvine Ready! Online Building & Planning Services",
+    "u": "https://cityofirvine.gov/node/4766",
+    "n": "goPost electronic plan check"
+   },
+   {
+    "l": "Same-Day Permits (PermitsDIRECT!)",
+    "u": "https://cityofirvine.gov/building-permits-and-inspections/same-day-permits",
+    "n": "Symbium-powered minor permits"
+   },
+   {
+    "l": "Fee Schedule Index",
+    "u": "https://cityofirvine.gov/node/4706",
+    "n": "All fee schedules by department"
+   },
+   {
+    "l": "City Council & Staff Directory",
+    "u": "https://cityofirvine.gov/city-council-staff",
+    "n": "Department contacts"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning & Zoning Counter",
+       "n": "(949) 724-6308 / planning@cityofirvine.org",
+       "u": "https://cityofirvine.gov/node/79226"
+      },
+      {
+       "l": "Entitlement/Planning Checklist",
+       "n": "All Applications (PDF)",
+       "u": "https://www.cityofirvine.gov/sites/default/files/legacy-documents/plan_entitlement-planning-checklist.pdf"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Permit Services",
+       "n": "(949) 724-6313 / irvinepermits@cityofirvine.org",
+       "u": "https://cityofirvine.gov/building-permits-and-inspections"
+      },
+      {
+       "l": "IrvineREADY! Portal (goPost)",
+       "n": "Online plan submission",
+       "u": "https://gopost-irvine.eplansoftreview.com/#/login?portal=irvine"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "City Council & Staff",
+   "u": "https://cityofirvine.gov/city-council-staff",
+   "g": [
+    {
+     "g": "Departments",
+     "p": [
+      {
+       "n": "Stephanie Frady",
+       "t": "Community Development",
+       "ph": "(949) 724-6470",
+       "em": "cd@cityofirvine.org"
+      },
+      {
+       "n": "Alex Salazar",
+       "t": "Public Works & Sustainability",
+       "ph": "(949) 724-6144",
+       "em": "pw@cityofirvine.org"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://cityofirvine.gov/building-safety",
+   "https://cityofirvine.gov/building-permits-and-inspections",
+   "https://cityofirvine.gov/building-permits-and-inspections/same-day-permits",
+   "https://cityofirvine.gov/node/69416",
+   "https://cityofirvine.gov/node/69691",
+   "https://cityofirvine.gov/node/69411",
+   "https://cityofirvine.gov/node/69236",
+   "https://cityofirvine.gov/node/70261",
+   "https://cityofirvine.gov/node/79226",
+   "https://cityofirvine.gov/node/4706",
+   "https://cityofirvine.gov/node/4766",
+   "https://cityofirvine.gov/node/4731",
+   "https://cityofirvine.gov/work/online-building-planning-services",
+   "https://cityofirvine.gov/work/codes-licenses-permits",
+   "https://cityofirvine.gov/community-development/index-alphabetical",
+   "https://cityofirvine.gov/city-council-staff",
+   "https://cityofirvine.gov/index.php/city-council-staff",
+   "https://www.cityofirvine.gov/sites/default/files/legacy-documents/schedule-ii-building-safety-and-grading-fees-august-15_2026-27.pdf",
+   "https://cityofirvine.gov/sites/default/files/legacy-documents/civica-13947-bulletin-279.pdf",
+   "https://www.cityofirvine.gov/node/2156"
+  ],
+  "disqualified": false,
+  "area": "oc",
+  "checked": "2026-12-23"
  }
 ]
