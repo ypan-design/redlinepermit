@@ -6179,5 +6179,3295 @@
     }
    ]
   }
+ },
+ {
+  "slug": "fountain-valley",
+  "name": "Fountain Valley",
+  "full": "City of Fountain Valley",
+  "region": "ca",
+  "area": "oc",
+  "ll": [
+   33.709,
+   -117.954
+  ],
+  "aka": [
+   "92708"
+  ],
+  "line": "Building plans go in online as PDFs, but a Fire Department review still needs a separate paper set. City Hall is closed on Fridays.",
+  "start": {
+   "l": "Open the Permit Center",
+   "u": "https://fountainvalley.cts.city",
+   "s": "Online applications and plan check"
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "Permit Center, as PDFs. Paper for Fire",
+   "account": "Fountain Valley Permit Center",
+   "appt": "None listed. Walk in Monday to Thursday, or call (714) 593-4429"
+  },
+  "stages": [
+   {
+    "t": "Ask Planning",
+    "who": "Planning Division",
+    "do": [
+     "Call or walk in with your address and what you want to build.",
+     "Ask whether you need a planning approval first."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 593-4425",
+     "em": "planning.building@fountainvalley.gov"
+    },
+    "behind": "Planners check the project against the Development Code, Title 21.",
+    "get": "Which application comes first.",
+    "links": [
+     {
+      "l": "Ask a counter question",
+      "u": "https://www.fountainvalley.gov/1512/Mobile-Queue-or-Schedule-An-Appointment",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning application",
+    "who": "Planning Division",
+    "do": [
+     "Fill in the application packet.",
+     "Call to book a pre-submission meeting with a planner before you file."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 593-4425",
+     "em": "planning.building@fountainvalley.gov"
+    },
+    "behind": "Staff may suggest a meeting with several departments before your plans are final.",
+    "get": "Planning approval.",
+    "links": [
+     {
+      "l": "All planning applications",
+      "u": "https://www.fountainvalley.gov/981/Applications-Fees",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If you need planning approval",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "General application packet for planning approvals",
+      "u": "https://www.fountainvalley.gov/DocumentCenter/View/13924/PLANNING-APPLICATION-PACKET"
+     }
+    ]
+   },
+   {
+    "t": "Prepare the PDFs",
+    "who": "You",
+    "do": [
+     "Fill in the plan check checklist. It tells you if Fire or Public Works must review.",
+     "Add structural calculations, Title 24, soils report and HOA approval where they apply.",
+     "Keep sheets between 18 by 24 and 24 by 36 inches."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 593-4429",
+     "em": ""
+    },
+    "behind": "Plans that miss the PDF guidelines are rejected.",
+    "get": "A package the Permit Center will accept.",
+    "links": [
+     {
+      "l": "What to upload",
+      "u": "https://www.fountainvalley.gov/398/Plan-Check-Center",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "Permit worksheet",
+      "u": "https://www.fountainvalley.gov/DocumentCenter/View/1730"
+     },
+     {
+      "l": "Plan check checklist (PDF)",
+      "n": "Goes in with your plans",
+      "u": "https://www.fountainvalley.gov/DocumentCenter/View/476"
+     }
+    ]
+   },
+   {
+    "t": "Submit online",
+    "who": "Building Division",
+    "do": [
+     "Create an account and confirm your email.",
+     "Fill in the application, upload the PDFs and pay the plan check fee by card."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 593-4429",
+     "em": ""
+    },
+    "behind": "Every project is routed through Planning too.",
+    "get": "A plan check in the Permit Center.",
+    "links": [
+     {
+      "l": "Open the Permit Center",
+      "u": "https://fountainvalley.cts.city",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "If Fire has to review, hand in paper plans to the city separately. The online upload does not cover it."
+   },
+   {
+    "t": "Plan check",
+    "who": "Building, Planning and others",
+    "do": [
+     "Follow the review in the Permit Center."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 593-4429",
+     "em": ""
+    },
+    "behind": "New homes and ADUs go to Fire. Work in the right-of-way or new utility connections go to Public Works.",
+    "get": "Returned plans in a .zip file.",
+    "links": [
+     {
+      "l": "Download returned plans",
+      "u": "https://www.fountainvalley.gov/DocumentCenter/View/13599/DownloadReturnedPlans_FountainValley",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire",
+     "Public Works"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then plan check",
+    "do": [
+     "Resubmit PDFs with the steps for a second plan check. They differ from the first upload."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 593-4429",
+     "em": ""
+    },
+    "behind": "Reviews after the third one are charged by the hour.",
+    "get": "Another round, or approval.",
+    "links": [
+     {
+      "l": "How to resubmit",
+      "u": "https://www.fountainvalley.gov/DocumentCenter/View/13598/ResbumitPlans_FountainValley",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Building Division",
+    "do": [
+     "Pay the permit fee.",
+     "Bring the owner-builder form if you are doing the work yourself."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 593-4429",
+     "em": ""
+    },
+    "behind": "Plumbing, mechanical and electrical fees are added here.",
+    "get": "Your permit and approved plans.",
+    "links": [
+     {
+      "l": "Forms and handouts",
+      "u": "https://www.fountainvalley.gov/402/Permits-Handouts",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building inspectors",
+    "do": [
+     "Request inspections in the Permit Center.",
+     "Call your inspector from 7:00 to 8:30 a.m. or 4:30 to 6:00 p.m. with questions."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 593-4429",
+     "em": ""
+    },
+    "behind": "You need a portal account with the same email that is on your permit.",
+    "get": "Final sign-off.",
+    "links": [
+     {
+      "l": "Building inspections",
+      "u": "https://www.fountainvalley.gov/396/Building-Inspections",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Omar Dadabhoy",
+    "t": "Community Development Director",
+    "ph": "(714) 593-4426",
+    "em": "Omar.Dadabhoy@fountainvalley.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "Steven Ayers",
+    "t": "Principal Planner",
+    "ph": "(714) 593-4431",
+    "em": "steven.ayers@fountainvalley.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "Matt Jenkins",
+    "t": "Senior Planner",
+    "ph": "(714) 593-4427",
+    "em": "matt.jenkins@fountainvalley.gov"
+   },
+   {
+    "g": "Building",
+    "n": "Darik Doggett",
+    "t": "Building Official, 7 to 11 a.m.",
+    "ph": "(714) 593-4566",
+    "em": "darik.doggett@fountainvalley.gov"
+   },
+   {
+    "g": "Counters",
+    "n": "Fire plan review",
+    "t": "Fire Department",
+    "ph": "(714) 593-4542",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Public Works",
+    "t": "Right-of-way and utilities",
+    "ph": "(714) 593-4433",
+    "em": ""
+   }
+  ],
+  "office": "10200 Slater Avenue, Fountain Valley, CA 92708. Monday to Thursday, 7 a.m. to 6 p.m.",
+  "links": [
+   {
+    "l": "Building Division",
+    "u": "https://www.fountainvalley.gov/393/Building-Division",
+    "n": "Hours, forms and inspections"
+   },
+   {
+    "l": "Planning Division",
+    "u": "https://www.fountainvalley.gov/420/Planning-Division",
+    "n": "Hours and current projects"
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.fountainvalley.gov/398/Plan-Check-Center",
+   "https://www.fountainvalley.gov/393/Building-Division",
+   "https://www.fountainvalley.gov/1512/Mobile-Queue-or-Schedule-An-Appointment",
+   "https://www.fountainvalley.gov/DocumentCenter/View/476",
+   "https://www.fountainvalley.gov/DocumentCenter/View/24478",
+   "https://www.fountainvalley.gov/Directory.aspx?DID=22"
+  ],
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning application fee",
+    "amt": "$2,544 to $5,645",
+    "ex": "",
+    "rows": [
+     [
+      "Development review",
+      "$2,544.30"
+     ],
+     [
+      "Precise plan, under 3,500 sq ft",
+      "$4,047.05"
+     ],
+     [
+      "Precise plan, over 3,500 sq ft",
+      "$5,644.60"
+     ],
+     [
+      "Pre-application review",
+      "$1,540.00"
+     ]
+    ],
+    "how": "A flat fee for each type of application. Some add postage. In effect since July 6, 2026.",
+    "ul": "Fountain Valley fees 2026-27 (PDF)",
+    "u": "https://www.fountainvalley.gov/DocumentCenter/View/24478",
+    "cond": "Only if you need planning approval"
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "$2,071.88",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "Plan check",
+      "$2,071.88"
+     ],
+     [
+      "Share of the permit fee",
+      "65%"
+     ]
+    ],
+    "how": "Building plan check is 65 percent of the building permit fee. The city sets the value from a national cost table, so it may differ from your contract price.",
+    "ul": "Fountain Valley fees 2026-27 (PDF)",
+    "u": "https://www.fountainvalley.gov/DocumentCenter/View/24478",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Building permit fee",
+    "amt": "$3,208.80",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "Permit and inspection",
+      "$3,187.50"
+     ],
+     [
+      "Issuance",
+      "$21.30"
+     ]
+    ],
+    "how": "Based on construction value. Plumbing, mechanical and electrical fees come on top, along with any planning, fire or public works fees.",
+    "ul": "Fountain Valley fees 2026-27 (PDF)",
+    "u": "https://www.fountainvalley.gov/DocumentCenter/View/24478",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City staff and departments",
+   "u": "https://www.fountainvalley.gov/directory",
+   "g": [
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Omar Dadabhoy",
+       "t": "Community Development Director",
+       "ph": "(714) 593-4426",
+       "em": "Omar.Dadabhoy@fountainvalley.gov"
+      },
+      {
+       "n": "Steven Ayers",
+       "t": "Principal Planner",
+       "ph": "(714) 593-4431",
+       "em": "steven.ayers@fountainvalley.gov"
+      },
+      {
+       "n": "Matt Jenkins",
+       "t": "Senior Planner",
+       "ph": "(714) 593-4427",
+       "em": "matt.jenkins@fountainvalley.gov"
+      },
+      {
+       "n": "Ron Vargas",
+       "t": "Assistant Planner",
+       "ph": "(714) 593-4479",
+       "em": "ron.vargas@fountainvalley.gov"
+      },
+      {
+       "n": "Lisa Montano",
+       "t": "Administrative Assistant",
+       "ph": "(714) 593-4425",
+       "em": "lisa.montano@fountainvalley.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building",
+     "p": [
+      {
+       "n": "Darik Doggett",
+       "t": "Building Official",
+       "ph": "(714) 593-4566",
+       "em": "darik.doggett@fountainvalley.gov"
+      },
+      {
+       "n": "Jennifer Kraeber",
+       "t": "Building Permit Technician, ext. 245",
+       "ph": "(714) 593-4429",
+       "em": "Jennifer.Kraeber@fountainvalley.gov"
+      },
+      {
+       "n": "Dora Salud",
+       "t": "Building Permit Technician, ext. 237",
+       "ph": "(714) 593-4429",
+       "em": "Dora.Salud@fountainvalley.gov"
+      },
+      {
+       "n": "Tom Konrad",
+       "t": "Building Inspector",
+       "ph": "(714) 593-4541",
+       "em": "tom.konrad@fountainvalley.gov"
+      },
+      {
+       "n": "Daniel Zavadil",
+       "t": "Building Inspector",
+       "ph": "(714) 593-4432",
+       "em": "Daniel.Zavadil@fountainvalley.gov"
+      }
+     ]
+    },
+    {
+     "g": "Fire",
+     "p": [
+      {
+       "n": "Fire Department",
+       "t": "General line",
+       "ph": "(714) 593-4436",
+       "em": ""
+      },
+      {
+       "n": "Thang Nguyen",
+       "t": "Fire Marshal",
+       "ph": "(714) 593-4430",
+       "em": "thang.nguyen@fountainvalley.gov"
+      },
+      {
+       "n": "Scott Lyons",
+       "t": "Fire Prevention Analyst, plan review",
+       "ph": "(714) 593-4542",
+       "em": "scott.lyons@fountainvalley.gov"
+      }
+     ]
+    },
+    {
+     "g": "Public Works",
+     "p": [
+      {
+       "n": "Public Works",
+       "t": "Main line",
+       "ph": "(714) 593-4433",
+       "em": ""
+      },
+      {
+       "n": "Scott Smith",
+       "t": "Director of Public Works",
+       "ph": "(714) 593-4435",
+       "em": ""
+      },
+      {
+       "n": "Temo Galvez",
+       "t": "Deputy Director and City Engineer",
+       "ph": "(714) 593-4517",
+       "em": "temo.galvez@fountainvalley.gov"
+      },
+      {
+       "n": "Kyle Knoke",
+       "t": "Senior Civil Engineer",
+       "ph": "(714) 593-4515",
+       "em": ""
+      },
+      {
+       "n": "Steve Maffioli",
+       "t": "Lead Public Works Inspector",
+       "ph": "(714) 593-4442",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Code enforcement and housing",
+     "p": [
+      {
+       "n": "Code Enforcement",
+       "t": "",
+       "ph": "(714) 593-4444",
+       "em": ""
+      },
+      {
+       "n": "Char Myers",
+       "t": "Code Enforcement Officer",
+       "ph": "(714) 593-4511",
+       "em": "Char.Myers@fountainvalley.gov"
+      },
+      {
+       "n": "Joshua Aronsen",
+       "t": "Code Enforcement Officer",
+       "ph": "(714) 593-4512",
+       "em": "joshua.aronsen@fountainvalley.gov"
+      },
+      {
+       "n": "Housing Division",
+       "t": "",
+       "ph": "(714) 593-4428",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "City Hall and other departments",
+     "p": [
+      {
+       "n": "Administration",
+       "t": "",
+       "ph": "(714) 593-4410",
+       "em": ""
+      },
+      {
+       "n": "City Clerk",
+       "t": "",
+       "ph": "(714) 593-4445",
+       "em": ""
+      },
+      {
+       "n": "Public Information",
+       "t": "",
+       "ph": "(714) 593-4412",
+       "em": ""
+      },
+      {
+       "n": "Environmental Services",
+       "t": "",
+       "ph": "(714) 593-4441",
+       "em": ""
+      },
+      {
+       "n": "Finance",
+       "t": "",
+       "ph": "(714) 593-4418",
+       "em": ""
+      },
+      {
+       "n": "Purchasing",
+       "t": "",
+       "ph": "(714) 593-4413",
+       "em": ""
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(714) 593-4506",
+       "em": ""
+      },
+      {
+       "n": "Recreation and Community Services",
+       "t": "",
+       "ph": "(714) 593-4448",
+       "em": ""
+      },
+      {
+       "n": "Police",
+       "t": "Main line",
+       "ph": "(714) 593-4485",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "General application packet for planning approvals",
+       "u": "https://www.fountainvalley.gov/DocumentCenter/View/13924/PLANNING-APPLICATION-PACKET"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "Permit worksheet",
+       "u": "https://www.fountainvalley.gov/DocumentCenter/View/1730"
+      },
+      {
+       "l": "Plan check checklist (PDF)",
+       "n": "Goes in with your plans",
+       "u": "https://www.fountainvalley.gov/DocumentCenter/View/476"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "lake-forest",
+  "name": "Lake Forest",
+  "full": "City of Lake Forest",
+  "region": "ca",
+  "area": "oc",
+  "ll": [
+   33.647,
+   -117.689
+  ],
+  "aka": [
+   "92630",
+   "92610",
+   "El Toro",
+   "Foothill Ranch",
+   "Portola Hills"
+  ],
+  "line": "Full plan sets go over the counter on paper, and the first review of a house takes 10 business days. The portal covers certain permits, payments and inspections.",
+  "start": {
+   "l": "Building permit forms",
+   "u": "https://www.lakeforestca.gov/services/building_permits.php",
+   "s": "Applications and plan requirements"
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "Paper sets at the counter. eLakeForest for some permits",
+   "account": "eLakeForest, for payments and inspections",
+   "appt": "None listed. Call (949) 461-3535 for Planning"
+  },
+  "stages": [
+   {
+    "t": "Ask Planning",
+    "who": "Planning Division",
+    "do": [
+     "Check your zoning and setbacks with a planner.",
+     "Ask whether you need a site development permit or use permit first."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(949) 461-3535",
+     "em": "planning@lakeforestca.gov"
+    },
+    "behind": "Planning reviews every residential addition and ADU.",
+    "get": "A clear answer on which approval comes first.",
+    "links": [
+     {
+      "l": "Zoning information",
+      "u": "https://www.lakeforestca.gov/departments/community_development/planning/zoning.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning application",
+    "who": "Planning Division",
+    "do": [
+     "File the planning application with the guide for your permit type.",
+     "Pay the deposit. Staff time is charged against it."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(949) 461-3535",
+     "em": "planning@lakeforestca.gov"
+    },
+    "behind": "Larger projects go to the Planning Commission.",
+    "get": "Planning approval.",
+    "links": [
+     {
+      "l": "Planning forms and guides",
+      "u": "https://www.lakeforestca.gov/services/planning_permits.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If you need planning approval",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "All planning approvals",
+      "u": "https://www.lakeforestca.gov/Documents/Services/Permit%20Center/Planning%20Permits/Planning-Application-fillable-202005011551372355.pdf?t=202508141138200"
+     }
+    ]
+   },
+   {
+    "t": "Prepare the set",
+    "who": "You and your designer",
+    "do": [
+     "Print three complete sets of plans and two sets of supporting documents.",
+     "Include structural calculations and energy forms.",
+     "Ask your homeowners association for approval if you have one."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 461-3470",
+     "em": "building@lakeforestca.gov"
+    },
+    "behind": "Plans must be stamped by a licensed architect or engineer when State law requires it.",
+    "get": "A set the counter will accept.",
+    "links": [
+     {
+      "l": "Residential plan requirements (PDF)",
+      "u": "https://www.lakeforestca.gov/Documents/Services/Permit%20Center/Building%20Permits/2024-RESIDENTIAL-and-ADU-Plan-Requirements.pdf?t=202508141138100",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building counter",
+    "do": [
+     "Bring the plans, reports and application to the counter.",
+     "File separate applications for grading, demolition, landscape and solar."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 461-3470",
+     "em": "building@lakeforestca.gov"
+    },
+    "behind": "Staff have 15 days to tell you if a housing application is complete.",
+    "get": "A plan check number.",
+    "links": [
+     {
+      "l": "Building forms",
+      "u": "https://www.lakeforestca.gov/services/building_permits.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "The counter closes from 11 a.m. to 1 p.m., and all afternoon on Wednesdays.",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "Building permit application",
+      "u": "https://www.lakeforestca.gov/Documents/Departments/Community%20Development/Building/Residential%20Post%20Entitlement%20Processing/Building%20Permits/Permit-Application-BUILDING-rev-11-20.pdf?t=202508141138190"
+     }
+    ]
+   },
+   {
+    "t": "Plan check",
+    "who": "Building sends it out",
+    "do": [
+     "Wait for comments from each division."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 461-3470",
+     "em": "building@lakeforestca.gov"
+    },
+    "behind": "Planning and Building review on the same clock. Fire review is by the Orange County Fire Authority.",
+    "get": "Corrections, or approval.",
+    "links": [
+     {
+      "l": "Review times",
+      "u": "https://www.lakeforestca.gov/departments/community_development/building/residential_post_entitlement_processing.php",
+      "n": ""
+     }
+    ],
+    "time": "10 business days",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Public Works",
+     "Traffic",
+     "Engineering",
+     "Stormwater",
+     "Waste"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Outside agencies",
+    "who": "You",
+    "do": [
+     "Take your plans to each agency marked on the city's referral sheet."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 461-3470",
+     "em": "building@lakeforestca.gov"
+    },
+    "behind": "The plan checker can add agencies after the first review.",
+    "get": "Sign-offs to bring back to the city.",
+    "links": [
+     {
+      "l": "Approvals referral sheet (PDF)",
+      "u": "https://www.lakeforestca.gov/Documents/Services/Permit%20Center/Building%20Permits/AGENCY-REFERRAL-SHEET-11-17-23.pdf?t=202508141138110",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If your scope triggers them",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Corrections, permit",
+    "who": "You, then Building",
+    "do": [
+     "Bring back the revised set.",
+     "Pay the permit fees once every division has approved."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 461-3470",
+     "em": "building@lakeforestca.gov"
+    },
+    "behind": "Resubmittals go back to the same reviewers.",
+    "get": "Your permit, job card and approved plans.",
+    "links": [],
+    "time": "5 business days a resubmittal",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building inspectors",
+    "do": [
+     "Book by 3 p.m. for the next day in eLakeForest, or call (888) 890-6298.",
+     "Keep the yellow job card and approved plans on site."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 461-3470",
+     "em": "building@lakeforestca.gov"
+    },
+    "behind": "No approved plans on site means a Not Ready result.",
+    "get": "Final sign-off.",
+    "links": [
+     {
+      "l": "Open eLakeForest",
+      "u": "https://cityoflakeforestca-energovweb.tylerhost.net/apps/selfservice#/home",
+      "n": ""
+     },
+     {
+      "l": "Inspection guide (PDF)",
+      "u": "https://www.lakeforestca.gov/Permits%20and%20Inspections%20handout%202025.pdf?t=202604231652460",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Gayle Ackerman, AICP",
+    "t": "Director of Community Development",
+    "ph": "(949) 461-3463",
+    "em": "gackerman@lakeforestca.gov"
+   },
+   {
+    "g": "Leadership",
+    "n": "Amy Stonich, AICP",
+    "t": "Assistant Director of Community Development",
+    "ph": "(949) 461-3479",
+    "em": "astonich@lakeforestca.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "Ron Santos",
+    "t": "Senior Planner",
+    "ph": "(949) 461-3449",
+    "em": "rsantos@lakeforestca.gov"
+   },
+   {
+    "g": "Building",
+    "n": "Yasmin Houshyar, CBO",
+    "t": "Building Official",
+    "ph": "(949) 461-3464",
+    "em": "yhoushyar@lakeforestca.gov"
+   },
+   {
+    "g": "Building",
+    "n": "Carrie Carden",
+    "t": "Lead Building Permit Technician",
+    "ph": "(949) 461-3476",
+    "em": "ccarden@lakeforestca.gov"
+   }
+  ],
+  "office": "100 Civic Center Drive, Lake Forest, CA 92630. Counter closed 11 a.m. to 1 p.m. and Wednesday afternoons",
+  "links": [
+   {
+    "l": "eLakeForest portal",
+    "u": "https://cityoflakeforestca-energovweb.tylerhost.net/apps/selfservice#/home",
+    "n": "Certain permits, invoices and inspections"
+   },
+   {
+    "l": "Permit Center",
+    "u": "https://www.lakeforestca.gov/services/permit_center.php",
+    "n": "Every city permit in one list"
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.lakeforestca.gov/departments/community_development/building/residential_post_entitlement_processing.php",
+   "https://www.lakeforestca.gov/departments/community_development/building/index.php",
+   "https://www.lakeforestca.gov/departments/community_development/planning/index.php",
+   "https://www.lakeforestca.gov/Documents/Departments/Community%20Development/Building/Master%20Fee%20Schedule%20(BLDG)/Master%20Fee%20Schedule%20FY27%20-%20BLDG%20only.pdf?t=202610261827400",
+   "https://www.lakeforestca.gov/Fee%20Schedule%202026%20-%20Planning%20Fees.pdf?t=202609221920210",
+   "https://www.lakeforestca.gov/services/contact_us/city_directory.php"
+  ],
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning application fee",
+    "amt": "$3,000 deposit",
+    "ex": "Administrative site development permit",
+    "rows": [
+     [
+      "Site development, by staff",
+      "$3,000 deposit"
+     ],
+     [
+      "Site development, by Commission",
+      "$7,500 deposit"
+     ],
+     [
+      "Minor use permit",
+      "$3,000 deposit"
+     ],
+     [
+      "ADU permit",
+      "$802 flat"
+     ]
+    ],
+    "how": "Most planning approvals are a deposit. Staff time is charged against it at $229 an hour for planning. In effect since November 2, 2026.",
+    "ul": "Lake Forest planning fees (PDF)",
+    "u": "https://www.lakeforestca.gov/Fee%20Schedule%202026%20-%20Planning%20Fees.pdf?t=202609221920210",
+    "cond": "Only if you need planning approval"
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "$1,283",
+    "ex": "A new 1,500 sq ft house",
+    "rows": [
+     [
+      "Plan check",
+      "$1,184"
+     ],
+     [
+      "Intake",
+      "$99"
+     ]
+    ],
+    "how": "Set by floor area, from 1,001 to 2,000 sq ft. Plumbing, electrical and mechanical review each add 12 percent. Planning adds $38 each time you submit.",
+    "ul": "Lake Forest building fees (PDF)",
+    "u": "https://www.lakeforestca.gov/Documents/Departments/Community%20Development/Building/Master%20Fee%20Schedule%20(BLDG)/Master%20Fee%20Schedule%20FY27%20-%20BLDG%20only.pdf?t=202610261827400",
+    "cond": ""
+   },
+   {
+    "a": 7,
+    "n": "Building permit fee",
+    "amt": "$1,874",
+    "ex": "A new 1,500 sq ft house",
+    "rows": [
+     [
+      "Permit",
+      "$1,874"
+     ],
+     [
+      "Plumbing, electrical, mechanical",
+      "12% each"
+     ]
+    ],
+    "how": "Set by floor area. State, school, road and fire fees are separate.",
+    "ul": "Lake Forest building fees (PDF)",
+    "u": "https://www.lakeforestca.gov/Documents/Departments/Community%20Development/Building/Master%20Fee%20Schedule%20(BLDG)/Master%20Fee%20Schedule%20FY27%20-%20BLDG%20only.pdf?t=202610261827400",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City staff and departments",
+   "u": "https://www.lakeforestca.gov/services/contact_us/city_directory.php",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Gayle Ackerman",
+       "t": "Director of Community Development - AICP",
+       "ph": "(949) 461-3463",
+       "em": "gackerman@lakeforestca.gov"
+      },
+      {
+       "n": "Amy Stonich",
+       "t": "Assistant Director of Community Development - AICP",
+       "ph": "(949) 461-3479",
+       "em": "astonich@lakeforestca.gov"
+      },
+      {
+       "n": "Arianna Young",
+       "t": "Management Analyst",
+       "ph": "(949) 461-3474",
+       "em": "arford@lakeforestca.gov"
+      },
+      {
+       "n": "Jennifer Weiss",
+       "t": "Management Assistant",
+       "ph": "(949) 461-3462",
+       "em": "jweiss@lakeforestca.gov"
+      },
+      {
+       "n": "Melanie Rocha",
+       "t": "Records Specialist PT",
+       "ph": "(949) 282-5202",
+       "em": "mrocha@lakeforestca.gov"
+      },
+      {
+       "n": "Fax: (949) 461-3511 Link: Community Development Page",
+       "t": "Read More",
+       "ph": "(949) 461-3460",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Ron Santos",
+       "t": "Senior Planner",
+       "ph": "(949) 461-3449",
+       "em": "rsantos@lakeforestca.gov"
+      },
+      {
+       "n": "Jennifer Mansur",
+       "t": "Senior Planner - AICP",
+       "ph": "(949) 461-3472",
+       "em": "jmansur@lakeforestca.gov"
+      },
+      {
+       "n": "Connor Musler",
+       "t": "Associate Planner - AICP",
+       "ph": "(949) 461-3491",
+       "em": "cmusler@lakeforestca.gov"
+      },
+      {
+       "n": "Caitlyn Curley",
+       "t": "Associate Planner",
+       "ph": "(949) 461-3466",
+       "em": "ccurley@lakeforestca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building",
+     "p": [
+      {
+       "n": "Yasmin Houshyar",
+       "t": "Building Official - CBO",
+       "ph": "(949) 461-3464",
+       "em": "yhoushyar@lakeforestca.gov"
+      },
+      {
+       "n": "Carrie Carden",
+       "t": "Lead Permit Technician",
+       "ph": "(949) 461-3476",
+       "em": "ccarden@lakeforestca.gov"
+      },
+      {
+       "n": "Dariush Seddighzadeh",
+       "t": "Building Permit Technician",
+       "ph": "(949) 461-3445",
+       "em": "dseddighzadeh@lakeforestca.gov"
+      },
+      {
+       "n": "Tara Marivani",
+       "t": "Building Permit Technician",
+       "ph": "(949) 461-3426",
+       "em": "tmarivani@lakeforestca.gov"
+      },
+      {
+       "n": "Bryan Nock",
+       "t": "Building Inspector",
+       "ph": "(949) 461-3478",
+       "em": "bnock@lakeforestca.gov"
+      },
+      {
+       "n": "Noah Driscoll",
+       "t": "Building Inspector",
+       "ph": "(949) 461-3469",
+       "em": "ndriscoll@lakeforestca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Public Works",
+     "p": [
+      {
+       "n": "Hugo Andreani",
+       "t": "Senior Landscape Administrator",
+       "ph": "(949) 461-3489",
+       "em": "handreani@lakeforestca.gov"
+      },
+      {
+       "n": "Randy Fiore",
+       "t": "Senior Building Technician",
+       "ph": "(949) 461-3550",
+       "em": "rfiore@lakeforestca.gov"
+      },
+      {
+       "n": "Christine Groves",
+       "t": "Administrative Manager",
+       "ph": "(949) 461-3571",
+       "em": "cgroves@lakeforestca.gov"
+      },
+      {
+       "n": "Devin Slaven",
+       "t": "Environmental Manager",
+       "ph": "(949) 461-3436",
+       "em": "dslaven@lakeforestca.gov"
+      },
+      {
+       "n": "Nazila Mokarram",
+       "t": "Assistant Director Public Works",
+       "ph": "(949) 461-3490",
+       "em": "nmokarrram@lakeforestca.gov"
+      },
+      {
+       "n": "Ravi Shah",
+       "t": "Principal Civil Engineer",
+       "ph": "(949) 461-3481",
+       "em": "rshah@lakeforestca.gov"
+      },
+      {
+       "n": "Eric Johnson",
+       "t": "Principal Civil Engineer",
+       "ph": "(949) 461-3459",
+       "em": "ejohnson@lakeforestca.gov"
+      },
+      {
+       "n": "Mike McConaha",
+       "t": "Deputy Director of Maintenance and Facilities",
+       "ph": "(949) 461-3575",
+       "em": "mmcconaha@lakeforestca.gov"
+      },
+      {
+       "n": "Peggy Samantha",
+       "t": "Management Assistant",
+       "ph": "(949) 461-3493",
+       "em": "psamantha@lakeforestca.gov"
+      },
+      {
+       "n": "Justin Kirk",
+       "t": "Street Maintenance Administrator",
+       "ph": "(949) 461-3416",
+       "em": "jkirk@lakeforestca.gov"
+      },
+      {
+       "n": "Angel Cardenas",
+       "t": "Landscape Adminstrator",
+       "ph": "(949) 282-5264",
+       "em": "acardenas@lakeforestca.gov"
+      },
+      {
+       "n": "Arian Nieves",
+       "t": "Landscape Administrator",
+       "ph": "(949) 461-3576",
+       "em": "anieves@lakeforestca.gov"
+      },
+      {
+       "n": "Carole Langford",
+       "t": "Administrative Specialist",
+       "ph": "(949) 461-3482",
+       "em": "clangford@lakeforestca.gov"
+      },
+      {
+       "n": "K Yoshino",
+       "t": "Facilities Manager",
+       "ph": "(949) 461-3427",
+       "em": "kyoshino@lakeforestca.gov"
+      },
+      {
+       "n": "Peter Meier",
+       "t": "Water Quality Inspector",
+       "ph": "(949) 282-5212",
+       "em": "pmeier@lakeforestca.gov"
+      },
+      {
+       "n": "Jonathan Poole",
+       "t": "Senior Management Analyst",
+       "ph": "(949) 461-3498",
+       "em": "jpoole@lakeforestca.gov"
+      },
+      {
+       "n": "Douglas Erdman",
+       "t": "Director of Public Works/City Engineer, P.E.",
+       "ph": "(949) 282-5233",
+       "em": "derdman@lakeforestca.gov"
+      },
+      {
+       "n": "Scott Ma",
+       "t": "Traffic Engineer (Contract)",
+       "ph": "(949) 461-3486",
+       "em": "sma@lakeforestca.gov"
+      },
+      {
+       "n": "Fax: (949) 461-3511 Link: Public Works Page",
+       "t": "Read More",
+       "ph": "(949) 461-3480",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Code enforcement",
+     "p": [
+      {
+       "n": "Winston Karuga",
+       "t": "Code Enforcement Supervisor",
+       "ph": "(949) 461-3454",
+       "em": "wkaruga@lakeforestca.gov"
+      },
+      {
+       "n": "Lilia (Lily) Montano",
+       "t": "Lead Senior Code Enforcement Officer",
+       "ph": "(949) 461-3461",
+       "em": "lmontano@lakeforestca.gov"
+      },
+      {
+       "n": "Ricardo (Ricky) Lopez",
+       "t": "Code Enforcement Officer",
+       "ph": "(949) 210-3075",
+       "em": "rlopez@lakeforestca.gov"
+      },
+      {
+       "n": "Damien Sistrunk",
+       "t": "Code Enforcement Officer",
+       "ph": "(949) 210-9335",
+       "em": "dsistrunk@lakeforestca.gov"
+      },
+      {
+       "n": "Omar Pinto",
+       "t": "Code Enforcement Officer (Part-Time)",
+       "ph": "(949) 461-3550",
+       "em": "opinto@lakeforestca.gov"
+      },
+      {
+       "n": "Kimberly Velazquez",
+       "t": "Code Enforcement Officer",
+       "ph": "(949) 461-3465",
+       "em": "kvelazquez@lakeforestca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Economic Development",
+     "p": [
+      {
+       "n": "Adrian Grijalva",
+       "t": "Economic Development/Housing Manager",
+       "ph": "(949) 282-5213",
+       "em": "agrijalva@lakeforestca.gov"
+      },
+      {
+       "n": "Hope Hairrell",
+       "t": "Management Analyst",
+       "ph": "(949) 461-3523",
+       "em": "hhairrell@lakeforestca.gov"
+      },
+      {
+       "n": "Theresa Dobbs",
+       "t": "Rehabilitation Loan Consultant (Contract)",
+       "ph": "(949) 461-3473",
+       "em": "tdobbs@lakeforestca.gov"
+      },
+      {
+       "n": "Mike Linares",
+       "t": "CDBG Consultant (Contract)",
+       "ph": "(949) 461-3471",
+       "em": "mlinares@lakeforestca.gov"
+      },
+      {
+       "n": "Fax: (949) 461-3577 Link: Economic Development",
+       "t": "Read More",
+       "ph": "(949) 461-3567",
+       "em": "economicdevelopment@lakeforestca.gov"
+      }
+     ]
+    },
+    {
+     "g": "City Manager",
+     "p": [
+      {
+       "n": "Keith Neves",
+       "t": "Assistant City Manager / Acting Director of Finance",
+       "ph": "(949) 461-3410",
+       "em": "kneves@lakeforestca.gov"
+      },
+      {
+       "n": "Cheryl Kuta",
+       "t": "Assistant City Manager",
+       "ph": "(949) 461-3507",
+       "em": "ckuta@lakeforestca.gov"
+      },
+      {
+       "n": "Amy Smith",
+       "t": "Executive Assistant",
+       "ph": "(949) 461-3412",
+       "em": "asmith@lakeforestca.gov"
+      },
+      {
+       "n": "Nidia Ruelas",
+       "t": "Assistant to the City Manager",
+       "ph": "(949) 282-5211",
+       "em": "nruelas@lakeforestca.gov"
+      },
+      {
+       "n": "Nicolette Drulias",
+       "t": "Communications and Marketing Manager",
+       "ph": "(949) 461-3413",
+       "em": "ndrulias@lakeforestca.gov"
+      },
+      {
+       "n": "Isabella (Bella) Veloz",
+       "t": "Communications and Marketing Specialist",
+       "ph": "(949) 210-3069",
+       "em": "iveloz@lakeforestca.gov"
+      },
+      {
+       "n": "Fax: (949) 461-3510 Link: City Manager's Page",
+       "t": "Civic Center General Inquiries",
+       "ph": "(949) 461-3400",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "City Clerk",
+     "p": [
+      {
+       "n": "Fax: (949) 461-3515 Link: City Clerk Page",
+       "t": "Read More",
+       "ph": "(949) 461-3420",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Finance",
+     "p": [
+      {
+       "n": "Amy Lewis",
+       "t": "Assistant Director of Finance",
+       "ph": "(949) 461-3495",
+       "em": "alewis@lakeforestca.gov"
+      },
+      {
+       "n": "Carolina Rodriguez",
+       "t": "Accountant (Part-time)",
+       "ph": "(949) 461-3434",
+       "em": "crodriguez@lakeforestca.gov"
+      },
+      {
+       "n": "Caleb Brown",
+       "t": "Accounting Manager",
+       "ph": "(949) 461-3435",
+       "em": "cbrown@lakeforestca.gov"
+      },
+      {
+       "n": "Craig Schoeffler",
+       "t": "Accountant",
+       "ph": "(949) 461-3497",
+       "em": "CSchoeffler@lakeforestca.gov"
+      },
+      {
+       "n": "John Meza",
+       "t": "Management Analyst",
+       "ph": "(949) 282-5223",
+       "em": "jmeza@lakeforestca.gov"
+      },
+      {
+       "n": "Fax: (949) 461-3540 Link: Finance Department Page",
+       "t": "(949) 461-3430",
+       "ph": "(949) 461-3430",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Community Services",
+     "p": [
+      {
+       "n": "Vicky Blethen",
+       "t": "Recreation Manager",
+       "ph": "(949) 461-3453",
+       "em": "VBlethen@lakeforestca.gov"
+      },
+      {
+       "n": "Laura Hunter",
+       "t": "Recreation Manager",
+       "ph": "(949) 461-3451",
+       "em": "lhunter@lakeforestca.gov"
+      },
+      {
+       "n": "Ken Sipes",
+       "t": "Recreation Supervisor",
+       "ph": "(949) 273-6972",
+       "em": "ksipes@lakeforestca.gov"
+      },
+      {
+       "n": "Scott Stewart",
+       "t": "Senior Recreation Supervisor",
+       "ph": "(949) 916-5870",
+       "em": "sstewart@lakeforestca.gov"
+      },
+      {
+       "n": "Kevin Fernandez",
+       "t": "Recreation Supervisor",
+       "ph": "(949) 278-6973",
+       "em": "kfernandez@lakeforestca.gov"
+      },
+      {
+       "n": "Bill Barry",
+       "t": "Senior Recreation Supervisor",
+       "ph": "(949) 273-6975",
+       "em": "bbarry@lakeforestca.gov"
+      },
+      {
+       "n": "Ariela Corral",
+       "t": "Recreation Supervisor",
+       "ph": "(949) 273-6968",
+       "em": "acorral@lakeforestca.gov"
+      },
+      {
+       "n": "Courtney Wysocki",
+       "t": "Senior Recreation Supervisor",
+       "ph": "(949) 461-3452",
+       "em": "cwysocki@lakeforestca.gov"
+      },
+      {
+       "n": "Fax: (949) 461-3513 Link: Community Services Page",
+       "t": "Read More",
+       "ph": "(949) 461-3450",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "All planning approvals",
+       "u": "https://www.lakeforestca.gov/Documents/Services/Permit%20Center/Planning%20Permits/Planning-Application-fillable-202005011551372355.pdf?t=202508141138200"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "Building permit application",
+       "u": "https://www.lakeforestca.gov/Documents/Departments/Community%20Development/Building/Residential%20Post%20Entitlement%20Processing/Building%20Permits/Permit-Application-BUILDING-rev-11-20.pdf?t=202508141138190"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "stanton",
+  "name": "Stanton",
+  "full": "City of Stanton",
+  "region": "ca",
+  "area": "oc",
+  "ll": [
+   33.802,
+   -117.993
+  ],
+  "aka": [
+   "90680"
+  ],
+  "line": "Building plans go in online, planning applications go to the counter, and Public Works or Fire reviews need separate paper plans.",
+  "start": {
+   "l": "Open the Plan Check Center",
+   "u": "https://stanton.cts.city/",
+   "s": "Building applications and plans"
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "Plan Check Center for building. Counter for planning",
+   "account": "Stanton Plan Check Center",
+   "appt": "Call (714) 890-4286. Needed for three or more permits"
+  },
+  "stages": [
+   {
+    "t": "Ask Planning",
+    "who": "Planning Division",
+    "do": [
+     "Call, email or visit the counter with your address and idea."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 890-4232",
+     "em": "communitydevelopment@stantonca.gov"
+    },
+    "behind": "Planners check the zoning code and the General Plan.",
+    "get": "Which application you need.",
+    "links": [
+     {
+      "l": "Planning Division",
+      "u": "https://www.stantonca.gov/departments/community_development/planning_division/index.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning application",
+    "who": "Planning counter",
+    "do": [
+     "Hand in the planning application at the counter.",
+     "Pay by card, cash or check."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 890-4232",
+     "em": "communitydevelopment@stantonca.gov"
+    },
+    "behind": "A Pre-Application Review gives you comments before you file the full application.",
+    "get": "Planning approval.",
+    "links": [
+     {
+      "l": "All city applications",
+      "u": "https://www.stantonca.gov/departments/community_development/apply.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If you need planning approval",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "All planning permits",
+      "u": "https://www.stantonca.gov/Document_center/Community%20Development/Planning%20Permit%20Application.pdf?t=202610191644430"
+     }
+    ]
+   },
+   {
+    "t": "Prepare the PDFs",
+    "who": "You and your designer",
+    "do": [
+     "Combine architectural, structural, plumbing, mechanical and electrical sheets.",
+     "Add calculations, Title 24, soils report and HOA approval."
+    ],
+    "you": {
+     "l": "Building inquiries",
+     "ph": "(714) 890-4286",
+     "em": "permittech@stantonca.gov"
+    },
+    "behind": "Plans that miss the PDF guidelines are rejected.",
+    "get": "A package ready to upload.",
+    "links": [
+     {
+      "l": "What to upload",
+      "u": "https://www.stantonca.gov/departments/community_development/building_regulations/plan_check_center.php",
+      "n": ""
+     },
+     {
+      "l": "Residential plan review checklist (PDF)",
+      "u": "https://www.stantonca.gov/Document_center/Department/Community%20Development/Building%20Regulations/Informational%20Handouts%20and%20Forms/ResPlanRev.pdf?t=202505230902040",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit online",
+    "who": "Building Division",
+    "do": [
+     "Create an account and confirm your email.",
+     "Fill in the application and upload the PDFs.",
+     "Call to arrange payment. Online payments are paused for now."
+    ],
+    "you": {
+     "l": "Building inquiries",
+     "ph": "(714) 890-4286",
+     "em": "permittech@stantonca.gov"
+    },
+    "behind": "The review starts only after the fee is paid.",
+    "get": "A plan check in the Plan Check Center.",
+    "links": [
+     {
+      "l": "Open the Plan Check Center",
+      "u": "https://stanton.cts.city/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "Building and grading permits",
+      "u": "https://www.stantonca.gov/Document_center/Community%20Development/Permit%20Application_Fillable.pdf?t=202608201154550"
+     }
+    ]
+   },
+   {
+    "t": "Plan check",
+    "who": "Building and Planning",
+    "do": [
+     "Follow the review in the Plan Check Center."
+    ],
+    "you": {
+     "l": "Building inquiries",
+     "ph": "(714) 890-4286",
+     "em": "permittech@stantonca.gov"
+    },
+    "behind": "Building and Planning review online. Public Works and Fire do not get your upload.",
+    "get": "Comments, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Public Works",
+     "County Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Separate paper sets",
+    "who": "You",
+    "do": [
+     "Take paper plans to the Orange County Fire Authority if it has to review.",
+     "Take paper plans to Public Works too. Grading, water quality and sewer plans can go online."
+    ],
+    "you": {
+     "l": "Public Works",
+     "ph": "(714) 890-4205",
+     "em": "publicworks@stantonca.gov"
+    },
+    "behind": "The city does not forward your upload to them.",
+    "get": "Their approvals.",
+    "links": [],
+    "time": "",
+    "cond": "If Fire or Public Works review",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Building Division",
+    "do": [
+     "Book an appointment if you are picking up three or more permits.",
+     "Pay the remaining fees."
+    ],
+    "you": {
+     "l": "Building inquiries",
+     "ph": "(714) 890-4286",
+     "em": "permittech@stantonca.gov"
+    },
+    "behind": "Card payments add a 2.6 percent fee.",
+    "get": "Your permit and approved plans.",
+    "links": [
+     {
+      "l": "Building Division",
+      "u": "https://www.stantonca.gov/departments/community_development/building_regulations/index.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Division",
+    "do": [
+     "Call the inspection line at least 48 hours ahead."
+    ],
+    "you": {
+     "l": "Inspection request line",
+     "ph": "(714) 890-4252",
+     "em": "binspector@stantonca.gov"
+    },
+    "behind": "Inspections run Monday to Thursday, 9 a.m. to 4 p.m.",
+    "get": "Final sign-off.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Crystal Landavazo",
+    "t": "Community and Economic Development Director",
+    "ph": "(714) 890-4213",
+    "em": "CLandavazo@StantonCA.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "Irving Anaya",
+    "t": "Planning Manager",
+    "ph": "(714) 890-4291",
+    "em": "IAnaya@StantonCA.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "Ivana Velasco",
+    "t": "Planning Technician",
+    "ph": "(657) 295-0918",
+    "em": "IVelasco@StantonCA.gov"
+   },
+   {
+    "g": "Building",
+    "n": "Alyssa McQuade",
+    "t": "Building Permit Technician",
+    "ph": "(714) 890-4286",
+    "em": "AMcQuade@StantonCA.gov"
+   },
+   {
+    "g": "Counters",
+    "n": "Public Works and Engineering",
+    "t": "General inquiries",
+    "ph": "(714) 890-4205",
+    "em": "publicworks@stantonca.gov"
+   }
+  ],
+  "office": "7800 Katella Avenue, Stanton, CA 90680. Monday to Thursday, 7 a.m. to 6 p.m., closed noon to 1",
+  "note": "City Hall is closed December 24, 2026 through January 3, 2027.",
+  "links": [
+   {
+    "l": "Applications",
+    "u": "https://www.stantonca.gov/departments/community_development/apply.php",
+    "n": "Planning, building and grading forms"
+   },
+   {
+    "l": "Plan check guides",
+    "u": "https://www.stantonca.gov/departments/community_development/building_regulations/applications.php",
+    "n": "Checklists and handouts"
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.stantonca.gov/departments/community_development/building_regulations/plan_check_center.php",
+   "https://www.stantonca.gov/departments/community_development/apply.php",
+   "https://www.stantonca.gov/departments/community_development/building_regulations/index.php",
+   "https://www.stantonca.gov/2026%20CD%20FEE%20SCHEDULE%20EFFECTIVE%207-1-2026.pdf?t=202607081949400",
+   "https://www.stantonca.gov/departments/community_development/staff_directory.php",
+   "https://www.stantonca.gov/contact_us/index.php"
+  ],
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning application fee",
+    "amt": "$1,757 to $3,850",
+    "ex": "",
+    "rows": [
+     [
+      "Minor site plan or minor permit",
+      "$1,757"
+     ],
+     [
+      "Conditional use permit",
+      "$2,972"
+     ],
+     [
+      "Variance",
+      "$2,508"
+     ],
+     [
+      "Major site plan and design review",
+      "$3,850"
+     ]
+    ],
+    "how": "A flat fee for each type of application. In effect since July 1, 2026.",
+    "ul": "Stanton fees 2026 (PDF)",
+    "u": "https://www.stantonca.gov/2026%20CD%20FEE%20SCHEDULE%20EFFECTIVE%207-1-2026.pdf?t=202607081949400",
+    "cond": "Only if you need planning approval"
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "About $1,314",
+    "ex": "A new 1,500 sq ft house",
+    "rows": [
+     [
+      "New construction fee",
+      "$2,921"
+     ],
+     [
+      "Plan check share",
+      "45%"
+     ]
+    ],
+    "how": "Plan check is 45 percent of the new construction fee. An energy plan check is added on top.",
+    "ul": "Stanton fees 2026 (PDF)",
+    "u": "https://www.stantonca.gov/2026%20CD%20FEE%20SCHEDULE%20EFFECTIVE%207-1-2026.pdf?t=202607081949400",
+    "cond": ""
+   },
+   {
+    "a": 7,
+    "n": "New construction fee",
+    "amt": "$2,921",
+    "ex": "A new 1,500 sq ft house",
+    "rows": [
+     [
+      "First 1,200 sq ft",
+      "$2,885"
+     ],
+     [
+      "Next 300 sq ft, at $12 per 100",
+      "$36"
+     ],
+     [
+      "Issuance",
+      "$37 extra"
+     ]
+    ],
+    "how": "Set by floor area, and the plan check share above is part of it. Energy, plumbing, mechanical and electrical fees are separate.",
+    "ul": "Stanton fees 2026 (PDF)",
+    "u": "https://www.stantonca.gov/2026%20CD%20FEE%20SCHEDULE%20EFFECTIVE%207-1-2026.pdf?t=202607081949400",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City staff and departments",
+   "u": "https://www.stantonca.gov/contact_us/index.php",
+   "g": [
+    {
+     "g": "Community and Economic Development",
+     "p": [
+      {
+       "n": "Crystal Landavazo",
+       "t": "Community and Economic Development Director",
+       "ph": "(714) 890-4213",
+       "em": "CLandavazo@StantonCA.gov"
+      },
+      {
+       "n": "Roxanne Sierra",
+       "t": "Management Analyst",
+       "ph": "(714) 890-4202",
+       "em": "RSierra@StantonCA.gov"
+      },
+      {
+       "n": "Kim Sodetani",
+       "t": "Departmental Assistant",
+       "ph": "(714) 890-4293",
+       "em": "KSodetani@StantonCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Planning inquiries",
+       "t": "Main line",
+       "ph": "(714) 890-4232",
+       "em": "communitydevelopment@stantonca.gov"
+      },
+      {
+       "n": "Irving Anaya",
+       "t": "Planning Manager",
+       "ph": "(714) 890-4291",
+       "em": "IAnaya@StantonCA.gov"
+      },
+      {
+       "n": "Calvin Ko",
+       "t": "Associate Planner",
+       "ph": "(714) 890-4210",
+       "em": "CKo@StantonCA.gov"
+      },
+      {
+       "n": "Cindy Chang",
+       "t": "Assistant Planner",
+       "ph": "(714) 890-4256",
+       "em": "CChang@StantonCA.gov"
+      },
+      {
+       "n": "Ivana Velasco",
+       "t": "Planning Technician",
+       "ph": "(657) 295-0918",
+       "em": "IVelasco@StantonCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building",
+     "p": [
+      {
+       "n": "Building inquiries",
+       "t": "Main line",
+       "ph": "(714) 890-4286",
+       "em": "permittech@stantonca.gov"
+      },
+      {
+       "n": "Alyssa McQuade",
+       "t": "Building Permit Technician",
+       "ph": "(714) 890-4286",
+       "em": "AMcQuade@StantonCA.gov"
+      },
+      {
+       "n": "Inspection requests",
+       "t": "",
+       "ph": "(714) 890-4252",
+       "em": "binspector@stantonca.gov"
+      }
+     ]
+    },
+    {
+     "g": "City Hall and other departments",
+     "p": [
+      {
+       "n": "City Hall",
+       "t": "Main line",
+       "ph": "(714) 379-9222",
+       "em": "stanton@stantonca.gov"
+      },
+      {
+       "n": "Public Works and Engineering",
+       "t": "",
+       "ph": "(714) 890-4205",
+       "em": "publicworks@stantonca.gov"
+      },
+      {
+       "n": "Code Enforcement",
+       "t": "",
+       "ph": "(714) 890-4220",
+       "em": "publicsafety@stantonca.gov"
+      },
+      {
+       "n": "Community Services",
+       "t": "",
+       "ph": "(714) 890-4270",
+       "em": "communityservices@stantonca.gov"
+      },
+      {
+       "n": "Fire Station 46",
+       "t": "Orange County Fire Authority",
+       "ph": "(714) 827-4194",
+       "em": ""
+      },
+      {
+       "n": "Police",
+       "t": "Sheriff, Stanton substation",
+       "ph": "(714) 889-7866",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "All planning permits",
+       "u": "https://www.stantonca.gov/Document_center/Community%20Development/Planning%20Permit%20Application.pdf?t=202610191644430"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "Building and grading permits",
+       "u": "https://www.stantonca.gov/Document_center/Community%20Development/Permit%20Application_Fillable.pdf?t=202608201154550"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "san-juan-capistrano",
+  "name": "San Juan Capistrano",
+  "full": "City of San Juan Capistrano",
+  "region": "ca",
+  "area": "oc",
+  "ll": [
+   33.502,
+   -117.663
+  ],
+  "aka": [
+   "92675"
+  ],
+  "line": "The counter is by appointment only. New buildings are reviewed as PDFs, but remodels and additions need printed plans handed in at City Hall.",
+  "start": {
+   "l": "Book an appointment",
+   "u": "https://app.acuityscheduling.com/schedule.php?owner=19623449",
+   "s": "City Hall counter, Planning or Building"
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "PDFs for new buildings. Paper in person for remodels",
+   "account": "E-Trakit, to follow status",
+   "appt": "In person only, booked online"
+  },
+  "stages": [
+   {
+    "t": "Ask Planning",
+    "who": "Planning Division",
+    "do": [
+     "Email or call with your address and scope.",
+     "Book an appointment to see a planner."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(949) 443-6331",
+     "em": "Planning@sanjuancapistrano.gov"
+    },
+    "behind": "Planning checks the General Plan and Title 9 of the city code.",
+    "get": "Which approval you need first.",
+    "links": [
+     {
+      "l": "Book an appointment",
+      "u": "https://app.acuityscheduling.com/schedule.php?owner=19623449",
+      "n": ""
+     },
+     {
+      "l": "Planning Division",
+      "u": "https://www.sanjuancapistrano.gov/216/Planning-Division",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning application",
+    "who": "Planning Division",
+    "do": [
+     "Fill in the comprehensive application.",
+     "Hand it in with printed plans at your appointment."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(949) 443-6331",
+     "em": "Planning@sanjuancapistrano.gov"
+    },
+    "behind": "Grading and visible site work need planning approval before anything else.",
+    "get": "Planning approval.",
+    "links": [
+     {
+      "l": "Book an appointment",
+      "u": "https://app.acuityscheduling.com/schedule.php?owner=19623449",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If you need planning approval",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "Development review and land use approval",
+      "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/3974"
+     }
+    ]
+   },
+   {
+    "t": "Outside agencies",
+    "who": "You",
+    "do": [
+     "Send plans yourself to the Orange County Fire Authority if it must review.",
+     "Check with the water district and your homeowners association."
+    ],
+    "you": {
+     "l": "Orange County Fire Authority",
+     "ph": "(714) 573-6100",
+     "em": ""
+    },
+    "behind": "The city does not route plans to any outside agency.",
+    "get": "Approvals to bring to the city.",
+    "links": [
+     {
+      "l": "Submittal requirements (PDF)",
+      "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/283",
+      "n": ""
+     }
+    ],
+    "time": "Fire usually takes four weeks",
+    "cond": "If an agency must review",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building Division",
+    "do": [
+     "New building: email the application, fire checklist and floor areas. Staff reply with a fee and a permit number.",
+     "Remodel or addition: bring 24 by 36 inch sets, stapled, to your appointment.",
+     "Pay the plan check fee when you submit."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 443-6347",
+     "em": "building@sanjuancapistrano.gov"
+    },
+    "behind": "Plans sent by mail or courier are not accepted.",
+    "get": "A permit number.",
+    "links": [
+     {
+      "l": "How to apply",
+      "u": "https://www.sanjuancapistrano.gov/214/Plan-Submittal-Processing",
+      "n": ""
+     },
+     {
+      "l": "PDF rules for new buildings (PDF)",
+      "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/3348",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "The city does not give fee estimates and does not offer a faster review.",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "Building permit application",
+      "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/433"
+     }
+    ]
+   },
+   {
+    "t": "Plan check",
+    "who": "Building, Planning and more",
+    "do": [
+     "Follow each department under Reviews in E-Trakit."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 443-6347",
+     "em": "building@sanjuancapistrano.gov"
+    },
+    "behind": "Building aims for 12 working days, Planning for 5 and Engineering for 20.",
+    "get": "One email when every department has finished.",
+    "links": [
+     {
+      "l": "Review times",
+      "u": "https://www.sanjuancapistrano.gov/211/Permit-Status-Citizen-Portal",
+      "n": ""
+     },
+     {
+      "l": "Open E-Trakit",
+      "u": "https://etrakit.sanjuancapistrano.org/etrakit/Search/permit.aspx",
+      "n": ""
+     }
+    ],
+    "time": "12 working days for Building",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Engineering"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then plan check",
+    "do": [
+     "Collect corrections in person.",
+     "Send back the revised set."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 443-6347",
+     "em": "building@sanjuancapistrano.gov"
+    },
+    "behind": "An application expires one year after you file unless you ask for more time.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "7 working days a resubmittal",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Building Division",
+    "do": [
+     "Wait for the invoice and the list of anything still missing.",
+     "Pay by cash, check or card."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(949) 443-6347",
+     "em": "building@sanjuancapistrano.gov"
+    },
+    "behind": "Permit fees are worked out after every department has stamped the plans.",
+    "get": "Your permit and stamped plans.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building inspectors",
+    "do": [
+     "Fill in the online request before 4 p.m. for the next business day."
+    ],
+    "you": {
+     "l": "Inspection requests",
+     "ph": "(949) 493-3172",
+     "em": "building@sanjuancapistrano.gov"
+    },
+    "behind": "The day's route is set each morning, so time windows are not guaranteed.",
+    "get": "Final sign-off.",
+    "links": [
+     {
+      "l": "Request an inspection",
+      "u": "https://www.sanjuancapistrano.gov/371/Building-Inspection-Requests",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Digging deeper than 18 inches needs an archaeological monitor on site unless the Planning Director exempts you."
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Joel Rojas",
+    "t": "Development Services Director",
+    "ph": "(949) 234-4410",
+    "em": "JRojas@sanjuancapistrano.gov"
+   },
+   {
+    "g": "Planning",
+    "n": "Laura Stokes",
+    "t": "Planning Manager",
+    "ph": "(949) 443-6313",
+    "em": "lstokes@sanjuancapistrano.gov"
+   },
+   {
+    "g": "Building",
+    "n": "James \"JW\" Wiatrak",
+    "t": "Building Official and Code Enforcement Manager",
+    "ph": "(949) 234-4568",
+    "em": "jwiatrak@sanjuancapistrano.gov"
+   },
+   {
+    "g": "Building",
+    "n": "Lisa La",
+    "t": "Senior Permit Technician",
+    "ph": "(949) 443-6347",
+    "em": ""
+   },
+   {
+    "g": "Counters",
+    "n": "Engineering Division",
+    "t": "Grading and site plans",
+    "ph": "(949) 443-6337",
+    "em": "engdev@sanjuancapistrano.org"
+   }
+  ],
+  "office": "32400 Paseo Adelanto, San Juan Capistrano, CA 92675. By appointment. Counter closed noon to 1",
+  "links": [
+   {
+    "l": "E-Trakit portal",
+    "u": "https://etrakit.sanjuancapistrano.org/etrakit/Search/permit.aspx",
+    "n": "Review and permit status"
+   },
+   {
+    "l": "Building forms",
+    "u": "https://www.sanjuancapistrano.gov/181/Forms-Guidelines",
+    "n": "Checklists and templates"
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.sanjuancapistrano.gov/214/Plan-Submittal-Processing",
+   "https://www.sanjuancapistrano.gov/211/Permit-Status-Citizen-Portal",
+   "https://www.sanjuancapistrano.gov/216/Planning-Division",
+   "https://www.sanjuancapistrano.gov/DocumentCenter/View/3348",
+   "https://www.sanjuancapistrano.gov/DocumentCenter/View/166/",
+   "https://www.sanjuancapistrano.gov/DocumentCenter/View/4762",
+   "https://www.sanjuancapistrano.gov/directory.aspx"
+  ],
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning application fee",
+    "amt": "From $3,000 deposit",
+    "ex": "",
+    "rows": [
+     [
+      "Administrative approval",
+      "$3,000 deposit"
+     ],
+     [
+      "Conditional use permit",
+      "$8,000 deposit"
+     ],
+     [
+      "Architectural control",
+      "$15,000 deposit"
+     ],
+     [
+      "Zoning plan check, at the counter",
+      "$100"
+     ]
+    ],
+    "how": "Most approvals are a deposit. Staff time is charged against it and what is left is refunded. In effect since July 1, 2026.",
+    "ul": "San Juan Capistrano planning fees (PDF)",
+    "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/4762",
+    "cond": "Only if you need planning approval"
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "$2,739.80",
+    "ex": "A new 1,500 sq ft house",
+    "rows": [
+     [
+      "Plan review",
+      "$2,739.80"
+     ]
+    ],
+    "how": "Set by floor area and covers up to three reviews. Planning and engineering reviews can add their own fees.",
+    "ul": "San Juan Capistrano building fees (PDF)",
+    "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/166/",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Building permit fee",
+    "amt": "$3,131.20",
+    "ex": "A new 1,500 sq ft house",
+    "rows": [
+     [
+      "Permit",
+      "$3,131.20"
+     ],
+     [
+      "Processing",
+      "Extra"
+     ]
+    ],
+    "how": "Set by floor area and includes inspections. State, school, impact and toll road fees are separate.",
+    "ul": "San Juan Capistrano building fees (PDF)",
+    "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/166/",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City staff and departments",
+   "u": "https://www.sanjuancapistrano.gov/directory.aspx",
+   "g": [
+    {
+     "g": "Development Services",
+     "p": [
+      {
+       "n": "Joel Rojas",
+       "t": "Development Services Director",
+       "ph": "(949) 234-4410",
+       "em": "JRojas@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Ayako Rauterkus",
+       "t": "Senior Management Analyst",
+       "ph": "(949) 443-6325",
+       "em": "arauterkaus@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Christina Gomez",
+       "t": "Administrative Coordinator",
+       "ph": "(949) 443-6329",
+       "em": "cgomez@sanjuancapistrano.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Laura Stokes",
+       "t": "Planning Manager",
+       "ph": "(949) 443-6313",
+       "em": "lstokes@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Izzak Mireles",
+       "t": "Senior Planner",
+       "ph": "(949) 443-6321",
+       "em": "IMireles@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Dominic Matias",
+       "t": "Associate Planner",
+       "ph": "(949) 443-6390",
+       "em": "dmatias@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Jeffrey Graham",
+       "t": "Contract Planner",
+       "ph": "(949) 487-4314",
+       "em": "jgraham@sanjuancapistrano.gov"
+      },
+      {
+       "n": "David Blumenthal",
+       "t": "Contract Planner",
+       "ph": "",
+       "em": "dblumenthal@sanjuancapistrano.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building",
+     "p": [
+      {
+       "n": "James \"JW\" Wiatrak",
+       "t": "Building Official and Code Enforcement Manager",
+       "ph": "(949) 234-4568",
+       "em": "jwiatrak@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Lisa La",
+       "t": "Senior Permit Technician",
+       "ph": "(949) 443-6347",
+       "em": ""
+      },
+      {
+       "n": "Dianna Flores",
+       "t": "Permit Technician",
+       "ph": "(949) 443-6359",
+       "em": "dflores@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Steve Salcedo",
+       "t": "Senior Building and Grading Inspector",
+       "ph": "(949) 443-6335",
+       "em": "SSalcedo@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Kevin Hughes",
+       "t": "Building and Grading Inspector",
+       "ph": "(949) 443-6311",
+       "em": "KHughes@sanjuancapistrano.gov"
+      }
+     ]
+    },
+    {
+     "g": "Engineering",
+     "p": [
+      {
+       "n": "Engineering",
+       "t": "Main line",
+       "ph": "(949) 443-6337",
+       "em": "engdev@sanjuancapistrano.org"
+      },
+      {
+       "n": "Shawn Mousavi",
+       "t": "Senior Civil Engineer",
+       "ph": "(949) 443-6353",
+       "em": "smousavi@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Mike Marquis",
+       "t": "Associate Engineer",
+       "ph": "(949) 443-6326",
+       "em": "mmarquis@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Permitting and utility coordination",
+       "t": "",
+       "ph": "(949) 443-6337",
+       "em": "engpermits@sanjuancapistrano.org"
+      },
+      {
+       "n": "Construction inspections",
+       "t": "Public Works",
+       "ph": "(949) 443-6354",
+       "em": "pwconstruction@sanjuancapistrano.org"
+      },
+      {
+       "n": "Storm water and water quality",
+       "t": "",
+       "ph": "(949) 449-1190",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "City Hall and other departments",
+     "p": [
+      {
+       "n": "City Hall",
+       "t": "Main line",
+       "ph": "(949) 493-1171",
+       "em": ""
+      },
+      {
+       "n": "City Clerk",
+       "t": "",
+       "ph": "(949) 443-6309",
+       "em": ""
+      },
+      {
+       "n": "Code Enforcement",
+       "t": "",
+       "ph": "(949) 443-6341",
+       "em": "CodeEnforcement@SanJuanCapistrano.org"
+      },
+      {
+       "n": "Historic Preservation",
+       "t": "",
+       "ph": "(949) 443-6331",
+       "em": "Planning@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Housing",
+       "t": "",
+       "ph": "(949) 443-6313",
+       "em": ""
+      },
+      {
+       "n": "Customer service and payments",
+       "t": "Finance",
+       "ph": "(949) 487-4300",
+       "em": "customerservice@sanjuancapistrano.gov"
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(949) 443-6392",
+       "em": ""
+      },
+      {
+       "n": "Sheriff",
+       "t": "Non-emergency dispatch",
+       "ph": "(714) 647-7000",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    4
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "Development review and land use approval",
+       "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/3974"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "Building permit application",
+       "u": "https://www.sanjuancapistrano.gov/DocumentCenter/View/433"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tustin",
+  "name": "Tustin",
+  "full": "City of Tustin",
+  "region": "ca",
+  "area": "oc",
+  "ll": [
+   33.742,
+   -117.823
+  ],
+  "aka": [
+   "92780",
+   "92782",
+   "Tustin Legacy",
+   "Old Town Tustin"
+  ],
+  "line": "One portal takes planning, building and inspections. Small jobs can be checked in a one-hour appointment instead.",
+  "start": {
+   "l": "Open the portal",
+   "u": "https://tustinca-energovpub.tylerhost.net/Apps/SelfService#/home",
+   "s": "Citizen Self Service"
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "Citizen Self Service portal",
+   "account": "Citizen Self Service",
+   "appt": "Yes, by email for small projects"
+  },
+  "stages": [
+   {
+    "t": "Ask Planning",
+    "who": "Planning Division",
+    "do": [
+     "Email or call with your address and what you want to build.",
+     "Ask for free early feedback on your plan."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 573-3140",
+     "em": "TustinPlanning@tustinca.org"
+    },
+    "behind": "Planners check zoning, historic rules and the specific plan for your area.",
+    "get": "Which approval comes first.",
+    "links": [
+     {
+      "l": "Planning Division",
+      "u": "https://www.tustinca.org/156/Planning",
+      "n": ""
+     }
+    ],
+    "time": "A reply within 24 hours",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning application",
+    "who": "Planning Division",
+    "do": [
+     "File the development application in the portal.",
+     "Pay the deposit."
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 573-3140",
+     "em": "TustinPlanning@tustinca.org"
+    },
+    "behind": "Anything filed after noon is processed the next business day.",
+    "get": "Planning approval.",
+    "links": [
+     {
+      "l": "Planning applications",
+      "u": "https://www.tustinca.org/368/Applications",
+      "n": ""
+     },
+     {
+      "l": "Design review flowchart (PDF)",
+      "u": "https://www.tustinca.org/DocumentCenter/View/1232/Design-Review-Process-Flowchart-PDF",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "If you need planning approval",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Planning application (PDF)",
+      "n": "Development application form",
+      "u": "https://www.tustinca.org/DocumentCenter/View/3806/Development-Application-Form-PDF"
+     }
+    ]
+   },
+   {
+    "t": "One-hour plan check",
+    "who": "Plan check staff",
+    "do": [
+     "Email your plans at least 24 hours before the day you want.",
+     "Put \"Plan Check by Appointment\" in the subject line."
+    ],
+    "you": {
+     "l": "Plan submittals",
+     "ph": "(714) 573-3130",
+     "em": "planpermitsubmittals@tustinca.org"
+    },
+    "behind": "Planning and Public Works staff are available at the same appointment.",
+    "get": "A review on the day.",
+    "links": [
+     {
+      "l": "How it works",
+      "u": "https://www.tustinca.org/153/Building",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Patios, pools, walls, remodels",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit online",
+    "who": "Building Division",
+    "do": [
+     "Upload the application, plans and reports to the portal.",
+     "Pay only in the portal or at the Finance counter."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 573-3130",
+     "em": "tustinbuilding@tustinca.org"
+    },
+    "behind": "The city warns that fake permit invoices are going around.",
+    "get": "A plan check number.",
+    "links": [
+     {
+      "l": "Open the portal",
+      "u": "https://tustinca-energovpub.tylerhost.net/Apps/SelfService#/home",
+      "n": ""
+     },
+     {
+      "l": "Submittal requirements",
+      "u": "https://www.tustinca.org/383/Building-Submittal-Requirements",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building application (PDF)",
+      "n": "Permit application form",
+      "u": "https://www.tustinca.org/DocumentCenter/View/644"
+     }
+    ]
+   },
+   {
+    "t": "Plan check",
+    "who": "Building and others",
+    "do": [
+     "Follow the review in the portal.",
+     "Ask about expedited review if you need it sooner."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 573-3130",
+     "em": "tustinbuilding@tustinca.org"
+    },
+    "behind": "Plans are checked against zoning, grading and building rules. Fire review is by the Orange County Fire Authority.",
+    "get": "Comments, or approval.",
+    "links": [
+     {
+      "l": "Permit process",
+      "u": "https://www.tustinca.org/409/Permits-Process",
+      "n": ""
+     }
+    ],
+    "time": "About 10 working days",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Public Works",
+     "County Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then plan check",
+    "do": [
+     "Upload the revised set to the portal."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 573-3130",
+     "em": "tustinbuilding@tustinca.org"
+    },
+    "behind": "Resubmittals are quicker than the first review.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "About 5 working days",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit issued",
+    "who": "Building Division",
+    "do": [
+     "Pay the permit fees."
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 573-3130",
+     "em": "tustinbuilding@tustinca.org"
+    },
+    "behind": "A permit lasts 180 days, and stays open while work keeps moving.",
+    "get": "Your permit and approved plans.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building inspectors",
+    "do": [
+     "Request in the portal by 3 p.m. for the next workday.",
+     "Call the inspector from 7:30 to 8 a.m. that day for a time."
+    ],
+    "you": {
+     "l": "Inspection requests",
+     "ph": "(714) 573-3141",
+     "em": ""
+    },
+    "behind": "Inspectors check each phase before it is covered up.",
+    "get": "Final sign-off.",
+    "links": [
+     {
+      "l": "Inspection requests",
+      "u": "https://www.tustinca.org/406/Inspection-Requests",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "g": "Leadership",
+    "n": "Alexa Smittle",
+    "t": "Community Development Director",
+    "ph": "(714) 573-3106",
+    "em": ""
+   },
+   {
+    "g": "Leadership",
+    "n": "Jay Eastman",
+    "t": "Assistant Community Development Director",
+    "ph": "(714) 573-3101",
+    "em": "jeastman@tustinca.org"
+   },
+   {
+    "g": "Planning",
+    "n": "Jorge Maldonado",
+    "t": "Senior Planner",
+    "ph": "(714) 573-3174",
+    "em": "jmaldonado@tustinca.org"
+   },
+   {
+    "g": "Building",
+    "n": "Mariam Madjlessi",
+    "t": "Building Official",
+    "ph": "(714) 573-3109",
+    "em": "mmadjlessi@tustinca.org"
+   },
+   {
+    "g": "Building",
+    "n": "Shohreh Saber",
+    "t": "Senior Building Permit Technician",
+    "ph": "(714) 573-3176",
+    "em": "ssaber@tustinca.org"
+   },
+   {
+    "g": "Counters",
+    "n": "Engineering Division",
+    "t": "Public Works",
+    "ph": "(714) 573-3150",
+    "em": "engineering@tustinca.org"
+   }
+  ],
+  "office": "300 Centennial Way, Tustin, CA 92780. Monday to Thursday 7:30 a.m. to 5:30 p.m., Friday 8 a.m. to 5 p.m.",
+  "note": "City Hall is closed December 24, 2026 through January 3, 2027.",
+  "links": [
+   {
+    "l": "Building Division",
+    "u": "https://www.tustinca.org/153/Building",
+    "n": "Hours, forms and appointments"
+   },
+   {
+    "l": "Building forms and handouts",
+    "u": "https://www.tustinca.org/382/Forms-Handouts",
+    "n": ""
+   }
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+   "https://www.tustinca.org/409/Permits-Process",
+   "https://www.tustinca.org/153/Building",
+   "https://www.tustinca.org/156/Planning",
+   "https://www.tustinca.org/406/Inspection-Requests",
+   "https://www.tustinca.org/DocumentCenter/View/19836/2026-Comprehensive-Schedule-of-Fees",
+   "https://www.tustinca.org/directory"
+  ],
+  "fees": [
+   {
+    "a": 2,
+    "n": "Planning application fee",
+    "amt": "$1,175 to $5,875 deposit",
+    "ex": "",
+    "rows": [
+     [
+      "Design review, remodel",
+      "$1,175 deposit"
+     ],
+     [
+      "Design review, minor new",
+      "$2,937 deposit"
+     ],
+     [
+      "Design review, major new",
+      "$5,875 deposit"
+     ],
+     [
+      "Use permit, by Commission",
+      "$5,875 deposit"
+     ]
+    ],
+    "how": "Most planning approvals are a deposit that staff time is charged against. In effect since April 1, 2026.",
+    "ul": "Tustin fees 2026-27 (PDF)",
+    "u": "https://www.tustinca.org/DocumentCenter/View/19836/2026-Comprehensive-Schedule-of-Fees",
+    "cond": "Only if you need planning approval"
+   },
+   {
+    "a": 4,
+    "n": "Plan check fee",
+    "amt": "$2,219.47",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "Plan check",
+      "$2,219.47"
+     ],
+     [
+      "Planning review",
+      "20% of the permit fee"
+     ]
+    ],
+    "how": "Based on construction value, from the city table. Mechanical, electrical and plumbing plan check is extra.",
+    "ul": "Tustin fees 2026-27 (PDF)",
+    "u": "https://www.tustinca.org/DocumentCenter/View/19836/2026-Comprehensive-Schedule-of-Fees",
+    "cond": ""
+   },
+   {
+    "a": 6,
+    "n": "Building permit fee",
+    "amt": "$3,170.67",
+    "ex": "A new house the city values at $300,000",
+    "rows": [
+     [
+      "Permit",
+      "$3,170.67"
+     ]
+    ],
+    "how": "Based on construction value, from the same table. Issuance, State, school and impact fees are separate.",
+    "ul": "Tustin fees 2026-27 (PDF)",
+    "u": "https://www.tustinca.org/DocumentCenter/View/19836/2026-Comprehensive-Schedule-of-Fees",
+    "cond": ""
+   }
+  ],
+  "dir": {
+   "t": "City staff and departments",
+   "u": "https://www.tustinca.org/directory",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Alexa Smittle",
+       "t": "Community Development Director",
+       "ph": "(714) 573-3106",
+       "em": ""
+      },
+      {
+       "n": "Jay Eastman",
+       "t": "Assistant Community Development Director",
+       "ph": "(714) 573-3101",
+       "em": "jeastman@tustinca.org"
+      },
+      {
+       "n": "Adrianne DiLeva",
+       "t": "Senior Management Analyst",
+       "ph": "(714) 573-3138",
+       "em": "adileva@tustinca.org"
+      },
+      {
+       "n": "Vera Hurtado",
+       "t": "Executive Assistant",
+       "ph": "(714) 573-3106",
+       "em": "vhurtado@tustinca.org"
+      }
+     ]
+    },
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "Main line",
+       "ph": "(714) 573-3140",
+       "em": "TustinPlanning@tustinca.org"
+      },
+      {
+       "n": "Jorge Maldonado",
+       "t": "Senior Planner",
+       "ph": "(714) 573-3174",
+       "em": "jmaldonado@tustinca.org"
+      },
+      {
+       "n": "Jose Jara",
+       "t": "Associate Planner",
+       "ph": "(714) 573-3090",
+       "em": "jjara@tustinca.org"
+      },
+      {
+       "n": "Aaron Valle",
+       "t": "Assistant Planner",
+       "ph": "(714) 573-3149",
+       "em": "avalle@tustinca.org"
+      },
+      {
+       "n": "Angela Ridolfi",
+       "t": "Assistant Planner",
+       "ph": "(714) 573-3136",
+       "em": "aridolfi@tustinca.org"
+      }
+     ]
+    },
+    {
+     "g": "Building",
+     "p": [
+      {
+       "n": "Building Division",
+       "t": "Main line",
+       "ph": "(714) 573-3130",
+       "em": "tustinbuilding@tustinca.org"
+      },
+      {
+       "n": "Mariam Madjlessi",
+       "t": "Building Official",
+       "ph": "(714) 573-3109",
+       "em": "mmadjlessi@tustinca.org"
+      },
+      {
+       "n": "Shohreh Saber",
+       "t": "Senior Building Permit Technician",
+       "ph": "(714) 573-3176",
+       "em": "ssaber@tustinca.org"
+      },
+      {
+       "n": "Cole Ogdon",
+       "t": "Building Permit Technician",
+       "ph": "(714) 573-3131",
+       "em": "cogdon@tustinca.org"
+      },
+      {
+       "n": "Rod Booth",
+       "t": "Senior Building Inspector",
+       "ph": "(714) 573-3128",
+       "em": "rbooth@tustinca.org"
+      },
+      {
+       "n": "Atul Khosla",
+       "t": "Building Inspector",
+       "ph": "(714) 573-3158",
+       "em": "akhosla@tustinca.org"
+      },
+      {
+       "n": "Saeed Shahidi",
+       "t": "Grading Inspector",
+       "ph": "(714) 573-3284",
+       "em": "sshahidi@tustinca.org"
+      }
+     ]
+    },
+    {
+     "g": "Code enforcement",
+     "p": [
+      {
+       "n": "Code Enforcement",
+       "t": "",
+       "ph": "(714) 573-3135",
+       "em": "tustincodeenforcement@tustinca.org"
+      },
+      {
+       "n": "Patrick Metoyer",
+       "t": "Code Enforcement Officer",
+       "ph": "(714) 573-3134",
+       "em": "pmetoyer@tustinca.org"
+      }
+     ]
+    },
+    {
+     "g": "City Hall and other departments",
+     "p": [
+      {
+       "n": "City Hall",
+       "t": "Main line",
+       "ph": "(714) 573-3000",
+       "em": ""
+      },
+      {
+       "n": "City Manager",
+       "t": "",
+       "ph": "(714) 573-3010",
+       "em": ""
+      },
+      {
+       "n": "City Clerk",
+       "t": "",
+       "ph": "(714) 573-3027",
+       "em": ""
+      },
+      {
+       "n": "Finance",
+       "t": "",
+       "ph": "(714) 573-3060",
+       "em": ""
+      },
+      {
+       "n": "Engineering Division",
+       "t": "Public Works",
+       "ph": "(714) 573-3150",
+       "em": "engineering@tustinca.org"
+      },
+      {
+       "n": "Field Services",
+       "t": "",
+       "ph": "(714) 573-3350",
+       "em": ""
+      },
+      {
+       "n": "Water billing",
+       "t": "",
+       "ph": "(714) 573-3075",
+       "em": ""
+      },
+      {
+       "n": "Fire",
+       "t": "Orange County Fire Authority",
+       "ph": "(714) 573-6000",
+       "em": ""
+      },
+      {
+       "n": "Human Resources",
+       "t": "",
+       "ph": "(714) 573-3040",
+       "em": ""
+      },
+      {
+       "n": "Parks and Recreation",
+       "t": "",
+       "ph": "(714) 573-3326",
+       "em": ""
+      },
+      {
+       "n": "Police",
+       "t": "",
+       "ph": "(714) 573-3200",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning application (PDF)",
+       "n": "Development application form",
+       "u": "https://www.tustinca.org/DocumentCenter/View/3806/Development-Application-Form-PDF"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building application (PDF)",
+       "n": "Permit application form",
+       "u": "https://www.tustinca.org/DocumentCenter/View/644"
+      }
+     ]
+    }
+   ]
+  }
  }
 ]
