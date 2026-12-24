@@ -12071,5 +12071,2116 @@
   "disqualified": false,
   "area": "oc",
   "checked": "2026-12-23"
+ },
+ {
+  "slug": "yorba-linda",
+  "name": "Yorba Linda",
+  "full": "City of Yorba Linda",
+  "region": "ca",
+  "ll": [
+   33.8886,
+   -117.8131
+  ],
+  "aka": [
+   "92885",
+   "92886",
+   "92887"
+  ],
+  "line": "Yorba Linda runs permitting in house through its own Building and Planning Divisions and the Accela Citizen Access portal, with large submittals and over the counter plan reviews now handled by scheduled appointment instead of walk in service.",
+  "start": {
+   "l": "Create an account on the Accela Citizen Access (ACA) Portal",
+   "u": "https://aca.accela.com/yorbalinda/",
+   "s": "Accela Citizen Access (ACA)"
+  },
+  "facts": {
+   "first": "Call the Building Division (714-961-7120) or Planning Division (714-961-7130) to confirm zoning and which permits apply",
+   "submit": "Accela Citizen Access (ACA) Portal online, or by scheduled appointment at 4845 Casa Loma Avenue",
+   "account": "Yes - the Accela Citizen Access portal requires a registered account to apply, pay fees, request inspections, or check status",
+   "appt": "Effective April 1, 2026, over the counter plan reviews, code consultations, and large project submittals use a scheduled appointment instead of unscheduled walk-in service"
+  },
+  "stages": [
+   {
+    "t": "Zoning Check",
+    "who": "Planning Division",
+    "do": [
+     "Call or email Planning to confirm zoning and whether the project needs an entitlement",
+     "Check the Building Restrictions GIS Map for fire, landslide, liquefaction, methane, or fault-line overlays"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 961-7130",
+     "em": "planning@yorbalindaca.gov"
+    },
+    "behind": "Planning staff confirm the zoning designation and flag any site overlays (fire severity zone, fault lines, methane areas) that change the design before drawings are prepared.",
+    "get": "Confirmation of zoning compliance and any site-specific design requirements",
+    "links": [
+     {
+      "l": "Planning Division",
+      "u": "https://www.yorbalindaca.gov/334/Planning",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Contact the Building Division before starting design if the GIS map shows a fire, fault, or methane overlay.",
+    "forms": []
+   },
+   {
+    "t": "Entitlement",
+    "who": "Planning Division",
+    "do": [
+     "File the Uniform Application for a Conditional Use Permit, Variance, Design Review, or other entitlement",
+     "Obtain Planning Commission or Zoning Administrator approval before building plan check begins"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(714) 961-7130",
+     "em": "planning@yorbalindaca.gov"
+    },
+    "behind": "Planning staff, and for discretionary items the Zoning Administrator or Planning Commission, review the application against the General Plan, Specific Plans, and Zoning Code.",
+    "get": "An approved entitlement needed before a building permit can be issued",
+    "links": [
+     {
+      "l": "Applications and Forms",
+      "u": "https://www.yorbalindaca.gov/335/Applications-Forms",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if required",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Uniform Application",
+      "n": "General planning entitlement application used for CUPs, variances, and design review (PDF)",
+      "u": "https://www.yorbalindaca.gov/DocumentCenter/View/10394/Uniform-Application-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building Division",
+    "do": [
+     "Register for an Accela Citizen Access account",
+     "Book an appointment for over-the-counter plan review or large submittals, or submit online",
+     "Pay the initial plan check fee"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 961-7120",
+     "em": "buildinginquiry@yorbalindaca.gov"
+    },
+    "behind": "Building Division staff log the application, assign a permit number, and route the plan set to every division that needs to review it.",
+    "get": "An accepted application with a permit number, routed for plan check",
+    "links": [
+     {
+      "l": "Accela Citizen Access Portal",
+      "u": "https://aca.accela.com/yorbalinda/",
+      "n": ""
+     },
+     {
+      "l": "Book a Building Division appointment",
+      "u": "https://outlook.office365.com/book/CityofYorbaLindaBuildingDepartment@yorbalindaca.gov/?ismsaljsauthenabled=true",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Two sets of plans, minimum 18x24 inches and drawn to scale, plus the Building Permit Submittal Form.",
+    "forms": [
+     {
+      "l": "Building Permit Submittal Form",
+      "n": "The building permit application (PDF)",
+      "u": "https://www.yorbalindaca.gov/DocumentCenter/View/4644/Building-Permit-Submittal-Form-PDF"
+     },
+     {
+      "l": "Owner Builder Declaration",
+      "n": "Required if the property owner, not a licensed contractor, is pulling the permit (PDF)",
+      "u": "https://www.yorbalindaca.gov/DocumentCenter/View/702/Owner-Builder-Declaration-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building, Planning, Engineering",
+    "do": [
+     "Wait for each division's review",
+     "Respond to plan checker calls or emails with clarifications"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 961-7120",
+     "em": "jmciver@yorbalindaca.gov"
+    },
+    "behind": "Building, Planning, and Engineering review the plan set in parallel for code and zoning compliance; outside agencies such as the Orange County Fire Authority or Orange County Health Care Agency review when their own permits apply.",
+    "get": "Either approval from all reviewing divisions, or a correction list",
+    "links": [
+     {
+      "l": "Plan Check",
+      "u": "https://www.yorbalindaca.gov/478/Plan-Check",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Engineering"
+    ],
+    "tip": "If plans change after approval, they must be resubmitted for City approval or the project will not pass field inspections.",
+    "forms": [
+     {
+      "l": "Plan Check Submittal for Residential Construction",
+      "n": "Checklist for a complete residential plan check submittal (PDF)",
+      "u": "https://www.yorbalindaca.gov/DocumentCenter/View/9488/Residential-R-3-Submittal-Guidelines-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Permit Issuance",
+    "who": "Building Division",
+    "do": [
+     "Pay the building permit fee and any plan check, planning, or engineering fees",
+     "Pick up the issued permit"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 961-7120",
+     "em": "buildinginquiry@yorbalindaca.gov"
+    },
+    "behind": "Once every division has approved the plans, the Building Division issues the permit and the project can begin construction.",
+    "get": "An issued building permit",
+    "links": [
+     {
+      "l": "Building Fees",
+      "u": "https://www.yorbalindaca.gov/848/Building-Fees",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Division",
+    "do": [
+     "Schedule each required inspection through the Accela Citizen Access portal",
+     "Keep approved plans on site for the inspector"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 961-7120",
+     "em": "buildinginquiry@yorbalindaca.gov"
+    },
+    "behind": "A City inspector checks the completed work against the approved plans and the California Building Standards Code at each construction stage.",
+    "get": "A passed inspection for each stage of construction",
+    "links": [
+     {
+      "l": "Inspections",
+      "u": "https://www.yorbalindaca.gov/479/Inspections",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building Division",
+    "do": [
+     "Pass the final inspection",
+     "Request the Certificate of Occupancy if the project requires one"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(714) 961-7120",
+     "em": "buildinginquiry@yorbalindaca.gov"
+    },
+    "behind": "The inspector confirms the finished project matches the approved plans and meets code before closing out the permit.",
+    "get": "A closed-out permit and, if applicable, a Certificate of Occupancy",
+    "links": [
+     {
+      "l": "Inspections",
+      "u": "https://www.yorbalindaca.gov/479/Inspections",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 2,
+    "n": "Building Permit Fee",
+    "amt": "$3,587.31",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Valuation",
+      "$300,000"
+     ],
+     [
+      "Base fee (first $100,000, $100,001-$500,000 tier)",
+      "$1,814.25"
+     ],
+     [
+      "Additional valuation over $100,000",
+      "$200,000"
+     ],
+     [
+      "Additional fee ($7.85 per $1,000)",
+      "$1,570.00"
+     ],
+     [
+      "Base permit fee subtotal",
+      "$3,384.25"
+     ],
+     [
+      "General Plan Maintenance Fee (6% of permit fee)",
+      "$203.06"
+     ],
+     [
+      "Total",
+      "$3,587.31"
+     ]
+    ],
+    "how": "The Master Schedule of Fees charges a flat base fee for the first $100,000 of valuation, then adds a per-$1,000-or-fraction rate for the rest of that tier; a $300,000 project is $1,814.25 plus $7.85 x 200 ($1,570.00) = $3,384.25, and the City adds a 6% General Plan Maintenance Fee on top. A separate Technology Fee and other Section D fees can also apply; call the Building Division to confirm the total for a specific project.",
+    "ul": "City's Master Schedule of Fees",
+    "u": "https://www.yorbalindaca.gov/DocumentCenter/View/10335/Citys-Master-Schedule-of-Fees-PDF"
+   },
+   {
+    "a": 3,
+    "n": "Building Plan Check Fee",
+    "amt": "$2,538.19",
+    "ex": "a new house valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Base permit fee subtotal",
+      "$3,384.25"
+     ],
+     [
+      "Plan review fee rate",
+      "75%"
+     ],
+     [
+      "Total",
+      "$2,538.19"
+     ]
+    ],
+    "how": "Building plan review for new construction is billed at 75% of the base building permit fee, before the General Plan Maintenance and Technology fees; 75% of $3,384.25 is $2,538.19. Production units reviewed after the first model unit are billed at a reduced 20% rate.",
+    "ul": "City's Master Schedule of Fees",
+    "u": "https://www.yorbalindaca.gov/DocumentCenter/View/10335/Citys-Master-Schedule-of-Fees-PDF"
+   },
+   {
+    "a": 1,
+    "n": "Planning Plan Check Fee",
+    "amt": "$423",
+    "ex": "new single-family construction",
+    "cond": "",
+    "rows": [
+     [
+      "Activity",
+      "New Construction - Single Family Residential"
+     ],
+     [
+      "Fee",
+      "$423"
+     ]
+    ],
+    "how": "Planning charges a flat plan check fee by project type rather than a percentage of valuation; new single-family residential construction is $423, alterations and additions are $235.",
+    "ul": "City's Master Schedule of Fees",
+    "u": "https://www.yorbalindaca.gov/DocumentCenter/View/10335/Citys-Master-Schedule-of-Fees-PDF"
+   }
+  ],
+  "people": [
+   {
+    "n": "Nate Farnsworth",
+    "t": "Community Development Director",
+    "ph": "(714) 961-7130",
+    "em": "nfarnsworth@yorbalindaca.gov"
+   }
+  ],
+  "office": "4845 Casa Loma Avenue, Yorba Linda, CA 92886 (Community Development: Building and Planning Divisions). Planning counter: Monday-Thursday 7:30 am-5:30 pm (closed Wednesdays 9-10 am), alternating Fridays 8 am-5 pm.",
+  "links": [
+   {
+    "l": "Community Development Department",
+    "u": "https://www.yorbalindaca.gov/174/Community-Development",
+    "n": "Planning, Building, Community Preservation"
+   },
+   {
+    "l": "Building Division",
+    "u": "https://www.yorbalindaca.gov/186/Building",
+    "n": "Plan review, permit issuance, inspections"
+   },
+   {
+    "l": "Permit Process",
+    "u": "https://www.yorbalindaca.gov/477/Permit-Process",
+    "n": "How a permit moves through the City"
+   },
+   {
+    "l": "Plan Check",
+    "u": "https://www.yorbalindaca.gov/478/Plan-Check",
+    "n": "What to submit and cross-department review"
+   },
+   {
+    "l": "Accela Citizen Access Portal",
+    "u": "https://aca.accela.com/yorbalinda/",
+    "n": "Apply, pay, schedule inspections"
+   },
+   {
+    "l": "Building Fees",
+    "u": "https://www.yorbalindaca.gov/848/Building-Fees",
+    "n": "Master Schedule of Fees"
+   },
+   {
+    "l": "Planning Division",
+    "u": "https://www.yorbalindaca.gov/334/Planning",
+    "n": "Entitlements and zoning"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning Division",
+       "n": "Zoning info, entitlements, applications",
+       "u": "https://www.yorbalindaca.gov/334/Planning"
+      },
+      {
+       "l": "Applications and Forms",
+       "n": "Entitlement application forms",
+       "u": "https://www.yorbalindaca.gov/335/Applications-Forms"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building Division",
+       "n": "Permits, inspections, plan review",
+       "u": "https://www.yorbalindaca.gov/186/Building"
+      },
+      {
+       "l": "Accela Citizen Access Portal",
+       "n": "Apply, pay, request inspections, check status",
+       "u": "https://aca.accela.com/yorbalinda/"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Community Development Department",
+   "u": "https://www.yorbalindaca.gov/174/Community-Development",
+   "g": [
+    {
+     "g": "Leadership",
+     "p": [
+      {
+       "n": "Nate Farnsworth",
+       "t": "Community Development Director",
+       "ph": "(714) 961-7130",
+       "em": "nfarnsworth@yorbalindaca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Chris Dominguez",
+       "t": "Planning Manager",
+       "ph": "(714) 961-7130",
+       "em": "cdominguez@yorbalindaca.gov"
+      },
+      {
+       "n": "Planning Division Counter",
+       "t": "",
+       "ph": "(714) 961-7130",
+       "em": "planning@yorbalindaca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building Division",
+     "p": [
+      {
+       "n": "Jeff McIver",
+       "t": "Building Official",
+       "ph": "(714) 961-7120",
+       "em": "jmciver@yorbalindaca.gov"
+      },
+      {
+       "n": "Building Division Counter",
+       "t": "",
+       "ph": "(714) 961-7120",
+       "em": "buildinginquiry@yorbalindaca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://www.yorbalindaca.gov/174/Community-Development",
+   "https://www.yorbalindaca.gov/186/Building",
+   "https://www.yorbalindaca.gov/477/Permit-Process",
+   "https://www.yorbalindaca.gov/478/Plan-Check",
+   "https://www.yorbalindaca.gov/848/Building-Fees",
+   "https://www.yorbalindaca.gov/955/Forms-and-Informational-Materials",
+   "https://www.yorbalindaca.gov/839/Before-Starting-a-Project",
+   "https://www.yorbalindaca.gov/334/Planning",
+   "https://www.yorbalindaca.gov/335/Applications-Forms",
+   "https://www.yorbalindaca.gov/479/Inspections",
+   "https://www.yorbalindaca.gov/directory.aspx",
+   "https://www.yorbalindaca.gov/DocumentCenter/View/10335/Citys-Master-Schedule-of-Fees-PDF"
+  ],
+  "disqualified": false,
+  "area": "oc",
+  "checked": "2026-12-24"
+ },
+ {
+  "slug": "laguna-woods",
+  "name": "Laguna Woods",
+  "full": "City of Laguna Woods",
+  "region": "ca",
+  "ll": [
+   33.6092,
+   -117.7256
+  ],
+  "aka": [
+   "92637",
+   "Leisure World"
+  ],
+  "line": "Laguna Woods is almost entirely built out as the age-restricted Village of Laguna Woods, so most permits are remodels and additions rather than new construction; the City issues building permits in house with flat, per-project fees instead of a valuation schedule, separately from any approval a resident's own homeowners' mutual may require.",
+  "start": {
+   "l": "Call City Hall to confirm permit requirements before starting design",
+   "u": "https://www.lagunawoods.gov/building-permitting/",
+   "s": "Building Permitting (City Hall, (949) 639-0500)"
+  },
+  "facts": {
+   "first": "Call City Hall at (949) 639-0500 to confirm what permits your project needs",
+   "submit": "In person at the permit counter at City Hall, 24264 El Toro Road, or by appointment",
+   "account": "No online self-service account to start a new application; the City's online form only accepts additional documents for a project that already has a permit number",
+   "appt": "Permit counter open 7:30 am-2:30 pm (closed 12-1 pm), Monday-Friday except holidays, and by appointment; call (949) 639-0500"
+  },
+  "stages": [
+   {
+    "t": "Pre-App Question",
+    "who": "City Hall",
+    "do": [
+     "Call City Hall to confirm whether your project needs a building permit, a planning entitlement, or both",
+     "Ask whether your homeowners' mutual also requires its own approval, which is separate from the City's permit"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(949) 639-0500",
+     "em": "cityhall@cityoflagunawoods.org"
+    },
+    "behind": "City Hall staff confirm which permits apply before you prepare plans; the City's permit is required regardless of any separate approval your mutual may ask for.",
+    "get": "Confirmation of which City permits and plans are needed",
+    "links": [
+     {
+      "l": "Building Permitting",
+      "u": "https://www.lagunawoods.gov/building-permitting/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Unlicensed contractor work over $500 in combined labor and materials is against state law; the City lists a contractor's-license lookup on this page.",
+    "forms": []
+   },
+   {
+    "t": "Entitlement",
+    "who": "Planning Division",
+    "do": [
+     "File for a Conditional Use Permit, Variance, or other entitlement if your project needs discretionary review"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(949) 639-0500",
+     "em": "cityhall@cityoflagunawoods.org"
+    },
+    "behind": "Planning staff review the application against the General Plan and zoning code before building plan check begins.",
+    "get": "An approved entitlement needed before a building permit can be issued",
+    "links": [
+     {
+      "l": "Land Planning and Zoning",
+      "u": "https://www.lagunawoods.gov/land-planning-zoning/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if required",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Submit Application",
+    "who": "Planning and Environmental Services Department",
+    "do": [
+     "Complete the Building Permit Worksheet",
+     "Bring plans and the worksheet to the permit counter, or submit by appointment",
+     "Pay the plan check fee"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(949) 639-0500",
+     "em": "cityhall@cityoflagunawoods.org"
+    },
+    "behind": "Staff log the application and assign a permit number before routing the plans for review.",
+    "get": "An accepted application with a permit number, routed for plan check",
+    "links": [
+     {
+      "l": "Building Permitting",
+      "u": "https://www.lagunawoods.gov/building-permitting/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Do not use the City's online Submit Your Plans tool for a new application; it only accepts documents for a project that already has a permit number.",
+    "forms": [
+     {
+      "l": "Building Permit Worksheet",
+      "n": "The building permit application (PDF)",
+      "u": "https://www.lagunawoods.gov/wp-content/uploads/2020/10/2020-09-23-Building-Permit-Worksheet-FILLABLE-SECURED.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building Division",
+    "do": [
+     "Wait for the review",
+     "Respond to any plan checker questions"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(949) 639-0500",
+     "em": "cityhall@cityoflagunawoods.org"
+    },
+    "behind": "The Building Division reviews the plan set for California Building Standards Code compliance; published turnaround standards vary by project type, from 3 to 10 days per review.",
+    "get": "Either approval, or a correction list",
+    "links": [
+     {
+      "l": "Building Permitting",
+      "u": "https://www.lagunawoods.gov/building-permitting/",
+      "n": ""
+     }
+    ],
+    "time": "Initial review 5-10 days depending on project type; subsequent reviews 3-5 days",
+    "cond": "",
+    "fan": [],
+    "tip": "Residential remodels and additions have the shortest published turnaround (5 days initial, 3 days for each resubmittal).",
+    "forms": []
+   },
+   {
+    "t": "Permit Issuance",
+    "who": "City Hall",
+    "do": [
+     "Pay the building permit fee",
+     "Pick up the issued permit"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(949) 639-0500",
+     "em": "cityhall@cityoflagunawoods.org"
+    },
+    "behind": "Once the plans are approved, the City issues the permit and construction can begin.",
+    "get": "An issued building permit",
+    "links": [
+     {
+      "l": "Current building services fee schedule",
+      "u": "https://www.lagunawoods.gov/wp-content/uploads/2026/08/2026-08-19-Building-Planning-Encroachment-and-Grading-Permit-Fee-Schedule-Effective-October-19-2026.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Revised Plans",
+    "who": "Planning and Environmental Services Department",
+    "do": [
+     "If plans change after a permit is issued, submit the updated documents online with your permit number"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(949) 639-0500",
+     "em": "cityhall@cityoflagunawoods.org"
+    },
+    "behind": "Staff attach the updated documents to your existing permit record for review.",
+    "get": "Updated plans logged against your permit",
+    "links": [
+     {
+      "l": "Submit Your Plans",
+      "u": "https://www.lagunawoods.gov/electronic-plan/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if plans change later",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building Division",
+    "do": [
+     "Schedule and pass each required inspection",
+     "Schedule the final inspection to close out the permit"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(949) 639-0500",
+     "em": "cityhall@cityoflagunawoods.org"
+    },
+    "behind": "A City inspector checks the completed work against the approved plans and the Building Standards Code.",
+    "get": "A closed-out, finaled permit",
+    "links": [
+     {
+      "l": "Building Permitting",
+      "u": "https://www.lagunawoods.gov/building-permitting/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 3,
+    "n": "Building Permit Fee",
+    "amt": "$793",
+    "ex": "a residential kitchen remodel",
+    "cond": "Laguna Woods charges a flat fee by project type rather than a valuation or square-footage schedule, since the City is built out with almost no new single-family construction",
+    "rows": [
+     [
+      "Project type",
+      "Alteration, Residential Kitchen"
+     ],
+     [
+      "Fee",
+      "$793"
+     ]
+    ],
+    "how": "The fee schedule lists a flat dollar fee for each specific type of residential work; a kitchen remodel alone is $793, adding HVAC or new windows/doors to the same remodel raises it to $952.",
+    "ul": "Building, Planning, Encroachment and Grading Permit Fee Schedule",
+    "u": "https://www.lagunawoods.gov/wp-content/uploads/2026/08/2026-08-19-Building-Planning-Encroachment-and-Grading-Permit-Fee-Schedule-Effective-October-19-2026.pdf"
+   },
+   {
+    "a": 4,
+    "n": "Framing and Structural Inspection Fee",
+    "amt": "$332",
+    "ex": "a project needing one additional structural inspection",
+    "cond": "if structural work is involved",
+    "rows": [
+     [
+      "Inspections",
+      "1 inspection"
+     ],
+     [
+      "Fee",
+      "$332"
+     ]
+    ],
+    "how": "Structural and framing work is billed per inspection rather than as a percentage of valuation: $332 for one inspection, $404 for two, $476 for a base of up to three, plus $72 for each inspection beyond that.",
+    "ul": "Building, Planning, Encroachment and Grading Permit Fee Schedule",
+    "u": "https://www.lagunawoods.gov/wp-content/uploads/2026/08/2026-08-19-Building-Planning-Encroachment-and-Grading-Permit-Fee-Schedule-Effective-October-19-2026.pdf"
+   },
+   {
+    "a": 2,
+    "n": "Planning Entitlement Fee",
+    "amt": "$4,680",
+    "ex": "a standard Conditional Use Permit",
+    "cond": "if your project needs a Conditional Use Permit",
+    "rows": [
+     [
+      "Entitlement",
+      "Conditional Use Permit, Standard"
+     ],
+     [
+      "Fee",
+      "$4,680 fixed fee"
+     ]
+    ],
+    "how": "Planning entitlements are billed as a fixed fee by review type rather than a percentage of valuation: a standard Conditional Use Permit is $4,680, an expanded CUP is $5,760, and a comprehensive CUP (for site development such as grading or a larger addition) is $6,840.",
+    "ul": "Building, Planning, Encroachment and Grading Permit Fee Schedule",
+    "u": "https://www.lagunawoods.gov/wp-content/uploads/2026/08/2026-08-19-Building-Planning-Encroachment-and-Grading-Permit-Fee-Schedule-Effective-October-19-2026.pdf"
+   }
+  ],
+  "people": [
+   {
+    "n": "City Hall, Planning and Environmental Services Department",
+    "t": "",
+    "ph": "(949) 639-0500",
+    "em": "cityhall@cityoflagunawoods.org"
+   }
+  ],
+  "office": "Laguna Woods City Hall, 24264 El Toro Road, Laguna Woods, CA 92637. Permit counter open 7:30 am-2:30 pm (closed 12-1 pm), Monday-Friday except holidays, and by appointment.",
+  "links": [
+   {
+    "l": "Planning and Environmental Services Department",
+    "u": "https://www.lagunawoods.gov/planning-environmental-services-department/",
+    "n": "Planning, building, code enforcement"
+   },
+   {
+    "l": "Building Permitting",
+    "u": "https://www.lagunawoods.gov/building-permitting/",
+    "n": "Permit requirements, forms, fee schedule"
+   },
+   {
+    "l": "Land Planning and Zoning",
+    "u": "https://www.lagunawoods.gov/land-planning-zoning/",
+    "n": "Zoning and entitlements"
+   },
+   {
+    "l": "Submit Your Plans",
+    "u": "https://www.lagunawoods.gov/electronic-plan/",
+    "n": "Upload documents for a permit already assigned a number"
+   },
+   {
+    "l": "Current building services fee schedule",
+    "u": "https://www.lagunawoods.gov/wp-content/uploads/2026/08/2026-08-19-Building-Planning-Encroachment-and-Grading-Permit-Fee-Schedule-Effective-October-19-2026.pdf",
+    "n": "Building, Planning, Encroachment and Grading fees"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Land Planning and Zoning",
+       "n": "Zoning and entitlements",
+       "u": "https://www.lagunawoods.gov/land-planning-zoning/"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building Permitting",
+       "n": "Permits, inspections, forms, fees",
+       "u": "https://www.lagunawoods.gov/building-permitting/"
+      },
+      {
+       "l": "Submit Your Plans",
+       "n": "Upload documents for an existing permit number",
+       "u": "https://www.lagunawoods.gov/electronic-plan/"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Planning and Environmental Services Department",
+   "u": "https://www.lagunawoods.gov/planning-environmental-services-department/",
+   "g": [
+    {
+     "g": "City Hall",
+     "p": [
+      {
+       "n": "City Hall General Line",
+       "t": "",
+       "ph": "(949) 639-0500",
+       "em": "cityhall@cityoflagunawoods.org"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://www.lagunawoods.gov/planning-environmental-services-department/",
+   "https://www.lagunawoods.gov/building-permitting/",
+   "https://www.lagunawoods.gov/land-planning-zoning/",
+   "https://www.lagunawoods.gov/permitting/",
+   "https://www.lagunawoods.gov/departments/",
+   "https://www.lagunawoods.gov/electronic-plan/",
+   "https://www.lagunawoods.gov/wp-content/uploads/2026/08/2026-08-19-Building-Planning-Encroachment-and-Grading-Permit-Fee-Schedule-Effective-October-19-2026.pdf",
+   "https://www.lagunawoods.gov/wp-content/uploads/2020/10/2020-09-23-Building-Permit-Worksheet-FILLABLE-SECURED.pdf"
+  ],
+  "disqualified": false,
+  "area": "oc",
+  "checked": "2026-12-24"
+ },
+ {
+  "slug": "banning",
+  "name": "Banning",
+  "full": "City of Banning",
+  "region": "ca",
+  "ll": [
+   33.9256,
+   -116.8761
+  ],
+  "aka": [
+   "92220"
+  ],
+  "line": "Banning runs permitting through its Development Services Department: Planning and Engineering are City staff, while the Building and Safety Division's plan check and inspections are run by a contract building official reporting to the City's own Community Development Director.",
+  "start": {
+   "l": "Create an account on the SmartGov Community Portal",
+   "u": "https://ci-banning-ca.smartgovcommunity.com/Public/Home",
+   "s": "SmartGov Community Development"
+  },
+  "facts": {
+   "first": "Call or email Development Services at (951) 922-3100 / planning2@banningca.gov to confirm zoning and what permits apply",
+   "submit": "SmartGov Community Portal online, or in person at City Hall, 99 E. Ramsey Street",
+   "account": "Yes - the SmartGov portal requires a registered account to apply, pay fees, or request inspections",
+   "appt": "Public counter open Monday-Thursday, 8:00 am-12:00 pm only; some services require an appointment, call (951) 922-3100"
+  },
+  "stages": [
+   {
+    "t": "Pre-App Question",
+    "who": "Development Services",
+    "do": [
+     "Call or email Development Services to confirm zoning and which permits your project needs",
+     "Ask whether Planning, Engineering, or the Fire Marshal will also need to review"
+    ],
+    "you": {
+     "l": "Development Services",
+     "ph": "(951) 922-3100",
+     "em": "planning2@banningca.gov"
+    },
+    "behind": "Staff confirm the zoning designation and flag which divisions (Planning, Building and Safety, Engineering, Fire) will need to review the project.",
+    "get": "Confirmation of required permits and which divisions will review the project",
+    "links": [
+     {
+      "l": "Community Development",
+      "u": "https://banningca.gov/54/Community-Development",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Call 811 or visit digalert.org for a DigAlert ticket before any digging.",
+    "forms": []
+   },
+   {
+    "t": "Entitlement",
+    "who": "Planning Division",
+    "do": [
+     "File the Uniform Development Application for a Conditional Use Permit, Design Review, or other entitlement if required",
+     "Obtain Planning Commission or staff-level approval before building plan check begins"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 922-3100",
+     "em": "planning2@banningca.gov"
+    },
+    "behind": "Planning staff, and for discretionary items the Planning Commission, review the application against the General Plan, zoning code, and specific plans.",
+    "get": "An approved entitlement needed before a building permit can be issued",
+    "links": [
+     {
+      "l": "Applications, Handouts and Procedures",
+      "u": "https://banningca.gov/72/Applications-Handouts-Procedures",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if required",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Uniform Development Application",
+      "n": "General planning entitlement application (PDF)",
+      "u": "https://www.banningca.gov/DocumentCenter/View/5460"
+     },
+     {
+      "l": "Conditional Use Permit",
+      "n": "CUP application (PDF)",
+      "u": "https://www.banningca.gov/DocumentCenter/View/5443"
+     }
+    ]
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building and Safety Division",
+    "do": [
+     "Register for a SmartGov Community Portal account",
+     "Upload plans and the application online, or bring them to the City Hall counter",
+     "Pay the initial plan check fee"
+    ],
+    "you": {
+     "l": "Building and Safety Division",
+     "ph": "951.922.3120",
+     "em": "bo@banningca.gov"
+    },
+    "behind": "Building and Safety staff log the application, assign a permit number, and route the plan set for review and, where needed, Engineering review of off-site improvements.",
+    "get": "An accepted application with a permit number, routed for plan check",
+    "links": [
+     {
+      "l": "SmartGov Community Portal",
+      "u": "https://ci-banning-ca.smartgovcommunity.com/Public/Home",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Community Development reviews on-site improvements first; Engineering reviews off-site improvements after.",
+    "forms": [
+     {
+      "l": "Residential Plan Check Requirements",
+      "n": "Checklist for a complete residential submittal (PDF)",
+      "u": "https://banningca.gov/DocumentCenter/View/15238/City-of-Banning-Residential-Plan-Check-Requirements_2026"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building and Safety, Planning, Engineering",
+    "do": [
+     "Wait for each division's review",
+     "Respond to plan checker comments and resubmit if needed"
+    ],
+    "you": {
+     "l": "Building and Safety Division",
+     "ph": "951.922.3120",
+     "em": "bo@banningca.gov"
+    },
+    "behind": "Building and Safety, Planning, and Engineering each review the plan set for code and zoning compliance; the City's FAQ says fee calculation for a plan check typically takes four to six weeks depending on the project and workload.",
+    "get": "Either approval from all reviewing divisions, or a correction list",
+    "links": [
+     {
+      "l": "Building and Safety FAQ",
+      "u": "https://banningca.gov/FAQ.aspx?QID=121",
+      "n": ""
+     }
+    ],
+    "time": "Plan check fee calculation typically 4-6 weeks",
+    "cond": "",
+    "fan": [
+     "Building and Safety",
+     "Planning",
+     "Engineering"
+    ],
+    "tip": "Starting construction before all reviews are complete is at the applicant's own risk if later comments require revisions.",
+    "forms": []
+   },
+   {
+    "t": "Permit Issuance",
+    "who": "Building and Safety Division",
+    "do": [
+     "Pay the building permit and plan check fees",
+     "Pick up the issued permit"
+    ],
+    "you": {
+     "l": "Building and Safety Division",
+     "ph": "951-922-3100",
+     "em": "bo@banningca.gov"
+    },
+    "behind": "Once every division has approved the plans, the Building and Safety Division issues the permit.",
+    "get": "An issued building permit",
+    "links": [
+     {
+      "l": "Fees",
+      "u": "https://banningca.gov/1022/Fees",
+      "n": ""
+     }
+    ],
+    "time": "Permits issued Monday-Friday, 8:00 am-5:00 pm",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building and Safety Division",
+    "do": [
+     "Schedule each required inspection through the SmartGov portal or by phone"
+    ],
+    "you": {
+     "l": "Building and Safety Division",
+     "ph": "951.922.3120",
+     "em": "bo@banningca.gov"
+    },
+    "behind": "The contract Building Official and inspection staff check the completed work against the approved plans and the California Building Standards Code at each stage.",
+    "get": "A passed inspection for each stage of construction",
+    "links": [
+     {
+      "l": "Inspections",
+      "u": "https://banningca.gov/804/Inspections",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building and Safety Division",
+    "do": [
+     "Pass the final inspection to close out the permit"
+    ],
+    "you": {
+     "l": "Building and Safety Division",
+     "ph": "951.922.3120",
+     "em": "bo@banningca.gov"
+    },
+    "behind": "The inspector confirms the finished project matches the approved plans and meets code before closing out the permit.",
+    "get": "A closed-out building permit",
+    "links": [
+     {
+      "l": "Inspections",
+      "u": "https://banningca.gov/804/Inspections",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 3,
+    "n": "Building Permit Fee",
+    "amt": "$3,642",
+    "ex": "a new 1,500 sq ft house",
+    "cond": "",
+    "rows": [
+     [
+      "Square footage",
+      "1,201-2,000 sq ft tier (covers 1,500 sq ft)"
+     ],
+     [
+      "Base fee, this tier",
+      "$3,642"
+     ]
+    ],
+    "how": "Banning charges a single combined plan check, inspection, and permit fee by square-footage tier rather than by valuation; a new single-family home of 1,500 square feet falls in the 1,201-2,000 sq ft tier, adopted at $3,642 by the City Council's November 2025 Comprehensive User Fee Study (effective January 15, 2026).",
+    "ul": "City of Banning Master Fee Schedule",
+    "u": "https://banningca.gov/DocumentCenter/View/15592/2025_1112-Banning-Master-Fee-Schedule"
+   },
+   {
+    "a": 2,
+    "n": "Planning Entitlement Fee",
+    "amt": "$3,143",
+    "ex": "a minor Conditional Use Permit",
+    "cond": "if your project needs a CUP",
+    "rows": [
+     [
+      "Entitlement",
+      "Conditional Use Permit, Minor"
+     ],
+     [
+      "Fee",
+      "$3,143"
+     ]
+    ],
+    "how": "Planning entitlements are billed as a flat fee by review type: a minor Conditional Use Permit is $3,143, a major CUP is $5,108, and a minor Design Review is $6,581.",
+    "ul": "City of Banning Master Fee Schedule",
+    "u": "https://banningca.gov/DocumentCenter/View/15592/2025_1112-Banning-Master-Fee-Schedule"
+   },
+   {
+    "a": 4,
+    "n": "Residential Remodel Fee",
+    "amt": "$617",
+    "ex": "a kitchen remodel with no structural changes",
+    "cond": "",
+    "rows": [
+     [
+      "Project type",
+      "Residential kitchen remodel, no structural/wall changes"
+     ],
+     [
+      "Fee",
+      "$617"
+     ]
+    ],
+    "how": "Common residential remodels are billed as a flat fee rather than a percentage of value: a kitchen remodel with no structural changes is $617, the same as a bathroom remodel with no structural changes.",
+    "ul": "City of Banning Master Fee Schedule",
+    "u": "https://banningca.gov/DocumentCenter/View/15592/2025_1112-Banning-Master-Fee-Schedule"
+   }
+  ],
+  "people": [
+   {
+    "n": "Matthew Bassi",
+    "t": "Interim Community Development Director",
+    "ph": "(951) 922-3100",
+    "em": "mbassi@banningca.gov"
+   }
+  ],
+  "office": "99 E. Ramsey Street, Banning, CA 92220 (Development Services: Building and Safety, Planning, Engineering). Public counter Monday-Thursday, 8:00 am-12:00 pm.",
+  "links": [
+   {
+    "l": "Community Development (Development Services)",
+    "u": "https://banningca.gov/54/Community-Development",
+    "n": "Planning, Building and Safety, Engineering"
+   },
+   {
+    "l": "Building and Safety Division",
+    "u": "https://www.banningca.gov/71/Building-Safety-Division",
+    "n": "Plan review, permits, inspections"
+   },
+   {
+    "l": "Planning Division",
+    "u": "https://banningca.gov/64/Planning-Division",
+    "n": "Entitlements and zoning"
+   },
+   {
+    "l": "SmartGov Community Portal",
+    "u": "https://ci-banning-ca.smartgovcommunity.com/Public/Home",
+    "n": "Apply, pay, request inspections"
+   },
+   {
+    "l": "Fees",
+    "u": "https://banningca.gov/1022/Fees",
+    "n": "Master Fee Schedule"
+   },
+   {
+    "l": "Applications, Handouts and Procedures",
+    "u": "https://banningca.gov/72/Applications-Handouts-Procedures",
+    "n": "Permit and entitlement forms"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning Division",
+       "n": "Zoning, entitlements, applications",
+       "u": "https://banningca.gov/64/Planning-Division"
+      },
+      {
+       "l": "Applications, Handouts and Procedures",
+       "n": "Entitlement and permit forms",
+       "u": "https://banningca.gov/72/Applications-Handouts-Procedures"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building and Safety Division",
+       "n": "Permits, inspections, plan review",
+       "u": "https://www.banningca.gov/71/Building-Safety-Division"
+      },
+      {
+       "l": "SmartGov Community Portal",
+       "n": "Apply, pay, request inspections",
+       "u": "https://ci-banning-ca.smartgovcommunity.com/Public/Home"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Development Services Department",
+   "u": "https://banningca.gov/54/Community-Development",
+   "g": [
+    {
+     "g": "Leadership",
+     "p": [
+      {
+       "n": "Matthew Bassi",
+       "t": "Interim Community Development Director",
+       "ph": "(951) 922-3100",
+       "em": "mbassi@banningca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety Division",
+     "p": [
+      {
+       "n": "Stefan Chiose",
+       "t": "Contract Building Official",
+       "ph": "951.922.3120",
+       "em": "bo@banningca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Planning Division Counter",
+       "t": "",
+       "ph": "(951) 922-3100",
+       "em": "planning2@banningca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://banningca.gov/54/Community-Development",
+   "https://www.banningca.gov/71/Building-Safety-Division",
+   "https://banningca.gov/64/Planning-Division",
+   "https://banningca.gov/72/Applications-Handouts-Procedures",
+   "https://banningca.gov/804/Inspections",
+   "https://banningca.gov/1022/Fees",
+   "https://banningca.gov/FAQ.aspx?QID=121",
+   "https://banningca.gov/directory.aspx",
+   "https://banningca.gov/DocumentCenter/View/15592/2025_1112-Banning-Master-Fee-Schedule"
+  ],
+  "disqualified": false,
+  "area": "ie",
+  "checked": "2026-12-24"
+ },
+ {
+  "slug": "calimesa",
+  "name": "Calimesa",
+  "full": "City of Calimesa",
+  "region": "ca",
+  "ll": [
+   33.9958,
+   -116.9203
+  ],
+  "aka": [
+   "92320"
+  ],
+  "line": "Calimesa runs permitting through its Community Development Department, which combines Planning, Building and Safety, and Code Enforcement under one in-house director, with permits and inspections handled through the City's OpenGov online portal.",
+  "start": {
+   "l": "Create a free account on the OpenGov Permit Portal",
+   "u": "https://calimesaca.portal.opengov.com/",
+   "s": "OpenGov Community Development Portal"
+  },
+  "facts": {
+   "first": "Call or email the Community Development Department at (909) 795-9801 / Senior Planner Selenne Sevilla, ssevilla@calimesa.gov, ext. 237 to confirm zoning and which permits your project needs",
+   "submit": "OpenGov Permit Portal online, or in person at City Hall, 908 Park Avenue",
+   "account": "Yes - the OpenGov portal requires a free registered account to apply, pay fees, schedule inspections, or track a project",
+   "appt": "Community Development counter open Monday-Thursday, 8:00 am-noon; Building and Safety counter Monday-Thursday, 8:00 am-2:30 pm (closed for lunch 12:00-12:30 pm)"
+  },
+  "stages": [
+   {
+    "t": "Pre-App Question",
+    "who": "Community Development",
+    "do": [
+     "Call or email Community Development to confirm zoning and which permits your project needs",
+     "Ask whether Planning entitlement review applies before Building plan check"
+    ],
+    "you": {
+     "l": "Community Development",
+     "ph": "909-795-9801, ext. 237",
+     "em": "ssevilla@calimesa.gov"
+    },
+    "behind": "Planning staff confirm the zoning designation and flag whether the project needs a Planning entitlement before Building plan check can start.",
+    "get": "Confirmation of required permits and whether Planning review applies",
+    "links": [
+     {
+      "l": "Community Development",
+      "u": "https://www.calimesa.gov/197/Community-Development",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Entitlement",
+    "who": "Planning Division",
+    "do": [
+     "Submit a Development Plan Review, Conditional Use Permit, Variance or other entitlement through the OpenGov Permit Portal, if your project needs one",
+     "Obtain Planning Commission or staff-level approval before Building plan check begins"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "909-795-9801, ext. 237",
+     "em": "ssevilla@calimesa.gov"
+    },
+    "behind": "Planning staff, and for discretionary items the Planning Commission, review the application against the General Plan, Zoning Code, and CEQA requirements.",
+    "get": "An approved entitlement needed before a building permit can be issued",
+    "links": [
+     {
+      "l": "Planning",
+      "u": "https://www.calimesa.gov/172/Planning",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if required",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building and Safety",
+    "do": [
+     "Register for a free OpenGov Permit Portal account",
+     "Upload plans and the application online, or bring them to the City Hall counter",
+     "Pay the initial plan check fee"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "909-795-9801, ext. 226",
+     "em": "buildingtech@calimesa.gov"
+    },
+    "behind": "The Senior Permit Technician logs the application, assigns a permit number, and routes the plan set to the Building Official for review.",
+    "get": "An accepted application with a permit number, routed for plan check",
+    "links": [
+     {
+      "l": "OpenGov Permit Portal",
+      "u": "https://calimesaca.portal.opengov.com/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Residential Dwellings Permit - Plan Review Checklist",
+      "n": "Checklist for a complete residential submittal (PDF)",
+      "u": "https://www.calimesa.gov/DocumentCenter/View/1661"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building and Safety",
+    "do": [
+     "Wait for the Building Official's review",
+     "Respond to plan checker comments and resubmit if needed"
+    ],
+    "you": {
+     "l": "Building Official",
+     "ph": "909-795-9801, ext. 228",
+     "em": "dfredborg@calimesa.gov"
+    },
+    "behind": "The Building Official reviews the plan set against the California Building Standards Code and the City's climatic and geographic design criteria.",
+    "get": "Either approval, or a correction list",
+    "links": [
+     {
+      "l": "Building & Safety",
+      "u": "https://www.calimesa.gov/166/Building-Safety",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Plan check revisions and deferred submittals are billed hourly beyond the initial review.",
+    "forms": []
+   },
+   {
+    "t": "Permit Issuance",
+    "who": "Building and Safety",
+    "do": [
+     "Pay the building permit and plan check fees",
+     "Pick up the issued permit"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "909-795-9801, ext. 226",
+     "em": "buildingtech@calimesa.gov"
+    },
+    "behind": "Once the Building Official approves the plans, Building and Safety issues the permit.",
+    "get": "An issued building permit",
+    "links": [
+     {
+      "l": "Development Impact Fee Transparency",
+      "u": "https://www.calimesa.gov/260/Development-Impact-Fee-Transparency",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building and Safety",
+    "do": [
+     "Schedule each required inspection through the OpenGov portal"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "909-795-9801, ext. 228",
+     "em": "dfredborg@calimesa.gov"
+    },
+    "behind": "The Building Official checks the completed work against the approved plans and the California Building Standards Code at each stage.",
+    "get": "A passed inspection for each stage of construction",
+    "links": [
+     {
+      "l": "OpenGov Permit Portal",
+      "u": "https://calimesaca.portal.opengov.com/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building and Safety",
+    "do": [
+     "Pass the final inspection to close out the permit"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "909-795-9801, ext. 228",
+     "em": "dfredborg@calimesa.gov"
+    },
+    "behind": "The Building Official confirms the finished project matches the approved plans and meets code before closing out the permit.",
+    "get": "A closed-out building permit",
+    "links": [
+     {
+      "l": "OpenGov Permit Portal",
+      "u": "https://calimesaca.portal.opengov.com/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 3,
+    "n": "Building Permit Fee",
+    "amt": "$2,315",
+    "ex": "a new 1,500 sq ft house",
+    "cond": "",
+    "rows": [
+     [
+      "Square footage",
+      "1,000-1,999 sq ft tier (covers 1,500 sq ft)"
+     ],
+     [
+      "Base fee, this tier",
+      "$2,140"
+     ],
+     [
+      "Additional 500 sq ft above 1,000",
+      "5 x $35 = $175"
+     ],
+     [
+      "Total",
+      "$2,315"
+     ]
+    ],
+    "how": "Calimesa charges Residential building permits by square-footage tier rather than by valuation: the 1,000-1,999 sq ft tier has a base fee of $2,140 plus $35 for each additional 100 sq ft above 1,000; a new 1,500 sq ft house adds five of those increments for a total of $2,315.",
+    "ul": "City of Calimesa Master Fee Schedule",
+    "u": "https://www.calimesa.gov/DocumentCenter/View/2362"
+   },
+   {
+    "a": 3,
+    "n": "Building Plan Check Fee",
+    "amt": "$1,504.75",
+    "ex": "a new 1,500 sq ft house (SFR)",
+    "cond": "",
+    "rows": [
+     [
+      "Plan check rate, SFR",
+      "65% of Building Permit Fee"
+     ],
+     [
+      "Building Permit Fee",
+      "$2,315"
+     ],
+     [
+      "Plan Check Fee",
+      "$1,504.75"
+     ]
+    ],
+    "how": "The Master Fee Schedule bills single-family plan check at 65% of the Building Permit Fee (70% for commercial, multi-family, or industrial); for the $2,315 example permit fee that is $1,504.75.",
+    "ul": "City of Calimesa Master Fee Schedule",
+    "u": "https://www.calimesa.gov/DocumentCenter/View/2362"
+   },
+   {
+    "a": 2,
+    "n": "Building Permit Zoning Review",
+    "amt": "$286",
+    "ex": "a residential (SFR) project",
+    "cond": "",
+    "rows": [
+     [
+      "Project type",
+      "Residential (SFR)"
+     ],
+     [
+      "Fee",
+      "$286"
+     ]
+    ],
+    "how": "A separate flat Building Permit Zoning Review fee of $286 applies to residential (SFR) projects ($715 for commercial, multi-family, or industrial) in addition to the Building Permit Fee and Plan Check Fee; a Technology Fee of 5% of the Building Permit Fee and a General Plan Maintenance Fee of 0.670% of the project's declared valuation can also apply and are not folded into this example since the square-footage fee schedule states no valuation.",
+    "ul": "City of Calimesa Master Fee Schedule",
+    "u": "https://www.calimesa.gov/DocumentCenter/View/2362"
+   }
+  ],
+  "people": [
+   {
+    "n": "Kelly Lucia",
+    "t": "Community Development Director",
+    "ph": "909-795-9801, ext. 229",
+    "em": "klucia@calimesa.gov"
+   }
+  ],
+  "office": "908 Park Avenue, Calimesa, CA 92320 (Community Development: Planning, Building and Safety, Code Enforcement). Community Development counter Monday-Thursday, 8:00 am-noon; Building and Safety counter Monday-Thursday, 8:00 am-2:30 pm (closed for lunch 12:00-12:30 pm).",
+  "links": [
+   {
+    "l": "Community Development",
+    "u": "https://www.calimesa.gov/197/Community-Development",
+    "n": "Planning, Building and Safety, Code Enforcement"
+   },
+   {
+    "l": "Building & Safety",
+    "u": "https://www.calimesa.gov/166/Building-Safety",
+    "n": "Plan review, permits, inspections"
+   },
+   {
+    "l": "Planning",
+    "u": "https://www.calimesa.gov/172/Planning",
+    "n": "Entitlements and zoning"
+   },
+   {
+    "l": "OpenGov Permit Portal",
+    "u": "https://calimesaca.portal.opengov.com/",
+    "n": "Apply, pay, schedule inspections"
+   },
+   {
+    "l": "Development Impact Fee Transparency",
+    "u": "https://www.calimesa.gov/260/Development-Impact-Fee-Transparency",
+    "n": "Master Fee Schedule"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning",
+       "n": "Zoning, entitlements, applications",
+       "u": "https://www.calimesa.gov/172/Planning"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Building & Safety",
+       "n": "Permits, inspections, plan review",
+       "u": "https://www.calimesa.gov/166/Building-Safety"
+      },
+      {
+       "l": "OpenGov Permit Portal",
+       "n": "Apply, pay, schedule inspections",
+       "u": "https://calimesaca.portal.opengov.com/"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Community Development Department",
+   "u": "https://www.calimesa.gov/197/Community-Development",
+   "g": [
+    {
+     "g": "Leadership",
+     "p": [
+      {
+       "n": "Kelly Lucia",
+       "t": "Community Development Director",
+       "ph": "909-795-9801, ext. 229",
+       "em": "klucia@calimesa.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Selenne Sevilla",
+       "t": "Senior Planner",
+       "ph": "909-795-9801, ext. 237",
+       "em": "ssevilla@calimesa.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "p": [
+      {
+       "n": "David Fredborg",
+       "t": "Building Official",
+       "ph": "909-795-9801, ext. 228",
+       "em": "dfredborg@calimesa.gov"
+      },
+      {
+       "n": "Virginia Figueroa",
+       "t": "Senior Permit Technician",
+       "ph": "909-795-9801, ext. 226",
+       "em": "buildingtech@calimesa.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://www.calimesa.gov/197/Community-Development",
+   "https://www.calimesa.gov/166/Building-Safety",
+   "https://www.calimesa.gov/172/Planning",
+   "https://www.calimesa.gov/260/Development-Impact-Fee-Transparency",
+   "https://www.calimesa.gov/DocumentCenter/View/2362",
+   "https://www.calimesa.gov/DocumentCenter/View/1661",
+   "https://calimesaca.portal.opengov.com/"
+  ],
+  "disqualified": false,
+  "area": "ie",
+  "checked": "2026-12-24"
+ },
+ {
+  "slug": "moreno-valley",
+  "name": "Moreno Valley",
+  "full": "City of Moreno Valley",
+  "region": "ca",
+  "ll": [
+   33.9425,
+   -117.2297
+  ],
+  "aka": [
+   "92551",
+   "92553",
+   "92555",
+   "92557"
+  ],
+  "line": "Moreno Valley runs permitting through its Community Development Department, which combines Building and Safety, Planning, and Code and Neighborhood Services in-house, with all permit types submitted through the City's SimpliCITY online portal.",
+  "start": {
+   "l": "Create a free account on the SimpliCITY Online Portal",
+   "u": "https://aca-prod.accela.com/MOVAL/Default.aspx",
+   "s": "SimpliCITY (Accela Citizen Access)"
+  },
+  "facts": {
+   "first": "Call or email the Planning Division at (951) 413-3206 / PlanningEmail@moval.org to confirm zoning and which permits your project needs",
+   "submit": "SimpliCITY Online Portal - all permit types must be submitted online, starting as a Building Permit Application (BAP)",
+   "account": "Yes - a free SimpliCITY (Accela) account is required to apply, pay fees, and request inspections",
+   "appt": "Building and Safety main line (951) 413-3350; Planning Division main line (951) 413-3206"
+  },
+  "stages": [
+   {
+    "t": "Pre-App Question",
+    "who": "Planning Division",
+    "do": [
+     "Call or email the Planning Division to confirm zoning and which permits your project needs",
+     "Ask whether a Planning entitlement is required before Building plan check"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "951.413.3206",
+     "em": "PlanningEmail@moval.org"
+    },
+    "behind": "Planning staff confirm the zoning designation and flag whether the project needs a Planning entitlement before Building plan check can start.",
+    "get": "Confirmation of required permits and whether Planning review applies",
+    "links": [
+     {
+      "l": "Community Development",
+      "u": "https://moval.org/cdd/index.html",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Entitlement",
+    "who": "Planning Division",
+    "do": [
+     "Submit a Conditional Use Permit, Plot Plan, or other entitlement through SimpliCITY, if your project needs one",
+     "Obtain staff-level or Planning Commission approval before Building plan check begins"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "951.413.3206",
+     "em": "PlanningEmail@moval.org"
+    },
+    "behind": "Planning staff, and for discretionary items the Planning Commission, review the application against the General Plan and Zoning Code.",
+    "get": "An approved entitlement needed before a building permit can be issued",
+    "links": [
+     {
+      "l": "Planning & Impact Fees",
+      "u": "https://moval.org/cdd/documents/index-fees.html",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "if required",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Submit to Building",
+    "who": "Building and Safety",
+    "do": [
+     "Register for a free SimpliCITY account",
+     "Apply online as a Building Permit Application (BAP) - all permit types start this way",
+     "Pay the initial plan check fee"
+    ],
+    "you": {
+     "l": "Building and Safety Division",
+     "ph": "951.413.3350",
+     "em": "building@moval.org"
+    },
+    "behind": "Permit technicians log the application, assign a permit number, and route the plan set to Building and Safety for review.",
+    "get": "An accepted application with a permit number, routed for plan check",
+    "links": [
+     {
+      "l": "SimpliCITY Online Portal",
+      "u": "https://aca-prod.accela.com/MOVAL/Default.aspx",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building and Safety",
+    "do": [
+     "Wait for Building and Safety's review",
+     "Respond to plan checker comments and resubmit if needed"
+    ],
+    "you": {
+     "l": "Building Division Manager",
+     "ph": "951.413.3359",
+     "em": "building@moval.org"
+    },
+    "behind": "Building and Safety staff, led by the Building Division Manager, review the plan set against the California Building Standards Code.",
+    "get": "Either approval, or a correction list",
+    "links": [
+     {
+      "l": "Permitting Process Overview",
+      "u": "https://moval.org/cdd/services/permits-new.html",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Permit Issuance",
+    "who": "Building and Safety",
+    "do": [
+     "Pay the building permit and plan check fees",
+     "Pick up the issued permit"
+    ],
+    "you": {
+     "l": "Building and Safety Division",
+     "ph": "951.413.3350",
+     "em": "permitcounter@moval.org"
+    },
+    "behind": "Once Building and Safety approves the plans, the permit counter issues the permit.",
+    "get": "An issued building permit",
+    "links": [
+     {
+      "l": "Building and Safety Fees Schedule",
+      "u": "https://moval.org/departments/financial-mgmt-svcs/fin-pdf/FeeSchedule.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building and Safety",
+    "do": [
+     "Schedule each required inspection through SimpliCITY"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "951.413.3350",
+     "em": "buildinginspections@moval.org"
+    },
+    "behind": "Building inspectors check the completed work against the approved plans and the California Building Standards Code at each stage.",
+    "get": "A passed inspection for each stage of construction",
+    "links": [
+     {
+      "l": "SimpliCITY Online Portal",
+      "u": "https://aca-prod.accela.com/MOVAL/Default.aspx",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building and Safety",
+    "do": [
+     "Pass the final inspection to close out the permit"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "951.413.3350",
+     "em": "buildinginspections@moval.org"
+    },
+    "behind": "An inspector confirms the finished project matches the approved plans and meets code before closing out the permit.",
+    "get": "A closed-out building permit",
+    "links": [
+     {
+      "l": "SimpliCITY Online Portal",
+      "u": "https://aca-prod.accela.com/MOVAL/Default.aspx",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "fees": [
+   {
+    "a": 3,
+    "n": "Building Permit Fee",
+    "amt": "$1,845",
+    "ex": "a new 1,500 sq ft house",
+    "cond": "",
+    "rows": [
+     [
+      "Construction type",
+      "IIIB / VA / VB (standard wood frame)"
+     ],
+     [
+      "Square footage tier",
+      "1,500-1,999 sq ft"
+     ],
+     [
+      "Inspection fee, this tier",
+      "$1,845"
+     ]
+    ],
+    "how": "Moreno Valley's Building and Safety Fees Schedule prices One and Two Family Dwellings (new construction) by square-footage tier and construction type rather than by valuation; for the standard wood-frame construction type (IIIB/VA/VB) that nearly all new single-family homes use, the 1,500-1,999 sq ft tier has an Inspection fee of $1,845, which covers the building permit and inspections.",
+    "ul": "City of Moreno Valley Fee Schedule (Building and Safety)",
+    "u": "https://moval.org/departments/financial-mgmt-svcs/fin-pdf/FeeSchedule.pdf#page=10"
+   },
+   {
+    "a": 3,
+    "n": "Building Plan Check Fee",
+    "amt": "$1,850",
+    "ex": "a new 1,500 sq ft house",
+    "cond": "",
+    "rows": [
+     [
+      "Construction type",
+      "IIIB / VA / VB (standard wood frame)"
+     ],
+     [
+      "Square footage tier",
+      "1,500-1,999 sq ft"
+     ],
+     [
+      "Plan Check fee, this tier",
+      "$1,850"
+     ]
+    ],
+    "how": "The same One and Two Family Dwellings table prices Plan Check separately from Inspection; the 1,500-1,999 sq ft tier for standard wood-frame construction has a Plan Check fee of $1,850.",
+    "ul": "City of Moreno Valley Fee Schedule (Building and Safety)",
+    "u": "https://moval.org/departments/financial-mgmt-svcs/fin-pdf/FeeSchedule.pdf#page=10"
+   }
+  ],
+  "people": [
+   {
+    "n": "Angelica Frausto-Lupo",
+    "t": "Community Development Director",
+    "ph": "951.413.3215",
+    "em": "cddadminstaff@moval.org"
+   }
+  ],
+  "office": "14177 Frederick St., Moreno Valley, CA 92552 (Moreno Valley City Hall - Community Development: Planning, Building and Safety, Code and Neighborhood Services). Monday-Thursday 7:30 am-5:30 pm, Friday 7:30 am-4:30 pm; main line 951-413-3310.",
+  "links": [
+   {
+    "l": "Community Development",
+    "u": "https://moval.org/cdd/index.html",
+    "n": "Planning, Building and Safety, Code and Neighborhood Services"
+   },
+   {
+    "l": "Permitting Process Overview",
+    "u": "https://moval.org/cdd/services/permits-new.html",
+    "n": "Permit types and SimpliCITY"
+   },
+   {
+    "l": "Department Contacts",
+    "u": "https://moval.org/cdd/department/about-contacts.html",
+    "n": "Staff directory"
+   },
+   {
+    "l": "SimpliCITY Online Portal",
+    "u": "https://aca-prod.accela.com/MOVAL/Default.aspx",
+    "n": "Apply, pay, schedule inspections"
+   },
+   {
+    "l": "Fees",
+    "u": "https://moval.org/cdd/documents/index-fees.html",
+    "n": "Fee schedules by division"
+   }
+  ],
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Fees",
+       "n": "Planning Fees Schedule",
+       "u": "https://moval.org/cdd/documents/index-fees.html"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Permitting Process Overview",
+       "n": "Permit types, SimpliCITY",
+       "u": "https://moval.org/cdd/services/permits-new.html"
+      },
+      {
+       "l": "SimpliCITY Online Portal",
+       "n": "Apply, pay, schedule inspections",
+       "u": "https://aca-prod.accela.com/MOVAL/Default.aspx"
+      }
+     ]
+    }
+   ]
+  },
+  "dir": {
+   "t": "Community Development Department",
+   "u": "https://moval.org/cdd/department/about-contacts.html",
+   "g": [
+    {
+     "g": "Leadership",
+     "p": [
+      {
+       "n": "Angelica Frausto-Lupo",
+       "t": "Community Development Director",
+       "ph": "951.413.3215",
+       "em": "cddadminstaff@moval.org"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety Division",
+     "p": [
+      {
+       "n": "James Verdugo",
+       "t": "Building Division Manager / Official",
+       "ph": "951.413.3359",
+       "em": "building@moval.org"
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Sergio Madera",
+       "t": "Planning Division Manager",
+       "ph": "951.413.3227",
+       "em": "PlanningEmail@moval.org"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   "https://moval.org/cdd/index.html",
+   "https://moval.org/cdd/services/permits-new.html",
+   "https://moval.org/cdd/department/about-contacts.html",
+   "https://moval.org/cdd/documents/index-fees.html",
+   "https://moval.org/departments/financial-mgmt-svcs/fin-pdf/FeeSchedule.pdf",
+   "https://aca-prod.accela.com/MOVAL/Default.aspx",
+   "https://moval.org/cdd/nav/footer-1.html"
+  ],
+  "disqualified": false,
+  "area": "ie",
+  "checked": "2026-12-24"
  }
 ]
