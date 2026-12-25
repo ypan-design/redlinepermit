@@ -14182,5 +14182,850 @@
   "disqualified": false,
   "area": "ie",
   "checked": "2026-12-24"
+ },
+ {
+  "slug": "laguna-niguel",
+  "name": "Laguna Niguel",
+  "full": "City of Laguna Niguel",
+  "region": "ca",
+  "area": "oc",
+  "ll": [
+   33.5225,
+   -117.7075
+  ],
+  "aka": [
+   "92677"
+  ],
+  "line": "Submittal is online only, through the city's own Permit Center, and most plans go to Building and Planning at the same time rather than one after another.",
+  "start": {
+   "l": "Register on the Online Permit Center",
+   "u": "https://cityoflagunaniguel.org/644/Building-Permit",
+   "s": "cityoflagunaniguel.org/css"
+  },
+  "facts": {
+   "first": "Community Development, Planning & Zoning",
+   "submit": "Online Permit Center (account required)",
+   "account": "Free account at the Online Permit Center",
+   "appt": "None listed. Call (949) 362-4300"
+  },
+  "stages": [
+   {
+    "t": "Pre-app meeting",
+    "who": "Community Development",
+    "do": [
+     "Call or email Planning to ask about zoning, setbacks and what your project needs.",
+     "Request a predevelopment meeting for anything unusual."
+    ],
+    "you": {
+     "l": "Planning & Zoning counter",
+     "ph": "(949) 362-4300",
+     "em": "planning@cityoflagunaniguel.org"
+    },
+    "behind": "A planner gives informal guidance; there is no separate paid zoning-verification product.",
+    "get": "A sense of which review path and forms your project needs.",
+    "links": [
+     {
+      "l": "Developer Resources",
+      "u": "https://cityoflagunaniguel.org/1773/Developer-Resources",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Create account",
+    "who": "You",
+    "do": [
+     "Register at the Online Permit Center with your email, name and phone.",
+     "Verify your email with the code the system sends."
+    ],
+    "you": {
+     "l": "Online Permit Center support",
+     "ph": "(949) 362-4360",
+     "em": "bpermit@cityoflagunaniguel.org"
+    },
+    "behind": "The account is how every reviewer and the applicant track one file.",
+    "get": "Access to apply, pay fees and schedule inspections online.",
+    "links": [
+     {
+      "l": "Online Permit Center",
+      "u": "https://www.cityoflagunaniguel.org/DocumentCenter/View/29027/Online-Permit-Center-Application-Instructionspdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit online",
+    "who": "You",
+    "do": [
+     "Pick the permit type, enter the address and project valuation.",
+     "Upload the plan set and required forms and submit."
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(949) 362-4360",
+     "em": "bpermit@cityoflagunaniguel.org"
+    },
+    "behind": "Staff screen the submittal for completeness before it is routed.",
+    "get": "A case number and a submittal routed to every reviewing division.",
+    "links": [
+     {
+      "l": "Plan Check Submittal Requirements",
+      "u": "https://cityoflagunaniguel.org/1670/Plan-Check-Submittal-Requirements",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Residential Building Permit Application (PDF)",
+      "n": "Form 123",
+      "u": "https://www.cityoflagunaniguel.org/DocumentCenter/View/22687/123---Residential-Building-Permit-Application"
+     }
+    ]
+   },
+   {
+    "t": "Plan check",
+    "who": "Building and Planning",
+    "do": [
+     "Wait for comments from every division reviewing the set."
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(949) 362-4360",
+     "em": "bpermit@cityoflagunaniguel.org"
+    },
+    "behind": "Building and Planning review together; Grading, Public Works, OCFA and other agencies join if your project needs them.",
+    "get": "A correction list, or approval.",
+    "links": [],
+    "time": "10 business days for the first review, 5 for each resubmittal",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Grading",
+     "Fire"
+    ],
+    "tip": "Outside agencies like your HOA, the water district or OCFA can also have to sign off before the City issues the permit."
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then every division",
+    "do": [
+     "Revise the plans for every comment.",
+     "Upload at least three sets with the resubmittal."
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(949) 362-4360",
+     "em": "bpermit@cityoflagunaniguel.org"
+    },
+    "behind": "Only the divisions with open comments look at the resubmittal, but all must clear it.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Discretionary review",
+    "who": "Planning Commission or Council",
+    "do": [
+     "Attend a public hearing if your project needs a use permit, variance or site development permit."
+    ],
+    "you": {
+     "l": "Planning & Zoning counter",
+     "ph": "(949) 362-4300",
+     "em": "planning@cityoflagunaniguel.org"
+    },
+    "behind": "Most single-family projects skip this; it applies to discretionary entitlements.",
+    "get": "A recorded approval before plan check can finish.",
+    "links": [
+     {
+      "l": "Applications and Handouts",
+      "u": "https://cityoflagunaniguel.org/1635/Applications-and-Handouts",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Only for discretionary projects",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay fees",
+    "who": "You",
+    "do": [
+     "Pay the plan check and permit fees online or at the counter."
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(949) 362-4360",
+     "em": "bpermit@cityoflagunaniguel.org"
+    },
+    "behind": "A technician issues the permit once every division has approved and fees are paid.",
+    "get": "An issued permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building & Safety",
+    "do": [
+     "Schedule each inspection online as work reaches that stage."
+    ],
+    "you": {
+     "l": "Inspection scheduling",
+     "ph": "(949) 362-4381",
+     "em": "bpermit@cityoflagunaniguel.org"
+    },
+    "behind": "An inspector checks each phase of work against the approved plans.",
+    "get": "A signed card for each inspection.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Final sign-off",
+    "who": "Building & Safety",
+    "do": [
+     "Pass the final inspection to close out the permit."
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(949) 362-4360",
+     "em": "bpermit@cityoflagunaniguel.org"
+    },
+    "behind": "New structures get a Certificate of Occupancy; most residential work ends with a signed final card.",
+    "get": "A closed permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Jonathan Orduna",
+    "t": "Community Development Director",
+    "ph": "(949) 362-4357",
+    "em": "jorduna@cityoflagunaniguel.org"
+   },
+   {
+    "n": "Katie Crockett",
+    "t": "Planning Manager",
+    "ph": "(949) 362-4363",
+    "em": "KCrockett@cityoflagunaniguel.org"
+   },
+   {
+    "n": "Ted Halsey",
+    "t": "Building Official",
+    "ph": "(949) 362-4326",
+    "em": "thalsey@cityoflagunaniguel.org"
+   }
+  ],
+  "office": "30111 Crown Valley Parkway, Laguna Niguel, CA 92677 · Mon-Fri 8am-5pm, public counters 8am-4pm",
+  "links": [
+   {
+    "l": "Online Permit Center",
+    "u": "https://cityoflagunaniguel.org/1266/New-Permit-System",
+    "n": "Apply, pay fees and schedule inspections"
+   },
+   {
+    "l": "Applications and Handouts",
+    "u": "https://cityoflagunaniguel.org/1635/Applications-and-Handouts",
+    "n": "Planning forms"
+   },
+   {
+    "l": "Consolidated Master Fee Schedule",
+    "u": "https://www.cityoflagunaniguel.org/DocumentCenter/View/28522/Consolidated-Master-Fee-Schedule",
+    "n": ""
+   }
+  ],
+  "sources": [
+   "https://cityoflagunaniguel.org/113/Building-Safety",
+   "https://cityoflagunaniguel.org/644/Building-Permit",
+   "https://cityoflagunaniguel.org/1670/Plan-Check-Submittal-Requirements",
+   "https://cityoflagunaniguel.org/m/directory/department?did=69",
+   "https://cityoflagunaniguel.org/m/directory/department?did=85",
+   "https://cityoflagunaniguel.org/m/directory/department?did=82",
+   "https://cityoflagunaniguel.org/m/directory/department?did=74",
+   "https://cityoflagunaniguel.org/855/Administration",
+   "https://cityoflagunaniguel.org/1773/Developer-Resources",
+   "https://www.cityoflagunaniguel.org/DocumentCenter/View/28522/Consolidated-Master-Fee-Schedule",
+   "https://cityoflagunaniguel.org/DocumentCenter/View/26171/AB-2234---City-of-Laguna-Niguel-Plan-Check-Submittal-Requirements",
+   "https://www.cityoflagunaniguel.org/DocumentCenter/View/29027/Online-Permit-Center-Application-Instructionspdf",
+   "https://cityoflagunaniguel.org/1635/Applications-and-Handouts",
+   "https://www.cityoflagunaniguel.org/DocumentCenter/View/22687/123---Residential-Building-Permit-Application"
+  ],
+  "checked": "2026-12-25",
+  "fees": [
+   {
+    "a": 3,
+    "n": "Plan check and permit fee",
+    "amt": "$3,890.94",
+    "ex": "For a new $300,000 single-family house",
+    "cond": "",
+    "rows": [
+     [
+      "Plan check fee",
+      "$1,585.85"
+     ],
+     [
+      "Permit fee",
+      "$2,265.50"
+     ],
+     [
+      "Issuance fee",
+      "$39.59"
+     ]
+    ],
+    "how": "The City's fee schedule uses $1,000 valuation bands. A new home valued at $300,000 falls in the $299,000.01-$300,000.00 band, which sets these three amounts. Technology and General Plan cost-recovery surcharges of 2% each, a $1 per $25,000 state fee and a $4 disability-access fee are added on top.",
+    "ul": "Consolidated Master Fee Schedule",
+    "u": "https://www.cityoflagunaniguel.org/DocumentCenter/View/28522/Consolidated-Master-Fee-Schedule"
+   }
+  ],
+  "dir": {
+   "t": "Community Development directory",
+   "u": "https://cityoflagunaniguel.org/directory.aspx",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Jonathan Orduna",
+       "t": "Community Development Director",
+       "ph": "(949) 362-4357",
+       "em": "jorduna@cityoflagunaniguel.org"
+      },
+      {
+       "n": "John Morgan",
+       "t": "Deputy Community Development Director",
+       "ph": "(949) 362-4332",
+       "em": "jmorgan@cityoflagunaniguel.org"
+      },
+      {
+       "n": "Hannah Tamaddon",
+       "t": "Management Analyst",
+       "ph": "(949) 362-4315",
+       "em": "htamaddon@cityoflagunaniguel.org"
+      }
+     ]
+    },
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Katie Crockett",
+       "t": "Planning Manager",
+       "ph": "(949) 362-4363",
+       "em": "KCrockett@cityoflagunaniguel.org"
+      },
+      {
+       "n": "Erich List",
+       "t": "Senior Planner",
+       "ph": "(949) 362-4322",
+       "em": "elist@cityoflagunaniguel.org"
+      },
+      {
+       "n": "Kyle Webber",
+       "t": "Senior Planner",
+       "ph": "(949) 362-4311",
+       "em": "kwebber@cityoflagunaniguel.org"
+      },
+      {
+       "n": "Daniel Kesicbasian",
+       "t": "Associate Planner",
+       "ph": "(949) 362-4396",
+       "em": "DKesicbasian@cityoflagunaniguel.org"
+      },
+      {
+       "n": "Genna Smith",
+       "t": "Assistant Planner",
+       "ph": "(949) 362-4327",
+       "em": "GSmith@cityoflagunaniguel.org"
+      }
+     ]
+    },
+    {
+     "g": "Building & Safety",
+     "p": [
+      {
+       "n": "Ted Halsey",
+       "t": "Building Official",
+       "ph": "(949) 362-4326",
+       "em": "thalsey@cityoflagunaniguel.org"
+      },
+      {
+       "n": "Wendy Martinez",
+       "t": "Permit Technician",
+       "ph": "(949) 362-4059",
+       "em": "wmartinez@cityoflagunaniguel.org"
+      },
+      {
+       "n": "Donna Molina",
+       "t": "Permit Technician",
+       "ph": "(949) 362-4046",
+       "em": "dmolina@cityoflagunaniguel.org"
+      }
+     ]
+    },
+    {
+     "g": "Engineering",
+     "p": [
+      {
+       "n": "Kathy Kelley",
+       "t": "Engineering Services Manager",
+       "ph": "(949) 362-4341",
+       "em": "kkelley@cityoflagunaniguel.org"
+      },
+      {
+       "n": "Jason Jung",
+       "t": "Principal Civil Engineer",
+       "ph": "(949) 362-4317",
+       "em": "jjung@cityoflagunaniguel.org"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    3,
+    7
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Discretionary Permit Application Packet (PDF)",
+       "n": "Form 201",
+       "u": "https://www.cityoflagunaniguel.org/DocumentCenter/View/22657/201---Discretionary-Permit-Application-Packet"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Residential Building Permit Application (PDF)",
+       "n": "Form 123",
+       "u": "https://www.cityoflagunaniguel.org/DocumentCenter/View/22687/123---Residential-Building-Permit-Application"
+      },
+      {
+       "l": "Commercial Building Permit Application (PDF)",
+       "n": "Form 124",
+       "u": "https://www.cityoflagunaniguel.org/DocumentCenter/View/22688/124---Commercial-Building-Permit-Application"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "corona",
+  "name": "Corona",
+  "full": "City of Corona",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.8753,
+   -117.5664
+  ],
+  "aka": [
+   "92879",
+   "92880",
+   "92881",
+   "92882",
+   "92883"
+  ],
+  "line": "Plans go in through eTRAKiT, and building fees are set by square footage and construction type rather than by project valuation.",
+  "start": {
+   "l": "Apply through eTRAKiT",
+   "u": "https://coronaca.gov/departments/building-division",
+   "s": "etrakit.coronaca.gov"
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "eTRAKiT (account required)",
+   "account": "Free eTRAKiT account",
+   "appt": "None listed. Call (951) 736-2262"
+  },
+  "stages": [
+   {
+    "t": "Check zoning",
+    "who": "Planning Division",
+    "do": [
+     "Call or email the Planning counter to confirm zoning and standards for your lot.",
+     "Ask whether your project needs a discretionary review."
+    ],
+    "you": {
+     "l": "Planning Division counter",
+     "ph": "(951) 736-2262",
+     "em": "PlanDev@CoronaCA.gov"
+    },
+    "behind": "A planner checks zoning before you draw plans, for free.",
+    "get": "Confirmation of what your project needs before you apply.",
+    "links": [
+     {
+      "l": "Introduction to Planning guide",
+      "u": "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/6750eef141169a72da744dd3_General%20Information.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Create account",
+    "who": "You",
+    "do": [
+     "Register for an eTRAKiT account to apply, check status and pay fees online."
+    ],
+    "you": {
+     "l": "Building Division counter",
+     "ph": "(951) 736-2250",
+     "em": "BuildingPlanCheck@CoronaCA.gov"
+    },
+    "behind": "eTRAKiT is the City's system for permit applications, plan check status and inspections.",
+    "get": "Access to apply online.",
+    "links": [
+     {
+      "l": "Building Division",
+      "u": "https://coronaca.gov/departments/building-division",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Discretionary review",
+    "who": "Project & Environmental Review Committee",
+    "do": [
+     "Submit a Development Plan Review application if your project is new or substantially modified commercial, industrial or multifamily work."
+    ],
+    "you": {
+     "l": "Planning Division counter",
+     "ph": "(951) 736-2262",
+     "em": "PlanDev@CoronaCA.gov"
+    },
+    "behind": "Applications are due by noon Thursday; staff check completeness that week, then route for review.",
+    "get": "A staff or Planning & Housing Commission decision before building plan check can begin.",
+    "links": [
+     {
+      "l": "Planning Process Flow-Chart",
+      "u": "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/679a7d58df2255da7e4452be_Planning%20Process%20Flow-Chart.pdf",
+      "n": ""
+     }
+    ],
+    "time": "About 20 working days for straightforward administrative review",
+    "cond": "Not needed for most houses",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit to Building",
+    "who": "You",
+    "do": [
+     "Apply through eTRAKiT with the Permit Application Form and required checklists.",
+     "Pay the plan check fee."
+    ],
+    "you": {
+     "l": "Building Division counter",
+     "ph": "(951) 736-2250",
+     "em": "BuildingPlanCheck@CoronaCA.gov"
+    },
+    "behind": "A single-family house on an already-zoned lot usually goes straight here, skipping discretionary review.",
+    "get": "A case number and a submittal routed to every reviewing department.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Permit Application Form (PDF)",
+      "n": "Updated building permit application",
+      "u": "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/65c14b7f0d8a116cdd437bf1_75ddaa29900b8234649da669eaad7da7_Permit%20Application%20%28Updated%29.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Plan check",
+    "who": "Building and other departments",
+    "do": [
+     "Wait for comments from Building, Fire and any other reviewing agency your project needs."
+    ],
+    "you": {
+     "l": "Building Division counter",
+     "ph": "(951) 736-2250",
+     "em": "BuildingPlanCheck@CoronaCA.gov"
+    },
+    "behind": "Fire, Riverside County Environmental Health (for food facilities) and Corona Utilities can also review, depending on the project.",
+    "get": "A correction list, or approval, aiming for approval by the third review.",
+    "links": [],
+    "time": "10 business days for the first review, 5 for each resubmittal",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Fire",
+     "Utilities"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "You, then Building",
+    "do": [
+     "Revise the plans for every comment and resubmit through eTRAKiT."
+    ],
+    "you": {
+     "l": "Building Division counter",
+     "ph": "(951) 736-2250",
+     "em": "BuildingPlanCheck@CoronaCA.gov"
+    },
+    "behind": "Each resubmittal is checked again by the departments that had comments.",
+    "get": "Another round, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay and issue",
+    "who": "You",
+    "do": [
+     "Pay the plan check and permit fees.",
+     "Schedule a pre-construction meeting for new construction."
+    ],
+    "you": {
+     "l": "Building Division counter",
+     "ph": "(951) 736-2250",
+     "em": "BuildingInspection@CoronaCA.gov"
+    },
+    "behind": "Allow up to 3 business days for the permit to be issued after approval.",
+    "get": "An issued permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Division",
+    "do": [
+     "Schedule each inspection through eTRAKiT, Monday-Thursday, with one business day's notice."
+    ],
+    "you": {
+     "l": "Building Division counter",
+     "ph": "(951) 736-2250",
+     "em": "BuildingInspection@CoronaCA.gov"
+    },
+    "behind": "A Friday inspection is possible only for a hardship, requested by 5pm Wednesday.",
+    "get": "A signed card for each inspection.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Final sign-off",
+    "who": "Building Division",
+    "do": [
+     "Pass the final inspection to close out the permit."
+    ],
+    "you": {
+     "l": "Building Division counter",
+     "ph": "(951) 736-2250",
+     "em": "BuildingInspection@CoronaCA.gov"
+    },
+    "behind": "New or substantially modified commercial space needs a Planning-approved Certificate of Occupancy.",
+    "get": "A closed permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Joel Belding",
+    "t": "Planning and Development Director",
+    "ph": "(951) 736-2297",
+    "em": "Joel.Belding@CoronaCA.gov"
+   },
+   {
+    "n": "Rocio Lopez",
+    "t": "Senior Planner",
+    "ph": "(951) 736-2293",
+    "em": ""
+   }
+  ],
+  "office": "400 S. Vicentia Ave., Suite 120, Corona, CA 92880 · Mon-Thu 7am-6pm, closed Friday",
+  "links": [
+   {
+    "l": "eTRAKiT",
+    "u": "https://coronaca.gov/departments/building-division",
+    "n": "Apply, check status, schedule inspections"
+   },
+   {
+    "l": "Planning Division applications",
+    "u": "https://coronaca.gov/departments/planning-and-development/planning-division/applications",
+    "n": ""
+   },
+   {
+    "l": "Online fee estimator",
+    "u": "https://buildingfees.coronaca.gov/",
+    "n": ""
+   }
+  ],
+  "sources": [
+   "https://coronaca.gov/departments/economic-development/meet-the-team",
+   "https://coronaca.gov/departments/building-division",
+   "https://coronaca.gov/departments/planning-and-development",
+   "https://coronaca.gov/departments/planning-and-development/planning-division",
+   "https://coronaca.gov/departments/planning-and-development/planning-division/applications",
+   "https://coronaca.gov/departments/planning-and-development/development-services",
+   "https://coronaca.gov/departments/building-division/applications-and-general-forms",
+   "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/679a7d58df2255da7e4452be_Planning%20Process%20Flow-Chart.pdf",
+   "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/6750eef141169a72da744dd3_General%20Information.pdf",
+   "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/65c14b7f0d8a116cdd437bf1_75ddaa29900b8234649da669eaad7da7_Permit%20Application%20%28Updated%29.pdf",
+   "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/6ac53e812e18ffda9d95f994_Building%20Table%20A%20per%20sq%20ft.pdf",
+   "https://buildingfees.coronaca.gov/",
+   "https://ceqanet.lci.ca.gov/2026030378"
+  ],
+  "checked": "2026-12-25",
+  "fees": [
+   {
+    "a": 4,
+    "n": "Building permit fee",
+    "amt": "Set by schedule",
+    "ex": "Corona charges by square footage, occupancy group and construction type, not by project valuation",
+    "cond": "",
+    "rows": [
+     [
+      "Plan check",
+      "Includes up to 3 reviews"
+     ],
+     [
+      "Inspection",
+      "Billed separately by square footage"
+     ],
+     [
+      "Shell buildings",
+      "70% of the full fee"
+     ]
+    ],
+    "how": "Table A sets a base fee per size tier plus an added amount per 100 square feet, split by occupancy group (for example R-3 single family) and construction type. Call the Building Division or use the online fee estimator with your square footage and construction type for an exact number.",
+    "ul": "Table A - New Construction fee schedule",
+    "u": "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/6ac53e812e18ffda9d95f994_Building%20Table%20A%20per%20sq%20ft.pdf"
+   }
+  ],
+  "dir": {
+   "t": "Planning and Development directory",
+   "u": "https://coronaca.gov/departments/economic-development/meet-the-team",
+   "g": [
+    {
+     "g": "Planning and Development",
+     "p": [
+      {
+       "n": "Joel Belding",
+       "t": "Planning and Development Director",
+       "ph": "(951) 736-2297",
+       "em": "Joel.Belding@CoronaCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Economic Development",
+     "p": [
+      {
+       "n": "Ashley Zaragoza",
+       "t": "Economic Development Manager",
+       "ph": "(951) 279-3519",
+       "em": "Ashley.Zaragoza@CoronaCA.gov"
+      },
+      {
+       "n": "Elisa Laurel",
+       "t": "Economic Development Administrator",
+       "ph": "(951) 736-2295",
+       "em": "Elisa.Laurel@CoronaCA.gov"
+      },
+      {
+       "n": "Teresa Maryanski",
+       "t": "Economic Development Administrator",
+       "ph": "(951) 279-3679",
+       "em": "Teresa.Maryanski@CoronaCA.gov"
+      },
+      {
+       "n": "Mariam Rojo",
+       "t": "Management Analyst II",
+       "ph": "(951) 739-4946",
+       "em": "Mariam.Rojo@CoronaCA.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    4,
+    7
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Planning Division applications",
+       "n": "Project-specific forms index",
+       "u": "https://coronaca.gov/departments/planning-and-development/planning-division/applications"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Permit Application Form (PDF)",
+       "n": "Updated building permit application",
+       "u": "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/65c14b7f0d8a116cdd437bf1_75ddaa29900b8234649da669eaad7da7_Permit%20Application%20%28Updated%29.pdf"
+      },
+      {
+       "l": "Construction Permit Application (PDF)",
+       "n": "",
+       "u": "https://cdn.prod.website-files.com/65799af8ef225180fdf1ba2e/67e1df3842e6ac8872faa5b6_CONSTRUCTION%20PERMIT%20APPLICATION.pdf"
+      }
+     ]
+    }
+   ]
+  }
  }
 ]
