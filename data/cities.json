@@ -15027,5 +15027,2741 @@
     }
    ]
   }
+ },
+ {
+  "slug": "canyon-lake",
+  "name": "Canyon Lake",
+  "full": "City of Canyon Lake",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.6783,
+   -117.2636
+  ],
+  "aka": [
+   "92587"
+  ],
+  "line": "Canyon Lake's own Building & Safety Division runs plan check and inspections through an iWorQ permit portal, while Planning is handled by a contracted planner at planning@canyonlakeca.gov and right of way work goes to the city's contract engineer, Interwest Consulting Group.",
+  "start": {
+   "l": "Apply through the City's permit portal",
+   "u": "https://canyonlakeca.portal.iworq.net/portalhome/canyonlakeca",
+   "s": "canyonlakeca.portal.iworq.net"
+  },
+  "facts": {
+   "first": "Planning Division (zoning check) for discretionary or unclear projects, otherwise go straight to the Building & Safety Division",
+   "submit": "Online through the City's iWorQ permit portal (separate Owner Builder and Contractor logins); building forms and plans are uploaded there",
+   "account": "A free Owner Builder or Contractor account on the City's iWorQ portal",
+   "appt": "None listed. Call (951) 244-2955. Building Official/Senior Building Inspector counter hours are 8-9 a.m. and 1-4 p.m., by appointment only"
+  },
+  "stages": [
+   {
+    "t": "Check Zoning",
+    "who": "Planning Division (contracted planner)",
+    "do": [
+     "Email planning@canyonlakeca.gov or call (951) 244-2955 to confirm zoning, setbacks and allowed use",
+     "Submit the Pre-Application Review Form for a complex or unclear project",
+     "Ask whether your lot needs Property Owners Association approval before the City will take your application"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 244-2955",
+     "em": "planning@canyonlakeca.gov"
+    },
+    "behind": "The City's contracted planner checks your address against the zoning and land use maps and flags any setback, height or Specific Plan issues before you spend money on full plans.",
+    "get": "A read on what the zoning allows and whether your project needs a discretionary approval (conditional use permit, variance, etc.) before it can go to building plan check.",
+    "links": [
+     {
+      "l": "Pre-Application Review Form (PDF)",
+      "u": "https://www.canyonlakeca.gov/vertical/sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Pre-Application_Review_Form.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Call before you draw full plans. The Planning Division adopted Riverside County's 1990 zoning code with amendments since, and the City does not keep a single consolidated version online.",
+    "forms": [
+     {
+      "l": "Pre-Application Review Form (PDF)",
+      "n": "Optional pre-check of zoning and site constraints",
+      "u": "https://www.canyonlakeca.gov/vertical/sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Pre-Application_Review_Form.pdf"
+     },
+     {
+      "l": "Project Application Form (PDF)",
+      "n": "General planning application cover sheet",
+      "u": "https://www.canyonlakeca.gov/vertical/sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Project_Application_Form.pdf"
+     }
+    ]
+   },
+   {
+    "t": "POA Review",
+    "who": "Canyon Lake Property Owners Association (private entity, not a City office)",
+    "do": [
+     "Submit your plans to the POA for architectural approval",
+     "Get the POA's written approval before you apply to the City"
+    ],
+    "you": {
+     "l": "Not handled by the City of Canyon Lake",
+     "ph": "",
+     "em": ""
+    },
+    "behind": "Most Canyon Lake parcels sit inside the gated, deed-restricted community run by the POA, a private entity separate from city government. The City's own Permit-Ready ADU page lists POA approval as part of a complete building submission.",
+    "get": "A POA approval record to attach to your City permit application.",
+    "links": [],
+    "time": "",
+    "cond": "Required on most CL lots",
+    "fan": [],
+    "tip": "The City's General FAQ page is explicit that the POA is a private entity, separate from the elected City Council.",
+    "forms": []
+   },
+   {
+    "t": "Submit Application",
+    "who": "Building & Safety Division",
+    "do": [
+     "Create an Owner Builder or Contractor account on the iWorQ portal",
+     "Upload stamped, to-scale plans, structural calculations and a Title 24 energy report",
+     "Pay the standard building permit processing fee to open the application"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "(951) 244-2955",
+     "em": ""
+    },
+    "behind": "Counter staff log the application in iWorQ, check that required stamps, signatures and the energy report are attached, and route complete submittals into plan check.",
+    "get": "A submitted application you can track by number in the portal.",
+    "links": [
+     {
+      "l": "Owner Builder Portal",
+      "u": "https://canyonlkca.portal.iworq.net/portalhome/canyonlkca",
+      "n": ""
+     },
+     {
+      "l": "Contractor Portal",
+      "u": "https://canyonlakeca.portal.iworq.net/portalhome/canyonlakeca",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Application for Building Permit (PDF)",
+      "n": "Base building permit application",
+      "u": "https://canyonlakeca.govoffice3.com/uploads/dm/12712/APPLICATION_FOR_BUILDING_PERMIT.pdf"
+     },
+     {
+      "l": "Plan Review Checklist (PDF)",
+      "n": "New development submittal requirements",
+      "u": "https://canyonlakeca.govoffice3.com/uploads/dm/12715/NEW_DEVELOPMENT_REQUIREMENTS.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building & Safety Division, circulated to other divisions",
+    "do": [
+     "Each division reviews the plans against its own code requirements",
+     "Respond to correction items through the portal",
+     "Resubmit corrected sheets until every division clears the set"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "(951) 244-2955",
+     "em": ""
+    },
+    "behind": "Building & Safety works with the Planning Division on zoning compliance, with Interwest Consulting Group (the City's contract engineer) on grading, drainage and encroachment issues, and with the Canyon Lake Fire Department on life-safety and sprinkler review, alongside its own structural plan review.",
+    "get": "Either an approval to issue, or an itemized correction list from one or more divisions.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Engineering",
+     "Fire"
+    ],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Pay & Issue",
+    "who": "Building & Safety Division",
+    "do": [
+     "Pay the building permit and plan check fees once plans are approved",
+     "For residential rooftop solar, pay the separate SolarApp+ processing fee before the city permit step",
+     "Print or pick up your permit card"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "(951) 244-2955",
+     "em": ""
+    },
+    "behind": "Staff calculate the fee from the City's valuation-based fee tables, or apply a flat fee for minor work, and issue the permit once payment clears.",
+    "get": "An issued permit and job card to post at the site.",
+    "links": [
+     {
+      "l": "SolarAPP+ page",
+      "u": "https://www.canyonlakeca.gov/solarapp",
+      "n": "Instant residential solar permitting"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   },
+   {
+    "t": "Schedule Inspection",
+    "who": "Inspection Requests",
+    "do": [
+     "Call, email, or use the portal to request an inspection",
+     "Submit by 5:00 p.m. for next-business-day service",
+     "Have your permit number, address, contact name/number and inspection type ready"
+    ],
+    "you": {
+     "l": "Inspection Requests",
+     "ph": "(951) 746-7972",
+     "em": "inspections@canyonlakeca.gov"
+    },
+    "behind": "Only email requests get a confirmation back; phone and portal requests don't, and the City's own page asks callers to speak slowly and clearly on the inspection line.",
+    "get": "A scheduled inspection, generally on the next Tuesday or Thursday morning for standard building work.",
+    "links": [
+     {
+      "l": "Request Inspection (iWorQ portal)",
+      "u": "https://canyonlakeca.portal.iworq.net/portalhome/canyonlakeca",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Email your request if you want written confirmation it went through; phone and portal requests aren't confirmed back to you.",
+    "forms": []
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Official / Senior Building Inspector",
+    "do": [
+     "Meet the inspector on site for each required inspection",
+     "Fix any noted deficiencies before the next scheduled visit",
+     "Keep required certifications, like the Smoke Detector/Carbon Monoxide form, on hand for final"
+    ],
+    "you": {
+     "l": "Building Official / Senior Building Inspector",
+     "ph": "(951) 244-2955",
+     "em": ""
+    },
+    "behind": "The building counter is staffed by appointment only, 8-9 a.m. and 1-4 p.m., so most direct contact with the inspector happens in the field on inspection mornings.",
+    "get": "A signed inspection card entry for each completed phase of work.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Smoke Detector/Carbon Monoxide Certification (PDF)",
+      "n": "Required retrofit certification for final",
+      "u": "https://canyonlakeca.govoffice3.com/uploads/dm/12718/SMOKE_DETECTOR_CARBON_MONOXIDE_ALARM_RETROFIT.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Final & Close-Out",
+    "who": "Building & Safety Division",
+    "do": [
+     "Pass the final inspection (and fire or PV final, if applicable)",
+     "Obtain a Certificate of Occupancy if your project requires one",
+     "Request copies of your permit record from the City's public records portal if you need them later"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "(951) 244-2955",
+     "em": "inspections@canyonlakeca.gov"
+    },
+    "behind": "Once every reviewing division signs off, the permit is finaled in the portal and the job record becomes available through the City's public records request system.",
+    "get": "A finaled permit and, for projects that require one, a Certificate of Occupancy.",
+    "links": [
+     {
+      "l": "Records Request Portal",
+      "u": "https://canyonlakeca.nextrequest.com",
+      "n": "Request copies of permit records"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": []
+   }
+  ],
+  "people": [
+   {
+    "n": "Ruby Manzano",
+    "t": "Community Development Manager",
+    "ph": "(951) 244-2955",
+    "em": "rmanzano@canyonlakeca.gov"
+   },
+   {
+    "n": "Dawn Ecclefield",
+    "t": "Records Clerk",
+    "ph": "(951) 547-1656",
+    "em": "decclefield@canyonlakeca.gov"
+   }
+  ],
+  "office": "31516 Railroad Canyon Road, Canyon Lake, CA 92587 · Monday-Thursday 8:00 a.m.-5:00 p.m. (closed Fridays)",
+  "links": [
+   {
+    "l": "Building & Safety",
+    "u": "https://www.canyonlakeca.gov/buildingsafety",
+    "n": "Department overview and portal links"
+   },
+   {
+    "l": "Owner Builder Portal",
+    "u": "https://canyonlkca.portal.iworq.net/portalhome/canyonlkca",
+    "n": "iWorQ permit portal for owner-builders"
+   },
+   {
+    "l": "Contractor Portal",
+    "u": "https://canyonlakeca.portal.iworq.net/portalhome/canyonlakeca",
+    "n": "iWorQ permit portal for licensed contractors"
+   },
+   {
+    "l": "Citywide Fee Schedule (PDF)",
+    "u": "https://www.canyonlakeca.gov/vertical/Sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Canyon_Lake_Citywide_Fee_Schedule_-_v3.pdf",
+    "n": "Building, planning, engineering and fire fees"
+   },
+   {
+    "l": "Public Records Request Portal",
+    "u": "https://canyonlakeca.nextrequest.com",
+    "n": "Request permit and building records"
+   },
+   {
+    "l": "Special Event Permits",
+    "u": "https://www.canyonlakeca.gov/specialevents",
+    "n": "Lists Community Development Manager contact"
+   },
+   {
+    "l": "Code Enforcement",
+    "u": "https://www.canyonlakeca.gov/codeenforcement",
+    "n": "Lists Records Clerk contact"
+   }
+  ],
+  "sources": [
+   "https://www.canyonlakeca.gov/",
+   "https://www.canyonlakeca.gov/buildingsafety",
+   "https://www.canyonlakeca.gov/buildinginspections",
+   "https://www.canyonlakeca.gov/buildingforms",
+   "https://www.canyonlakeca.gov/planning",
+   "https://www.canyonlakeca.gov/specialevents",
+   "https://www.canyonlakeca.gov/codeenforcement",
+   "https://www.canyonlakeca.gov/pradu",
+   "https://www.canyonlakeca.gov/solarapp",
+   "https://www.canyonlakeca.gov/engineering",
+   "https://www.canyonlakeca.gov/development_services_faqs",
+   "https://www.canyonlakeca.gov/general_faq",
+   "https://www.canyonlakeca.gov/vertical/Sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Canyon_Lake_Citywide_Fee_Schedule_-_v3.pdf",
+   "https://canyonlakeca.govoffice3.com/uploads/dm/12712/APPLICATION_FOR_BUILDING_PERMIT.pdf",
+   "https://canyonlakeca.govoffice3.com/uploads/dm/12715/NEW_DEVELOPMENT_REQUIREMENTS.pdf",
+   "https://canyonlakeca.govoffice3.com/uploads/dm/12718/SMOKE_DETECTOR_CARBON_MONOXIDE_ALARM_RETROFIT.pdf",
+   "https://www.canyonlakeca.gov/vertical/sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Pre-Application_Review_Form.pdf",
+   "https://www.canyonlakeca.gov/vertical/sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Project_Application_Form.pdf",
+   "https://canyonlakeca.portal.iworq.net/portalhome/canyonlakeca",
+   "https://canyonlkca.portal.iworq.net/portalhome/canyonlkca",
+   "https://canyonlakeca.nextrequest.com"
+  ],
+  "checked": "2026-12-28",
+  "fees": [
+   {
+    "a": 4,
+    "n": "Building Permit and Plan Check Fees (by valuation)",
+    "amt": "$75 to $5,478+ permit fee",
+    "ex": "New construction or remodels priced by project valuation",
+    "cond": "",
+    "rows": [
+     [
+      "$1,000 valuation",
+      "$75.09 permit / $48.81 plan check"
+     ],
+     [
+      "$100,000 valuation",
+      "$1,095.56 permit / $712.11 plan check"
+     ],
+     [
+      "$500,000 valuation",
+      "$5,477.80 permit / $3,560.57 plan check"
+     ]
+    ],
+    "how": "The City's Citywide Fee Schedule sets building permit and plan check fees on a sliding scale tied to the declared construction valuation, stepped in $1,000 increments. Above $500,000 the fee becomes the top-tier amount plus a per-$1,000 rate for the remainder.",
+    "ul": "Canyon Lake Citywide Fee Schedule",
+    "u": "https://www.canyonlakeca.gov/vertical/Sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Canyon_Lake_Citywide_Fee_Schedule_-_v3.pdf"
+   },
+   {
+    "a": 2,
+    "n": "Planning Application Deposits and Fees",
+    "amt": "$179 flat fee to $7,500 deposit",
+    "ex": "Conditional use permit, variance, minor plot plan, sign review",
+    "cond": "",
+    "rows": [
+     [
+      "Minor plot plan / sign review",
+      "$179 flat fee"
+     ],
+     [
+      "Conditional use permit",
+      "$3,000 deposit"
+     ],
+     [
+      "Variance",
+      "$3,000 deposit"
+     ],
+     [
+      "Specific plan",
+      "$7,500 deposit"
+     ]
+    ],
+    "how": "Discretionary planning applications are billed as a cost-recovery deposit against the contracted planner's hourly rate, while routine items like a minor plot plan or sign permit are charged as a flat fee.",
+    "ul": "Canyon Lake Citywide Fee Schedule",
+    "u": "https://www.canyonlakeca.gov/vertical/Sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Canyon_Lake_Citywide_Fee_Schedule_-_v3.pdf"
+   },
+   {
+    "a": 4,
+    "n": "SolarAPP+ Processing Fee",
+    "amt": "$35",
+    "ex": "Eligible residential rooftop solar PV systems",
+    "cond": "Residential rooftop solar only; separate from the city permit fee",
+    "rows": [
+     [
+      "SolarAPP+ processing fee",
+      "$35"
+     ]
+    ],
+    "how": "SolarAPP+ charges a flat $35 processing fee when the design is submitted for automated pre-approval, paid before the applicant applies for the City's own PV permit and pays the city permit fee.",
+    "ul": "City of Canyon Lake SolarAPP+ page",
+    "u": "https://www.canyonlakeca.gov/solarapp"
+   }
+  ],
+  "dir": {
+   "t": "City of Canyon Lake Departments",
+   "u": "https://www.canyonlakeca.gov/",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Ruby Manzano",
+       "t": "Community Development Manager",
+       "ph": "(951) 244-2955",
+       "em": "rmanzano@canyonlakeca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building & Safety",
+     "p": [
+      {
+       "n": "Inspection Requests",
+       "t": "Inspection scheduling hotline",
+       "ph": "(951) 746-7972",
+       "em": "inspections@canyonlakeca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "Contracted planner",
+       "ph": "(951) 244-2955",
+       "em": "planning@canyonlakeca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Records",
+     "p": [
+      {
+       "n": "Dawn Ecclefield",
+       "t": "Records Clerk",
+       "ph": "(951) 547-1656",
+       "em": "decclefield@canyonlakeca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Planning",
+     "f": [
+      {
+       "l": "Pre-Application Review Form (PDF)",
+       "n": "Zoning and site pre-check",
+       "u": "https://www.canyonlakeca.gov/vertical/sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Pre-Application_Review_Form.pdf"
+      },
+      {
+       "l": "Project Application Form (PDF)",
+       "n": "General planning application",
+       "u": "https://www.canyonlakeca.gov/vertical/sites/%7B914485A7-E93B-4BFA-A369-593050FBB784%7D/uploads/Project_Application_Form.pdf"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "f": [
+      {
+       "l": "Application for Building Permit (PDF)",
+       "n": "Base building permit application",
+       "u": "https://canyonlakeca.govoffice3.com/uploads/dm/12712/APPLICATION_FOR_BUILDING_PERMIT.pdf"
+      },
+      {
+       "l": "Owner Builder Portal",
+       "n": "Submit and track permits as an owner-builder",
+       "u": "https://canyonlkca.portal.iworq.net/portalhome/canyonlkca"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "hemet",
+  "name": "Hemet",
+  "full": "City of Hemet",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.7475,
+   -116.9719
+  ],
+  "aka": [
+   "92543",
+   "92544",
+   "92545",
+   "92546"
+  ],
+  "line": "Hemet is mid migration from its eTRAKiT portal to a new Tyler Enterprise Permitting and Licensing system, and splits permit jurisdiction by address length, with 5 digit addresses falling under Riverside County rather than the City.",
+  "start": {
+   "l": "Email Building & Safety to Start Your Permit",
+   "u": "mailto:bldgstaff@hemetca.gov",
+   "s": "The Building Division confirms portal access, required documents, and whether your project needs a zoning check first"
+  },
+  "facts": {
+   "first": "Confirm your address has 3 or 4 digits (City jurisdiction) rather than 5 digits (Riverside County), then check zoning with the Planning Division at (951) 765-2375.",
+   "submit": "Create an account on the City's online permitting portal and upload the documents required for your permit type, or bring small projects to the City Hall counter Monday through Thursday, 7:30 am to 5:00 pm.",
+   "account": "Contractors and design professionals email bldgstaff@hemetca.gov with a CSLB license and ID for portal credentials; homeowners can create a public account.",
+   "appt": "No scheduled appointment windows. Over the counter plan review is first come, first served Monday through Thursday, 7:30 am to 5:00 pm, and inspections requested by 3:00 pm are scheduled for the next business day."
+  },
+  "stages": [
+   {
+    "t": "Confirm Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Verify your address digit count to confirm City versus Riverside County jurisdiction",
+     "Call or email Planning to confirm zoning and allowed use for your parcel",
+     "Request a written Zoning Verification Letter if you need formal confirmation"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 765-2375",
+     "em": "planstaff@hemetca.gov"
+    },
+    "behind": "Planning staff check the parcel against the zoning map and general plan land use designation before any plans are drawn.",
+    "get": "Confirmation of zoning, setbacks, and whether your project is allowed outright or needs discretionary review.",
+    "links": [
+     {
+      "l": "Community Development",
+      "u": "https://hemetca.gov/352/Community-Development",
+      "n": "Department overview and contacts"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": "A 5 digit street number means Riverside County, not the City of Hemet, handles your permit."
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Identify the documents required for your specific permit or plan type",
+     "Prepare plans to meet the City's electronic plan submittal requirements",
+     "Check whether your project qualifies for solar or fire sprinkler tract specific instructions"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(951) 765-2475",
+     "em": "bldgstaff@hemetca.gov"
+    },
+    "behind": "",
+    "get": "A complete plan set ready to upload or bring to the counter.",
+    "links": [
+     {
+      "l": "Permit Requirements",
+      "u": "https://hemetca.gov/387/Permit-Requirements",
+      "n": "What to upload for each permit type"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Building Division permit technician",
+    "do": [
+     "Email bldgstaff@hemetca.gov for portal access if you are a contractor or design professional",
+     "Submit online through the City's self service portal, or apply in person at City Hall",
+     "Homeowners bring a grant deed and driver's license; contractors bring a CSLB license and City business license"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(951) 765-2475",
+     "em": "bldgstaff@hemetca.gov"
+    },
+    "behind": "A permit technician logs the application and routes plans to the required reviewing departments.",
+    "get": "An application number and a routing confirmation for plan check.",
+    "links": [
+     {
+      "l": "Permit Issuance",
+      "u": "https://hemetca.gov/977/Permit-Issuance",
+      "n": "In person and portal application steps"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Plan Check Review",
+    "who": "Building, Planning, Engineering, and Fire Prevention",
+    "do": [
+     "Each required department reviews the plans against code",
+     "Small projects may qualify for over the counter review",
+     "Larger projects go through the online portal review queue"
+    ],
+    "you": {
+     "l": "Chief Building Official",
+     "ph": "",
+     "em": ""
+    },
+    "behind": "Plan reviewers from each department check structural, zoning, fire, and engineering requirements before signing off.",
+    "get": "Either approval or a list of corrections from one or more departments.",
+    "links": [
+     {
+      "l": "Plan Review Process",
+      "u": "https://hemetca.gov/976/Plan-Review",
+      "n": "Submittal options and review steps"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Engineering",
+     "Fire"
+    ],
+    "tip": "Over the counter review for small projects runs Monday through Thursday, 7:30 am to 5:00 pm; arrive by 4:30 pm."
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant and plan reviewers",
+    "do": [
+     "Review the plan check comments from each department",
+     "Revise plans and resubmit electronically through the same online process used for the initial submittal",
+     "Reference each correction to the reviewer's comment"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(951) 765-2475",
+     "em": "bldgstaff@hemetca.gov"
+    },
+    "behind": "Reviewers re-check only the revised sheets and comments before clearing the project for final approval.",
+    "get": "Final approval once every department has cleared its corrections.",
+    "links": [
+     {
+      "l": "Plan Review Process",
+      "u": "https://hemetca.gov/976/Plan-Review",
+      "n": "Resubmittal requirements"
+     }
+    ],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building Division permit technician",
+    "do": [
+     "Submit any outstanding outside agency releases, such as school fee receipts or TUMF payment",
+     "Wet-sign and route physical plans for final department approval",
+     "Pay the fee invoice online, in person, or by mail to City Hall"
+    ],
+    "you": {
+     "l": "Brandi Ortega, Building Technician I",
+     "ph": "",
+     "em": ""
+    },
+    "behind": "A permit technician calculates the final invoice and confirms all outside releases are on file before releasing the permit.",
+    "get": "Your issued permit, job card, and approved plans, either emailed or ready for pickup.",
+    "links": [
+     {
+      "l": "Permit Issuance",
+      "u": "https://hemetca.gov/977/Permit-Issuance",
+      "n": "Fee payment and permit pickup steps"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": "Starting work before the City notifies you the job card and plans are ready counts as working without a permit and can trigger a special investigation fee."
+   },
+   {
+    "t": "Inspections",
+    "who": "Building inspector",
+    "do": [
+     "Request inspections through the online portal if you have an account",
+     "Call the 24 hour automated inspection line to request an inspection if you have no portal account",
+     "Have the job card, approved plans, and site access ready; requests by 3:00 pm are scheduled for the next business day"
+    ],
+    "you": {
+     "l": "Inspection Request Line",
+     "ph": "(951) 765-2428",
+     "em": ""
+    },
+    "behind": "Inspectors leave the office around 8:30 am and work through the day, returning around 5:00 pm.",
+    "get": "A passed inspection record, which also restarts your permit's 180 day validity clock.",
+    "links": [
+     {
+      "l": "Building FAQ",
+      "u": "https://hemetca.gov/m/faq?cat=20",
+      "n": "Permit validity and inspection scheduling"
+     }
+    ],
+    "time": "Requests by 3:00 pm scheduled for the next business day",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": "Permits expire 180 days after issuance unless a passed inspection restarts the clock; the Building Official may grant one written extension request."
+   },
+   {
+    "t": "Final & Occupancy",
+    "who": "Building inspector and multiple departments",
+    "do": [
+     "Obtain the three part Final Request Form from the office or your building inspector",
+     "Get sign off from each required department on the Final Request Form",
+     "Receive your Certificate of Occupancy once all finals pass"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(951) 765-2475",
+     "em": "bldgstaff@hemetca.gov"
+    },
+    "behind": "The final request form routes to each department that reviewed the project for a closing sign off.",
+    "get": "A Certificate of Occupancy, or a Temporary Certificate of Occupancy if some work remains.",
+    "links": [
+     {
+      "l": "Final Request Form",
+      "u": "https://www.hemetca.gov/DocumentCenter/View/10388/FINAL-REQUEST-FORM",
+      "n": "Required before final occupancy"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Javier Nolasco",
+    "t": "Chief Building Official",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "n": "Emery Papp",
+    "t": "Interim Community Development Deputy Director",
+    "ph": "(951) 765-2325",
+    "em": "epapp@hemetca.gov"
+   },
+   {
+    "n": "Brandi Ortega",
+    "t": "Building Technician I",
+    "ph": "",
+    "em": ""
+   },
+   {
+    "n": "Noah Rau",
+    "t": "Public Works Director/City Engineer",
+    "ph": "(951) 765-2362",
+    "em": "Nrau@hemetca.gov"
+   }
+  ],
+  "office": "445 E Florida Avenue, City Hall, Hemet, CA 92543. City service hours Monday to Friday, 7:30 am to 5:30 pm; in person plan review counter Monday through Thursday, 7:30 am to 5:00 pm.",
+  "links": [
+   {
+    "l": "Community Development",
+    "u": "https://hemetca.gov/352/Community-Development",
+    "n": "Department overview, Building and Safety Division"
+   },
+   {
+    "l": "Permit Requirements",
+    "u": "https://hemetca.gov/387/Permit-Requirements",
+    "n": "Documents required by permit type"
+   },
+   {
+    "l": "Plan Review Process",
+    "u": "https://hemetca.gov/976/Plan-Review",
+    "n": "Submittal and resubmittal steps"
+   },
+   {
+    "l": "Permit Issuance",
+    "u": "https://hemetca.gov/977/Permit-Issuance",
+    "n": "Fee payment and permit pickup"
+   },
+   {
+    "l": "Building FAQ",
+    "u": "https://hemetca.gov/m/faq?cat=20",
+    "n": "Permit validity, inspections, jurisdiction"
+   },
+   {
+    "l": "Planning Division",
+    "u": "https://hemetca.gov/96",
+    "n": "Planning contact and portal transition notice"
+   }
+  ],
+  "sources": [
+   "https://hemetca.gov/352/Community-Development",
+   "https://hemetca.gov/387/Permit-Requirements",
+   "https://hemetca.gov/976/Plan-Review",
+   "https://hemetca.gov/977/Permit-Issuance",
+   "https://hemetca.gov/m/faq?cat=20",
+   "https://www.hemetca.gov/DocumentCenter/View/12452/Hemet-Fee-Schedule---Effective-08102026",
+   "https://hemetca.gov/directory.aspx?did=18",
+   "https://hemetca.gov/68",
+   "https://hemetca.gov/96",
+   "https://hemetca.gov/354",
+   "https://hemetca.gov/357/Forms",
+   "https://hemetca.gov/913/Handouts-Flyers",
+   "https://hemetca.gov/DocumentCenter/View/6811",
+   "https://www.hemetca.gov/DocumentCenter/View/10388/FINAL-REQUEST-FORM"
+  ],
+  "checked": "2026-12-28",
+  "fees": [
+   {
+    "a": 1,
+    "n": "Zoning Verification Letter",
+    "amt": "$330",
+    "ex": "Confirming a parcel's zone and allowed use before buying land or designing a project",
+    "cond": "Optional, only if you want written zoning confirmation",
+    "rows": [
+     [
+      "Fee",
+      "$330"
+     ]
+    ],
+    "how": "A flat fee set by the fee schedule for a written zoning determination letter.",
+    "ul": "Hemet Fee Schedule",
+    "u": "https://www.hemetca.gov/DocumentCenter/View/12452/Hemet-Fee-Schedule---Effective-08102026"
+   },
+   {
+    "a": 4,
+    "n": "New Construction Building Fees, R3 Single-Family",
+    "amt": "$4,800 + $240/100sf",
+    "ex": "Plan check and inspection for a new single family home or residential addition",
+    "cond": "New construction and residential additions, R3 occupancy",
+    "rows": [
+     [
+      "Plan Review Base Fee at 2,000 sq ft",
+      "$1,600 + $80/100sf"
+     ],
+     [
+      "Permit Inspection Base Fee at 2,000 sq ft",
+      "$3,200 + $160/100sf"
+     ],
+     [
+      "Total at 2,000 sq ft",
+      "$4,800 + $240/100sf"
+     ]
+    ],
+    "how": "The Hemet Fee Schedule prices new construction and residential additions by square footage threshold, combining a Plan Review Base Fee and a Permit Inspection Base Fee that both scale per 100 square feet.",
+    "ul": "Hemet Fee Schedule",
+    "u": "https://www.hemetca.gov/DocumentCenter/View/12452/Hemet-Fee-Schedule---Effective-08102026"
+   },
+   {
+    "a": 6,
+    "n": "Standard Permit Fees",
+    "amt": "$68 + 5% tech fee",
+    "ex": "Any permit issued by the City, regardless of project type",
+    "cond": "Applies to every building permit",
+    "rows": [
+     [
+      "Permit Processing Fee",
+      "$68"
+     ],
+     [
+      "Technology Fee",
+      "5% of the permit's valuation-based fee"
+     ]
+    ],
+    "how": "A flat processing fee applies to every permit regardless of project size, plus a technology fee calculated as a percentage of the permit's valuation-based fee.",
+    "ul": "Hemet Fee Schedule",
+    "u": "https://www.hemetca.gov/DocumentCenter/View/12452/Hemet-Fee-Schedule---Effective-08102026"
+   },
+   {
+    "a": 7,
+    "n": "Re-inspection and Missed Inspection Fees",
+    "amt": "$150",
+    "ex": "A missed inspection, or a return trip after a failed inspection",
+    "cond": "If an inspector makes a return trip or an inspection is missed",
+    "rows": [
+     [
+      "Re-inspection Fee",
+      "$150"
+     ],
+     [
+      "Missed Inspection Fee",
+      "$150"
+     ]
+    ],
+    "how": "Flat per-trip fees recover the cost of a second site visit after a failed inspection or a missed appointment.",
+    "ul": "Hemet Fee Schedule",
+    "u": "https://www.hemetca.gov/DocumentCenter/View/12452/Hemet-Fee-Schedule---Effective-08102026"
+   },
+   {
+    "a": 8,
+    "n": "Certificate of Occupancy",
+    "amt": "$400",
+    "ex": "Getting final sign off to occupy a new building or a change of use",
+    "cond": "Required before occupying new construction or a change of use, 1 to 5,000 SF",
+    "rows": [
+     [
+      "Certificate of Occupancy, 1 to 5,000 SF",
+      "$400"
+     ]
+    ],
+    "how": "A flat fee applies to a Certificate of Occupancy for buildings up to 5,000 square feet.",
+    "ul": "Hemet Fee Schedule",
+    "u": "https://www.hemetca.gov/DocumentCenter/View/12452/Hemet-Fee-Schedule---Effective-08102026"
+   }
+  ],
+  "dir": {
+   "t": "City of Hemet Staff Directory",
+   "u": "https://hemetca.gov/Directory.aspx",
+   "g": [
+    {
+     "g": "Building & Safety",
+     "p": [
+      {
+       "n": "Javier Nolasco",
+       "t": "Chief Building Official",
+       "ph": "",
+       "em": ""
+      },
+      {
+       "n": "Brandi Ortega",
+       "t": "Building Technician I",
+       "ph": "",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Emery Papp",
+       "t": "Interim Community Development Deputy Director",
+       "ph": "(951) 765-2325",
+       "em": "epapp@hemetca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Engineering Division",
+     "p": [
+      {
+       "n": "Noah Rau",
+       "t": "Public Works Director/City Engineer",
+       "ph": "(951) 765-2362",
+       "em": "Nrau@hemetca.gov"
+      },
+      {
+       "n": "Jilleen Ferris",
+       "t": "Deputy Public Works Director/Assistant City Engineer",
+       "ph": "(951) 765-3847",
+       "em": "jferris@hemetca.gov"
+      },
+      {
+       "n": "Michael Garvey",
+       "t": "Principal Engineer",
+       "ph": "(951) 765-3879",
+       "em": "mgarvey@hemetca.gov"
+      },
+      {
+       "n": "Daniel Jaimes",
+       "t": "Assistant Civil Engineer",
+       "ph": "(951) 765-2383",
+       "em": "djaimes@hemetca.gov"
+      },
+      {
+       "n": "Darrel Scholes",
+       "t": "Public Works Inspector II",
+       "ph": "(951) 765-2361",
+       "em": "dscholes@hemetca.gov"
+      },
+      {
+       "n": "Trevor Lawson",
+       "t": "Public Works Inspector I",
+       "ph": "(951) 765-3854",
+       "em": "tlawson@hemetca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    0,
+    3
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Permit Requirements",
+       "n": "How to apply and what to upload",
+       "u": "https://hemetca.gov/387/Permit-Requirements"
+      },
+      {
+       "l": "Plan Review Process",
+       "n": "Submittal options and resubmittal steps",
+       "u": "https://hemetca.gov/976/Plan-Review"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Hemet Fee Schedule",
+       "n": "Building permit, plan check, and inspection fees",
+       "u": "https://www.hemetca.gov/DocumentCenter/View/12452/Hemet-Fee-Schedule---Effective-08102026"
+      },
+      {
+       "l": "Hemet Fee Schedule",
+       "n": "Zoning verification and planning review fees",
+       "u": "https://www.hemetca.gov/DocumentCenter/View/12452/Hemet-Fee-Schedule---Effective-08102026"
+      }
+     ]
+    },
+    {
+     "g": "Inspections",
+     "f": [
+      {
+       "l": "Building FAQ",
+       "n": "Permit validity, inspection scheduling, jurisdiction rules",
+       "u": "https://hemetca.gov/m/faq?cat=20"
+      },
+      {
+       "l": "Final Request Form",
+       "n": "Required before final occupancy",
+       "u": "https://www.hemetca.gov/DocumentCenter/View/10388/FINAL-REQUEST-FORM"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "indian-wells",
+  "name": "Indian Wells",
+  "full": "City of Indian Wells",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.7175,
+   -116.3406
+  ],
+  "aka": [
+   "92210"
+  ],
+  "line": "Indian Wells runs its entire permit process, applications, plan uploads, invoices and record searches, through one online Permit Hub portal, with a Pre-Approved ADU program that can shortcut plan review for qualifying designs.",
+  "start": {
+   "l": "Call Planning to confirm your zone",
+   "u": "tel:+17607760229",
+   "s": "Confirm setbacks, height limits and whether your project needs Planning approval before you draw plans or apply for a building permit."
+  },
+  "facts": {
+   "first": "Most projects start with a zoning check from the Planning Division before plans are drawn.",
+   "submit": "All building permit applications, plans and payments go through the online Indian Wells Permit Hub; there is no over-the-counter paper intake.",
+   "account": "Register a free account in the Permit Hub to apply, upload plans, pay invoices and search permit records.",
+   "appt": "Counter hours are Monday through Friday, 8am to 5pm, closed for lunch 12 to 1pm; call (760) 346-2489 to arrange a pre-submittal meeting with the Building Official or Senior Planner."
+  },
+  "stages": [
+   {
+    "t": "Confirm Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Call or visit Planning to confirm your zone, setbacks, height limits and any discretionary review needed",
+     "Check Title 20 (Zoning) of the Municipal Code for your property",
+     "Ask whether Design Review Committee or other planning approval is required before a building permit can be issued"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 776-0229",
+     "em": "lrubalcava@indianwellsca.gov"
+    },
+    "behind": "Planning staff check the property's zone, overlays and any prior approvals or conditions of approval on file.",
+    "get": "Confirmation of which zoning standards and planning approvals, if any, apply before you invest in construction drawings.",
+    "links": [
+     {
+      "l": "Planning Division",
+      "u": "https://www.indianwellsca.gov/city_government/planning/index.php",
+      "n": "Division overview and zoning information"
+     },
+     {
+      "l": "Planning Application Information",
+      "u": "https://www.indianwellsca.gov/city_government/planning/planning_application_information.php",
+      "n": "Checklists for CUPs, variances, DRC and other planning applications"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": "If you're building an ADU, check the Pre-Approved ADU Program first, it can shortcut zoning and plan review for qualifying designs."
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant / Design Professional",
+    "do": [
+     "Pick the submittal-requirements checklist for your project type (residential, room addition, pool and spa, reroof, solar, etc.)",
+     "Prepare three complete, uniform plan sets, standard 24x36, minimum 18x24, maximum 30x42",
+     "Include two copies of soils reports, structural calculations and Title 24 energy calculations, with structural calculations wet-stamped by a licensed engineer"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(760) 346-2489",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A complete plan set that matches the city's submittal checklist for your project type, ready to upload.",
+    "links": [
+     {
+      "l": "Building Requirements & Standards",
+      "u": "https://www.indianwellsca.gov/city_government/building/building_requirements_standards.php",
+      "n": "Submittal checklists by project type"
+     },
+     {
+      "l": "Residential Submittal Requirements",
+      "u": "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Requirements%20and%20Standards/Residential.pdf",
+      "n": "Plan set size, contents and required calculations"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Owner-builders should review the Owner-Builder Packet on the Building Resources page before applying."
+   },
+   {
+    "t": "Submit Online",
+    "who": "Applicant",
+    "do": [
+     "Register or log in to the Indian Wells Permit Hub, the city's Tyler EnerGov self-service portal",
+     "Create a new permit application, enter project details and upload your plan set and supporting documents",
+     "Pay any required intake fees online"
+    ],
+    "you": {
+     "l": "Permit Technician",
+     "ph": "(760) 346-2489",
+     "em": "jjimenez@indianwellsca.gov"
+    },
+    "behind": "Permit technicians route the application to Building, Planning and Fire reviewers as needed.",
+    "get": "An assigned permit number (formatted like B00-000-000) you can use to track status and schedule inspections.",
+    "links": [
+     {
+      "l": "Indian Wells Permit Hub",
+      "u": "https://cityofindianwellsca-energovweb.tylerhost.net/apps/SelfService#/home",
+      "n": "Online portal for applying, paying invoices and searching records"
+     },
+     {
+      "l": "Permit Hub Help Videos",
+      "u": "https://www.indianwellsca.gov/how_do_i/indian_wells_permit_hub.php",
+      "n": "How to register, apply, pay and search records"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning"
+    ],
+    "tip": "The city only accepts applications online, there's no over-the-counter paper intake."
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building Division",
+    "do": [
+     "Building Official and plan check staff review plans against the California Building Code and city ordinances",
+     "Riverside County Fire reviews plans requiring fire sprinklers, alarms or standpipes",
+     "High-volume or complex projects may go to an outside plan check consultant"
+    ],
+    "you": {
+     "l": "Wes Remaklus, Building Official",
+     "ph": "",
+     "em": "wremaklus@indianwellsca.gov"
+    },
+    "behind": "In-house review is billed hourly; projects sent to an outside consultant are billed 65% of the total plan check fee.",
+    "get": "Either approval to proceed to permit issuance, or a corrections list to address.",
+    "links": [
+     {
+      "l": "Building Contacts",
+      "u": "https://www.indianwellsca.gov/city_government/building/building_contacts.php",
+      "n": "Building Official, inspectors, permit techs and Riverside County Fire contacts"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant / Design Professional",
+    "do": [
+     "Review the plan check corrections list",
+     "Revise plans and resubmit corrected sheets through the Permit Hub",
+     "Repeat until building, fire and planning sign off"
+    ],
+    "you": {
+     "l": "Permit Technician",
+     "ph": "(760) 346-2489",
+     "em": "sswanstrom@indianwellsca.gov"
+    },
+    "behind": "Each resubmittal is logged against your permit record in the Permit Hub so reviewers can see what changed.",
+    "get": "Final plan approval once all corrections are cleared.",
+    "links": [],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building Division / Finance",
+    "do": [
+     "Pay building permit, plan check and applicable impact fees from the Citywide Fee Schedule",
+     "Pay the Desert Sands Unified School District impact fee directly to the district and provide proof of payment",
+     "Receive your issued building permit through the Permit Hub"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(760) 346-2489",
+     "em": ""
+    },
+    "behind": "Fees are calculated from your declared construction valuation and project type, plus a 4.7% technology fee surcharge.",
+    "get": "An issued, payable permit record and the right to begin construction and schedule inspections.",
+    "links": [
+     {
+      "l": "Citywide Fee Schedule",
+      "u": "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Resources/Citywide%20Fee%20Schedule.pdf",
+      "n": "All building, planning, fire and impact fees"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Finance"
+    ],
+    "tip": "School impact fees must be paid to Desert Sands USD before the city will issue the permit, budget extra time for that step."
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Inspector",
+    "do": [
+     "Email inspections@indianwellsca.gov before 4pm with your address, permit number, inspection type and a contact name/phone for next-business-day service",
+     "Check the Today's Inspections list online to confirm your inspection is scheduled",
+     "Keep approved plans and the permit card on site for the inspector"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "",
+     "em": "inspections@indianwellsca.gov"
+    },
+    "behind": "Riverside County Fire handles fire-related inspections separately.",
+    "get": "A signed-off inspection card for each phase, such as foundation, framing, rough electrical, plumbing and mechanical.",
+    "links": [
+     {
+      "l": "Schedule an Inspection",
+      "u": "https://www.indianwellsca.gov/city_government/building/schedule_an_inspection.php",
+      "n": "How to request an inspection by email"
+     },
+     {
+      "l": "Today's Inspections",
+      "u": "https://cityofindianwellsca-energovweb.tylerhost.net/apps/SelfService#/inspection/todaysinspections",
+      "n": "Live list of scheduled inspections"
+     }
+    ],
+    "time": "Next business day if requested before 4pm",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Fire"
+    ],
+    "tip": "For fire sprinkler, alarm or standpipe inspections, call Riverside County Fire at (760) 863-8886 instead of the city."
+   },
+   {
+    "t": "Final & Closeout",
+    "who": "Building Inspector",
+    "do": [
+     "Schedule and pass the final inspection for your permit",
+     "Resolve any outstanding corrections from earlier inspections",
+     "Obtain final sign-off; commercial and multi-family projects also need a certificate of occupancy before use"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "",
+     "em": "inspections@indianwellsca.gov"
+    },
+    "behind": "The permit record is closed out in the Permit Hub once the final inspection passes.",
+    "get": "A finaled permit, and a certificate of occupancy for commercial or multi-family projects, closing out the project.",
+    "links": [
+     {
+      "l": "Indian Wells Permit Hub",
+      "u": "https://cityofindianwellsca-energovweb.tylerhost.net/apps/SelfService#/home",
+      "n": "Search permit records and confirm final status"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Jon Berg",
+    "t": "Community Development Director",
+    "ph": "",
+    "em": "jberg@indianwellsca.gov"
+   },
+   {
+    "n": "Wes Remaklus",
+    "t": "Building Official & Code Enforcement Manager",
+    "ph": "",
+    "em": "wremaklus@indianwellsca.gov"
+   },
+   {
+    "n": "Luis Rubalcava",
+    "t": "Senior Planner",
+    "ph": "(760) 776-0229",
+    "em": "lrubalcava@indianwellsca.gov"
+   },
+   {
+    "n": "Brian Pelletier",
+    "t": "Building Inspector I & Code Enforcement Officer",
+    "ph": "",
+    "em": "bpelletier@indianwellsca.gov"
+   },
+   {
+    "n": "Jesse Jimenez",
+    "t": "Permit Technician II",
+    "ph": "",
+    "em": "jjimenez@indianwellsca.gov"
+   },
+   {
+    "n": "Stephanie Swanstrom",
+    "t": "Permit Technician II",
+    "ph": "",
+    "em": "sswanstrom@indianwellsca.gov"
+   },
+   {
+    "n": "Mike Beverlin",
+    "t": "Division Chief, Riverside County Fire",
+    "ph": "(760) 863-8886",
+    "em": "Mike.beverlin@fire.ca.gov"
+   }
+  ],
+  "office": "44-950 Eldorado Dr., Indian Wells, CA 92210. Monday through Friday, 8am to 5pm, closed for lunch 12pm to 1pm.",
+  "links": [
+   {
+    "l": "Building Division",
+    "u": "https://www.indianwellsca.gov/city_government/building/index.php",
+    "n": "Main building permit page"
+   },
+   {
+    "l": "Community Development Department",
+    "u": "https://www.indianwellsca.gov/city_government/community_development/index.php",
+    "n": "Planning, Building and Code Enforcement overview"
+   },
+   {
+    "l": "Indian Wells Permit Hub",
+    "u": "https://cityofindianwellsca-energovweb.tylerhost.net/apps/SelfService#/home",
+    "n": "Online permitting portal"
+   },
+   {
+    "l": "Pre-Approved ADU Program",
+    "u": "https://www.indianwellsca.gov/city_government/building/building_pre_approved_adu.php",
+    "n": "Streamlined ADU plan review"
+   },
+   {
+    "l": "Building Resources",
+    "u": "https://www.indianwellsca.gov/city_government/building/building_resources.php",
+    "n": "Forms, fee schedule and handouts"
+   }
+  ],
+  "sources": [
+   "https://www.indianwellsca.gov/",
+   "https://www.indianwellsca.gov/city_government/community_development/index.php",
+   "https://www.indianwellsca.gov/city_government/building/index.php",
+   "https://www.indianwellsca.gov/how_do_i/indian_wells_permit_hub.php",
+   "https://www.indianwellsca.gov/city_government/building/building_contacts.php",
+   "https://www.indianwellsca.gov/city_government/building/schedule_an_inspection.php",
+   "https://www.indianwellsca.gov/city_government/building/building_requirements_standards.php",
+   "https://www.indianwellsca.gov/city_government/building/building_resources.php",
+   "https://www.indianwellsca.gov/city_government/building/building_pre_approved_adu.php",
+   "https://www.indianwellsca.gov/city_government/planning/index.php",
+   "https://www.indianwellsca.gov/city_government/planning/planning_application_information.php",
+   "https://www.indianwellsca.gov/city_government/planning/planning_contacts.php",
+   "https://www.indianwellsca.gov/contact_us/city_service_phone_directory.php",
+   "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Requirements%20and%20Standards/Residential.pdf",
+   "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Resources/Citywide%20Fee%20Schedule.pdf",
+   "https://cityofindianwellsca-energovweb.tylerhost.net/apps/SelfService#/home",
+   "https://cityofindianwellsca-energovweb.tylerhost.net/apps/SelfService#/inspection/todaysinspections"
+  ],
+  "checked": "2026-12-28",
+  "fees": [
+   {
+    "a": 4,
+    "n": "In-House Plan Check (Revisions)",
+    "amt": "$387.92/hour",
+    "ex": "An architect submits revised plans after initial plan check comments and the city re-reviews them",
+    "cond": "Applies to changes to already-approved plans; outside plan checks are billed differently",
+    "rows": [
+     [
+      "In-house hourly rate",
+      "$387.92/hr"
+     ],
+     [
+      "Outside (third-party) plan check",
+      "65% of overall plan check fee"
+     ]
+    ],
+    "how": "Billed at the department's posted hourly rate for staff time, or the jurisdiction's actual cost if higher. Projects referred to an outside plan check consultant are instead billed 65% of the total plan check fee.",
+    "ul": "Citywide Fee Schedule",
+    "u": "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Resources/Citywide%20Fee%20Schedule.pdf"
+   },
+   {
+    "a": 6,
+    "n": "Building Permit Fee",
+    "amt": "Valuation-based",
+    "ex": "A detached garage addition is charged $36.86 per square foot rather than a valuation-based fee",
+    "cond": "Most permit categories are valuation-based; garages, meter resets, service panel changeouts and demolition have flat fees",
+    "rows": [
+     [
+      "Garage",
+      "$36.86/sq ft"
+     ],
+     [
+      "Meter reset",
+      "$165.01"
+     ],
+     [
+      "Service panel changeout",
+      "$274.27"
+     ],
+     [
+      "Demolition permit",
+      "$274.27"
+     ]
+    ],
+    "how": "Most categories, such as additions, remodels, pools, re-roofs and walls, are calculated from the declared construction valuation using the city's adopted fee structure. A handful of items instead have a flat per-unit or per-project fee.",
+    "ul": "Citywide Fee Schedule",
+    "u": "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Resources/Citywide%20Fee%20Schedule.pdf"
+   },
+   {
+    "a": 6,
+    "n": "Residential Solar (PV) Permit Fee",
+    "amt": "$491.73 + $16.40/kW",
+    "ex": "A 6 kW residential rooftop solar installation is charged the flat base fee only, since it's under 15 kW",
+    "cond": "Residential photovoltaic systems",
+    "rows": [
+     [
+      "First 15 kW",
+      "$491.73"
+     ],
+     [
+      "Each additional kW",
+      "$16.40"
+     ]
+    ],
+    "how": "A flat base fee covers the first 15 kW of system capacity; each additional kW or fraction above that is charged at the per-kW add-on rate.",
+    "ul": "Citywide Fee Schedule",
+    "u": "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Resources/Citywide%20Fee%20Schedule.pdf"
+   },
+   {
+    "a": 7,
+    "n": "Reinspection Fee",
+    "amt": "$261.16/hour",
+    "ex": "An inspector arrives for a scheduled inspection but the work isn't ready and must return later",
+    "cond": "Charged when a scheduled inspection fails or the site isn't ready",
+    "rows": [
+     [
+      "Reinspection",
+      "$261.16/hr"
+     ],
+     [
+      "After-hours inspection",
+      "$437.09/hr (2-hr minimum)"
+     ]
+    ],
+    "how": "Billed hourly when staff must return for a repeat inspection; inspections requested outside normal hours carry a separate, higher hourly rate with a two-hour minimum.",
+    "ul": "Citywide Fee Schedule",
+    "u": "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Resources/Citywide%20Fee%20Schedule.pdf"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Department Directory",
+   "u": "https://www.indianwellsca.gov/city_government/building/building_contacts.php",
+   "g": [
+    {
+     "g": "Building Division",
+     "p": [
+      {
+       "n": "Wes Remaklus",
+       "t": "Building Official & Code Enforcement Manager",
+       "ph": "",
+       "em": "wremaklus@indianwellsca.gov"
+      },
+      {
+       "n": "Brian Pelletier",
+       "t": "Building Inspector I & Code Enforcement Officer",
+       "ph": "",
+       "em": "bpelletier@indianwellsca.gov"
+      },
+      {
+       "n": "Jesse Jimenez",
+       "t": "Permit Technician II",
+       "ph": "",
+       "em": "jjimenez@indianwellsca.gov"
+      },
+      {
+       "n": "Stephanie Swanstrom",
+       "t": "Permit Technician II",
+       "ph": "",
+       "em": "sswanstrom@indianwellsca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Jon Berg",
+       "t": "Community Development Director",
+       "ph": "",
+       "em": "jberg@indianwellsca.gov"
+      },
+      {
+       "n": "Luis Rubalcava",
+       "t": "Senior Planner",
+       "ph": "(760) 776-0229",
+       "em": "lrubalcava@indianwellsca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Riverside County Fire",
+     "p": [
+      {
+       "n": "Mike Beverlin",
+       "t": "Division Chief",
+       "ph": "(760) 863-8886",
+       "em": "Mike.beverlin@fire.ca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    0,
+    3
+   ],
+   "g": [
+    {
+     "g": "Apply & Pay",
+     "f": [
+      {
+       "l": "Permit Hub",
+       "n": "Apply, upload plans and pay invoices online",
+       "u": "https://cityofindianwellsca-energovweb.tylerhost.net/apps/SelfService#/home"
+      },
+      {
+       "l": "Citywide Fee Schedule",
+       "n": "Building, planning, fire and impact fees",
+       "u": "https://www.indianwellsca.gov/Documents/Business%20and%20Development/Development%20Services/Building/Building%20Resources/Citywide%20Fee%20Schedule.pdf"
+      }
+     ]
+    },
+    {
+     "g": "Plan & Build",
+     "f": [
+      {
+       "l": "Submittal Requirements",
+       "n": "Checklists by project type",
+       "u": "https://www.indianwellsca.gov/city_government/building/building_requirements_standards.php"
+      },
+      {
+       "l": "Schedule an Inspection",
+       "n": "Email request before 4pm for next-day service",
+       "u": "https://www.indianwellsca.gov/city_government/building/schedule_an_inspection.php"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "lake-elsinore",
+  "name": "Lake Elsinore",
+  "full": "City of Lake Elsinore",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.6681,
+   -117.3273
+  ],
+  "aka": [
+   "92530",
+   "92531",
+   "92532"
+  ],
+  "line": "Lake Elsinore routes residential permits through its Community Development Department, with a Zoning Compliance Preliminary Review step for small residential projects before the formal Building Permit Application goes through the Citizen Self Service online portal.",
+  "start": {
+   "l": "Check Zoning on the City's GIS Map",
+   "u": "http://davis.lake-elsinore.org/portal/apps/webappviewer/index.html?id=d78b8d4d4fd24df1b864fd0538e83019",
+   "s": "Confirm your parcel's zoning designation before drawing plans or applying for a permit."
+  },
+  "facts": {
+   "first": "Look up your address or APN on the City's GIS Zoning Map and check Title 17 of the Municipal Code for what's allowed.",
+   "submit": "Single family homes, duplexes, ADUs, JADUs and additions of two units or fewer must first clear a Zoning Compliance Preliminary Review, then submit the full Building Permit Application and plan sets through the Citizen Self Service (CSS) Portal.",
+   "account": "Register an account on the Citizen Self Service Portal to submit applications, upload plans and pay fees online.",
+   "appt": "Counter hours are Monday through Thursday, 8am to 5pm, and Friday 8am to 4pm; call (951) 674-3124 for questions."
+  },
+  "stages": [
+   {
+    "t": "Confirm Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Look up your address or APN on the City's GIS Zoning Map and enable the Zoning layer",
+     "Check Title 17 (Zoning) of the Municipal Code for allowed uses on your parcel",
+     "Call Planning if you need help interpreting the zoning designation"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 674-3124",
+     "em": "planning@lake-elsinore.org"
+    },
+    "behind": "Planning staff check the parcel's zoning designation and any overlays before a formal application is prepared.",
+    "get": "Confirmation of your property's zoning designation and allowed uses.",
+    "links": [
+     {
+      "l": "GIS Zoning Map",
+      "u": "http://davis.lake-elsinore.org/portal/apps/webappviewer/index.html?id=d78b8d4d4fd24df1b864fd0538e83019",
+      "n": "Interactive parcel and zoning lookup"
+     },
+     {
+      "l": "Zoning",
+      "u": "https://www.lake-elsinore.org/449/Zoning",
+      "n": "Zoning overview page"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": "Have your address or APN ready before calling Planning."
+   },
+   {
+    "t": "Prelim Review",
+    "who": "Planning Division",
+    "do": [
+     "For a single family home, duplex, ADU, JADU or an addition of two units or fewer, submit a Zoning Compliance Preliminary Review first",
+     "Wait for confirmation of minimum zoning compliance",
+     "Proceed to the formal Building Permit Application once cleared"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(951) 674-3124",
+     "em": "cityhall@lake-elsinore.org"
+    },
+    "behind": "This step checks only minimum zoning compliance, not a full Planning approval.",
+    "get": "Clearance to submit the formal Building Permit Application.",
+    "links": [
+     {
+      "l": "Development Process",
+      "u": "https://www.lake-elsinore.org/453/Development-Process",
+      "n": "Overview of the preliminary review and permitting steps"
+     }
+    ],
+    "time": "",
+    "cond": "SFD, duplex, ADU or JADU",
+    "fan": [
+     "Planning"
+    ],
+    "tip": "Effective January 1, 2026, this preliminary review runs before formal plan check for qualifying residential projects."
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Complete the Building Permit Application form",
+     "Assemble three wet-signed plan sets, minimum 18x24 inches",
+     "Prepare two sets of calculations, including structural, Title 24 energy (CF-1) and truss calculations if applicable"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 674-3124",
+     "em": "cityhall@lake-elsinore.org"
+    },
+    "behind": "Plans are routed to Building, Planning, Engineering, Landscape, Health, Fire and Utility divisions for review.",
+    "get": "A complete plan set and application packet ready to submit.",
+    "links": [
+     {
+      "l": "Plan Submittal Requirements",
+      "u": "https://www.lake-elsinore.org/269/Plan-Submittal-Requirements",
+      "n": "Plan set requirements"
+     },
+     {
+      "l": "Single Family Dwellings",
+      "u": "https://www.lake-elsinore.org/DocumentCenter/View/1460/Single-Family-Dwellings-PDF",
+      "n": "SFD-specific submittal checklist"
+     },
+     {
+      "l": "Building Permit Application",
+      "u": "https://www.lake-elsinore.org/DocumentCenter/View/1473/Building-Permit-Application-PDF",
+      "n": "Application form"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Online",
+    "who": "Applicant",
+    "do": [
+     "Register on the Citizen Self Service (CSS) Portal",
+     "Attach the completed Building Permit Application PDF and upload your plan sets",
+     "Confirm the submittal was accepted; submittals without the application form attached are not accepted"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(951) 674-3124",
+     "em": "cityhall@lake-elsinore.org"
+    },
+    "behind": "The application is logged in the City's EnerGov system and routed for review.",
+    "get": "A logged application in the City's permitting system.",
+    "links": [
+     {
+      "l": "Citizen Self Service Portal",
+      "u": "https://www.lake-elsinore.org/446/Citizen-Self-Service-Portal",
+      "n": "Portal information page"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building & Safety Division",
+    "do": [
+     "Building, Planning, Engineering and other required divisions review the submitted plans",
+     "Expect a first review of approximately 10 working days",
+     "Each additional review after a resubmittal also runs about 10 working days"
+    ],
+    "you": {
+     "l": "Building Department",
+     "ph": "(951) 674-3124",
+     "em": "cityhall@lake-elsinore.org"
+    },
+    "behind": "Each required division checks the plans against its own code requirements before signing off.",
+    "get": "Plan approval, or a list of corrections from one or more divisions.",
+    "links": [
+     {
+      "l": "Building Department",
+      "u": "https://www.lake-elsinore.org/447/Building-Department",
+      "n": "Department overview"
+     }
+    ],
+    "time": "Approximately 10 working days for first review and each resubmittal",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Engineering"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building & Safety Division",
+    "do": [
+     "Pay plan check and building permit fees through the CSS Portal",
+     "Submit any required outside agency approvals, such as Health, Fire or SCAQMD",
+     "Provide a contractor license and workers compensation proof, or an owner-builder acknowledgment form"
+    ],
+    "you": {
+     "l": "City Hall",
+     "ph": "(951) 674-3124",
+     "em": "cityhall@lake-elsinore.org"
+    },
+    "behind": "Owner-builder permits require a signed acknowledgment form and proof of property ownership before issuance.",
+    "get": "An issued building permit.",
+    "links": [
+     {
+      "l": "Building Related Fees",
+      "u": "https://www.lake-elsinore.org/265/Building-Related-Fees",
+      "n": "Fee overview page"
+     },
+     {
+      "l": "Base Building Permit Fee Chart",
+      "u": "https://www.lake-elsinore.org/DocumentCenter/View/5630/Chart-of-Base-Building-Permit-Fees",
+      "n": "Fee chart by valuation"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspect",
+    "who": "Applicant or contractor",
+    "do": [
+     "Call the inspection line before 5pm for next-business-day scheduling",
+     "Give your address, permit number, inspection type and a callback number",
+     "Keep approved plans and the permit card on site; work must remain exposed until the inspection passes"
+    ],
+    "you": {
+     "l": "Inspection Line",
+     "ph": "",
+     "em": ""
+    },
+    "behind": "Inspections are requested by phone, not through the CSS Portal, and inspectors do not call to confirm.",
+    "get": "A scheduled inspection appointment.",
+    "links": [
+     {
+      "l": "Permits & Inspection",
+      "u": "https://www.lake-elsinore.org/268/Permits-Inspection",
+      "n": "Inspection scheduling information"
+     }
+    ],
+    "time": "Requests before 5pm scheduled for the next business day",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": "Call the confirm-on-list line at (951) 674-3124 after 8am to confirm your inspection is on the schedule."
+   },
+   {
+    "t": "Final Approval",
+    "who": "Building Inspector",
+    "do": [
+     "Pass final inspection across all required trades",
+     "Resolve any outstanding corrections from earlier inspections",
+     "Receive final sign-off closing out the permit"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 674-3124",
+     "em": "cityhall@lake-elsinore.org"
+    },
+    "behind": "",
+    "get": "A finaled, closed-out permit.",
+    "links": [
+     {
+      "l": "Permits & Inspection",
+      "u": "https://www.lake-elsinore.org/268/Permits-Inspection",
+      "n": "Final inspection information"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Damaris Abraham",
+    "t": "Community Development Director",
+    "ph": "(951) 674-3124",
+    "em": "dabraham@lake-elsinore.org"
+   }
+  ],
+  "office": "130 S. Main Street, Lake Elsinore, CA 92530. Monday through Thursday, 8am to 5pm; Friday, 8am to 4pm.",
+  "links": [
+   {
+    "l": "Community Development",
+    "u": "https://www.lake-elsinore.org/260/Community-Development",
+    "n": "Department overview"
+   },
+   {
+    "l": "Building & Safety",
+    "u": "https://www.lake-elsinore.org/261/Building-Safety",
+    "n": "Division overview"
+   },
+   {
+    "l": "Permits & Inspection",
+    "u": "https://www.lake-elsinore.org/268/Permits-Inspection",
+    "n": "Inspection scheduling and process"
+   },
+   {
+    "l": "Plan Submittal Requirements",
+    "u": "https://www.lake-elsinore.org/269/Plan-Submittal-Requirements",
+    "n": "What to include in a plan set"
+   },
+   {
+    "l": "Citizen Self Service Portal",
+    "u": "https://www.lake-elsinore.org/446/Citizen-Self-Service-Portal",
+    "n": "Online permitting portal"
+   },
+   {
+    "l": "Development Process",
+    "u": "https://www.lake-elsinore.org/453/Development-Process",
+    "n": "Preliminary review and permitting overview"
+   }
+  ],
+  "sources": [
+   "https://www.lake-elsinore.org/261/Building-Safety",
+   "https://www.lake-elsinore.org/268/Permits-Inspection",
+   "https://www.lake-elsinore.org/265/Building-Related-Fees",
+   "https://www.lake-elsinore.org/269/Plan-Submittal-Requirements",
+   "https://www.lake-elsinore.org/270/Standard-Building-Handouts",
+   "https://www.lake-elsinore.org/446/Citizen-Self-Service-Portal",
+   "https://www.lake-elsinore.org/447/Building-Department",
+   "https://www.lake-elsinore.org/449/Zoning",
+   "https://www.lake-elsinore.org/453/Development-Process",
+   "https://www.lake-elsinore.org/260/Community-Development",
+   "https://www.lake-elsinore.org/303/Planning",
+   "https://www.lake-elsinore.org/DocumentCenter/View/5629/Building-and-Safety-Fees",
+   "https://www.lake-elsinore.org/DocumentCenter/View/5630/Chart-of-Base-Building-Permit-Fees",
+   "https://www.lake-elsinore.org/DocumentCenter/View/1460/Single-Family-Dwellings-PDF",
+   "https://www.lake-elsinore.org/DocumentCenter/View/1473/Building-Permit-Application-PDF"
+  ],
+  "checked": "2026-12-28",
+  "fees": [
+   {
+    "a": 6,
+    "n": "Permit Issuance Fees",
+    "amt": "$40 to $45",
+    "ex": "Any building permit issued by the City",
+    "cond": "Applies to every building permit",
+    "rows": [
+     [
+      "Permit Issuance Fee",
+      "$40.00"
+     ],
+     [
+      "Professional Development Fee",
+      "$5.00"
+     ]
+    ],
+    "how": "A flat permit issuance fee and professional development fee apply to every building permit issued by the City.",
+    "ul": "Building and Safety Fees",
+    "u": "https://www.lake-elsinore.org/DocumentCenter/View/5629/Building-and-Safety-Fees"
+   },
+   {
+    "a": 6,
+    "n": "Base Building Permit Fee by Valuation",
+    "amt": "$60.30 to $7,008.20",
+    "ex": "A $500 valuation project pays the low end; a $1,000,000 valuation project pays the high end",
+    "cond": "Scales with the project's declared construction valuation",
+    "rows": [
+     [
+      "At $500 valuation",
+      "$60.30 permit, $45.23 plan check"
+     ],
+     [
+      "At $1,000,000 valuation",
+      "$7,008.20 permit, $5,256.15 plan check"
+     ]
+    ],
+    "how": "The base building permit fee and the plan check fee, set at 75% of the permit fee, both scale with the project's declared construction valuation on the City's fee chart.",
+    "ul": "Chart of Base Building Permit Fees",
+    "u": "https://www.lake-elsinore.org/DocumentCenter/View/5630/Chart-of-Base-Building-Permit-Fees"
+   },
+   {
+    "a": 7,
+    "n": "Re-Inspection and After-Hours Fees",
+    "amt": "$120 to $210 per hour",
+    "ex": "An inspector makes a return trip, or an inspection is requested outside normal hours",
+    "cond": "If a re-inspection or after-hours inspection is needed",
+    "rows": [
+     [
+      "Re-Inspection Fee",
+      "$120.00/hour"
+     ],
+     [
+      "Inspections outside normal hours",
+      "$210.00/hour"
+     ]
+    ],
+    "how": "Hourly rates recover the cost of a repeat site visit or an inspection scheduled outside the Division's normal hours.",
+    "ul": "Building and Safety Fees",
+    "u": "https://www.lake-elsinore.org/DocumentCenter/View/5629/Building-and-Safety-Fees"
+   },
+   {
+    "a": 6,
+    "n": "Common Residential Permit Fees",
+    "amt": "$110 to $440 base",
+    "ex": "Installing a complete solar system or a gunite pool",
+    "cond": "Flat base fees for common residential permit types",
+    "rows": [
+     [
+      "Complete Solar System",
+      "$440.00 base"
+     ],
+     [
+      "Pools/Spas (Gunite)",
+      "$290.00 base"
+     ],
+     [
+      "Demolition",
+      "$110.00 base, $1,000 valuation per unit"
+     ]
+    ],
+    "how": "The fee schedule sets flat base fees for several common residential permit types rather than a valuation-based calculation.",
+    "ul": "Building and Safety Fees",
+    "u": "https://www.lake-elsinore.org/DocumentCenter/View/5629/Building-and-Safety-Fees"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Department Directory",
+   "u": "https://www.lake-elsinore.org/260/Community-Development",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Damaris Abraham",
+       "t": "Community Development Director",
+       "ph": "(951) 674-3124",
+       "em": "dabraham@lake-elsinore.org"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    0,
+    3
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Citizen Self Service Portal",
+       "n": "Apply, upload plans and pay online",
+       "u": "https://www.lake-elsinore.org/446/Citizen-Self-Service-Portal"
+      },
+      {
+       "l": "Plan Submittal Requirements",
+       "n": "What to include in your plan set",
+       "u": "https://www.lake-elsinore.org/269/Plan-Submittal-Requirements"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building Related Fees",
+       "n": "Fee overview and schedules",
+       "u": "https://www.lake-elsinore.org/265/Building-Related-Fees"
+      },
+      {
+       "l": "Base Building Permit Fee Chart",
+       "n": "Fees by project valuation",
+       "u": "https://www.lake-elsinore.org/DocumentCenter/View/5630/Chart-of-Base-Building-Permit-Fees"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "menifee",
+  "name": "Menifee",
+  "full": "City of Menifee",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.6971,
+   -117.1851
+  ],
+  "aka": [
+   "92584",
+   "92585",
+   "92586"
+  ],
+  "line": "Menifee's Permit Center coordinates Building, Planning, Fire and Engineering review of every residential application, submitted through the online Menifee Permit Portal, with a Fast-Track lane for smaller items like reroofs and water heaters that skips full plan check.",
+  "start": {
+   "l": "Confirm Zoning with Planning",
+   "u": "https://www.menifee.ca.gov/324/Planning-Applications",
+   "s": "Confirm your parcel's zoning and allowed use before drawing plans or applying for a permit."
+  },
+  "facts": {
+   "first": "Confirm your property is within city limits and check its zoning through the Planning Division before preparing plans.",
+   "submit": "Most permits, including Fast-Track items, go through the online Menifee Permit Portal (Accela Citizen Access); in-person appointments are booked through the City's Qless kiosk system.",
+   "account": "Register a free account on the Menifee Permit Portal to apply, upload plans and pay fees.",
+   "appt": "Office hours are Monday through Friday, 8am to 5pm; city facilities close for the winter holiday period, so plan ahead."
+  },
+  "stages": [
+   {
+    "t": "Confirm Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Use the City's address/parcel lookup map to confirm the property is within city limits",
+     "Review zoning and allowed uses with the Planning Division",
+     "Request a Zoning Affidavit Letter if you need formal written confirmation"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 723-3741",
+     "em": "planning_submittals@menifee.ca.gov"
+    },
+    "behind": "An Associate or Senior Planner checks the parcel against the zoning map before any plans are drawn.",
+    "get": "Confirmation of your property's zoning designation and allowed uses.",
+    "links": [
+     {
+      "l": "Planning Applications",
+      "u": "https://www.menifee.ca.gov/324/Planning-Applications",
+      "n": "Planning Division overview"
+     },
+     {
+      "l": "Check Address in City",
+      "u": "https://cityofmenifee.maps.arcgis.com/apps/instant/minimalist/index.html?appid=e61fcdd9ea3a430189ff0c3e02c04350",
+      "n": "Parcel and zoning map lookup"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Submittal",
+    "who": "Applicant or design professional",
+    "do": [
+     "Gather the submittal requirements for your project type, such as new dwelling, ADU, addition or remodel",
+     "Complete the Building & Safety Permit Application form",
+     "Assemble your plan set to match the submittal checklist"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(951) 672-6777",
+     "em": "building_submittals@cityofmenifee.us"
+    },
+    "behind": "The Permit Center coordinates intake across Building, Planning, Fire and Engineering before review begins.",
+    "get": "A complete application packet ready to submit.",
+    "links": [
+     {
+      "l": "Submittal Requirements",
+      "u": "https://www.menifee.ca.gov/1120/Submittal-Requirements",
+      "n": "Checklists by project type"
+     },
+     {
+      "l": "Building & Safety Permit Application",
+      "u": "https://www.cityofmenifee.us/DocumentCenter/View/6511/Building--Safety-Permit-Application",
+      "n": "Application form"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Register on the Menifee Permit Portal (Accela Citizen Access)",
+     "Submit your application and plan set online; book an in-person appointment through the Qless kiosk if needed",
+     "Pay any plan review fees due at submittal"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(951) 672-6777",
+     "em": "building_submittals@cityofmenifee.us"
+    },
+    "behind": "The Permit Center logs the application and routes it to Building, Planning, Fire and Engineering for review.",
+    "get": "A logged application with fees assessed.",
+    "links": [
+     {
+      "l": "Menifee Permit Portal",
+      "u": "https://www.menifee.ca.gov/1116/Menifee-Permit-Portal",
+      "n": "Portal information page"
+     },
+     {
+      "l": "Accela Citizen Access",
+      "u": "https://aca-prod.accela.com/MENIFEE/Default.aspx",
+      "n": "Online application portal"
+     },
+     {
+      "l": "Schedule an Appointment",
+      "u": "https://www.menifee.ca.gov/822/Schedule-AN-Appointment",
+      "n": "Book an in-person appointment"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": "Fast-Track items such as reroofs, water heaters and minor electrical or plumbing skip full plan check and typically take about two business days."
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building, Planning, Fire, Engineering",
+    "do": [
+     "Each required division reviews the plans in the order received",
+     "First review runs approximately 14 business days",
+     "Fast-Track items such as reroofs, HVAC, water heaters and minor plumbing or electrical are reviewed faster, without full plan check"
+    ],
+    "you": {
+     "l": "Craig Carlson, Building Official",
+     "ph": "(951) 723-3729",
+     "em": ""
+    },
+    "behind": "Each division checks the plans against its own code requirements before signing off.",
+    "get": "Approved plans, or a list of corrections.",
+    "links": [
+     {
+      "l": "Permits/Plan Review",
+      "u": "https://www.menifee.ca.gov/1118/Permits-Plan-review",
+      "n": "Review timelines and process"
+     }
+    ],
+    "time": "First review approximately 14 business days",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire",
+     "Engineering"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Review the plan check corrections list",
+     "Submit a Revisions to an Approved Plan Set package through the portal",
+     "Each resubmittal review runs approximately 10 business days"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(951) 672-6777",
+     "em": "building_submittals@cityofmenifee.us"
+    },
+    "behind": "",
+    "get": "A corrected, approved plan set once all comments are cleared.",
+    "links": [
+     {
+      "l": "Revisions to an Approved Plan Set",
+      "u": "https://www.cityofmenifee.us/DocumentCenter/View/14856",
+      "n": "Resubmittal form"
+     }
+    ],
+    "time": "Approximately 10 business days per resubmittal review",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Permit Center",
+    "do": [
+     "Obtain clearances from Planning, Engineering, Fire and water district or environmental health where applicable",
+     "Pay all assessed fees before permit issuance",
+     "Receive your issued building permit"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(951) 672-6777",
+     "em": "building_submittals@cityofmenifee.us"
+    },
+    "behind": "Single family residential plan check is billed at 65% of the permit valuation fee, plus a 5.7% technology fee.",
+    "get": "An issued building permit.",
+    "links": [
+     {
+      "l": "Building Codes & Fee Schedule",
+      "u": "https://www.menifee.ca.gov/1131/Building-Codes-Fee-Schedule",
+      "n": "Fee schedule overview"
+     },
+     {
+      "l": "2026 Fee Schedule",
+      "u": "https://www.menifee.ca.gov/DocumentCenter/View/23828/2026-Fee-Schedule",
+      "n": "Full fee schedule PDF"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Field inspector",
+    "do": [
+     "Request inspections through the Menifee Permit Portal",
+     "Requests made before 2pm are scheduled for the next business day",
+     "Speak directly with an inspector between 7am and 8am if needed"
+    ],
+    "you": {
+     "l": "Inspector Line",
+     "ph": "(951) 723-3736",
+     "em": ""
+    },
+    "behind": "Inspectors are assigned by city area; inspection hours run Monday through Friday, 8am to 4pm.",
+    "get": "A scheduled inspection appointment.",
+    "links": [
+     {
+      "l": "Inspections",
+      "u": "https://www.menifee.ca.gov/1107/Inspections",
+      "n": "Scheduling and inspection hours"
+     }
+    ],
+    "time": "Requests before 2pm scheduled for the next business day",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": "Call (951) 672-6777 to cancel a scheduled inspection."
+   },
+   {
+    "t": "Final & C of O",
+    "who": "Building & Safety Division",
+    "do": [
+     "Pass the final inspection to close out the permit",
+     "Certificate of Occupancy is handled as a Fast-Track item",
+     "Request a duplicate Certificate of Occupancy if needed"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(951) 672-6777",
+     "em": "building_submittals@cityofmenifee.us"
+    },
+    "behind": "",
+    "get": "A finaled permit and Certificate of Occupancy.",
+    "links": [
+     {
+      "l": "Permits/Plan Review",
+      "u": "https://www.menifee.ca.gov/1118/Permits-Plan-review",
+      "n": "Final inspection and occupancy information"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Craig Carlson",
+    "t": "Building Official",
+    "ph": "(951) 723-3729",
+    "em": ""
+   },
+   {
+    "n": "Orlando Hernandez",
+    "t": "Community Development Director",
+    "ph": "",
+    "em": "ohernandez@menifee.ca.gov"
+   },
+   {
+    "n": "Ryan Fowler",
+    "t": "Planning Manager",
+    "ph": "",
+    "em": "rfowler@menifee.ca.gov"
+   },
+   {
+    "n": "Russell Brown",
+    "t": "Senior Planner",
+    "ph": "",
+    "em": "rbrown@menifee.ca.gov"
+   },
+   {
+    "n": "Fernando Herrera",
+    "t": "Senior Planner",
+    "ph": "",
+    "em": "fherrera@menifee.ca.gov"
+   },
+   {
+    "n": "Desiree McGriff",
+    "t": "Associate Planner",
+    "ph": "",
+    "em": "dmcgriff@menifee.ca.gov"
+   },
+   {
+    "n": "Brandon Cleary",
+    "t": "Associate Planner",
+    "ph": "",
+    "em": "bcleary@menifee.ca.gov"
+   },
+   {
+    "n": "Kimberly Luna",
+    "t": "Associate Planner",
+    "ph": "",
+    "em": "kluna@menifee.ca.gov"
+   },
+   {
+    "n": "Jessica McMillen",
+    "t": "Assistant Planner",
+    "ph": "",
+    "em": "jmcmillen@menifee.ca.gov"
+   },
+   {
+    "n": "Genesis Muralles",
+    "t": "Planning Technician",
+    "ph": "",
+    "em": "gmuralles@menifee.ca.gov"
+   }
+  ],
+  "office": "29844 Haun Road, Menifee, CA 92586. Monday through Friday, 8am to 5pm.",
+  "links": [
+   {
+    "l": "Building & Safety Division",
+    "u": "https://www.menifee.ca.gov/1105/Building-Safety-Division",
+    "n": "Division overview"
+   },
+   {
+    "l": "Permit Center",
+    "u": "https://www.menifee.ca.gov/1106/Permit-Center",
+    "n": "Permit intake overview"
+   },
+   {
+    "l": "Menifee Permit Portal",
+    "u": "https://www.menifee.ca.gov/1116/Menifee-Permit-Portal",
+    "n": "Online permitting portal"
+   },
+   {
+    "l": "Submittal Requirements",
+    "u": "https://www.menifee.ca.gov/1120/Submittal-Requirements",
+    "n": "Checklists by project type"
+   },
+   {
+    "l": "Community Development",
+    "u": "https://www.menifee.ca.gov/98/Community-Development",
+    "n": "Department overview and staff"
+   },
+   {
+    "l": "Planning Applications",
+    "u": "https://www.menifee.ca.gov/324/Planning-Applications",
+    "n": "Planning Division page"
+   }
+  ],
+  "sources": [
+   "https://www.menifee.ca.gov/1105/Building-Safety-Division",
+   "https://www.menifee.ca.gov/1106/Permit-Center",
+   "https://www.menifee.ca.gov/1116/Menifee-Permit-Portal",
+   "https://www.menifee.ca.gov/1120/Submittal-Requirements",
+   "https://www.menifee.ca.gov/1118/Permits-Plan-review",
+   "https://www.menifee.ca.gov/1131/Building-Codes-Fee-Schedule",
+   "https://www.menifee.ca.gov/1107/Inspections",
+   "https://www.menifee.ca.gov/1133/Home-Owners-Corner",
+   "https://www.menifee.ca.gov/98/Community-Development",
+   "https://www.menifee.ca.gov/324/Planning-Applications",
+   "https://www.menifee.ca.gov/320/Planning-Fees",
+   "https://www.menifee.ca.gov/822/Schedule-AN-Appointment",
+   "https://www.menifee.ca.gov/DocumentCenter/View/23828/2026-Fee-Schedule",
+   "https://www.cityofmenifee.us/DocumentCenter/View/6511/Building--Safety-Permit-Application",
+   "https://www.cityofmenifee.us/DocumentCenter/View/14856",
+   "https://aca-prod.accela.com/MENIFEE/Default.aspx",
+   "https://cityofmenifee.maps.arcgis.com/apps/instant/minimalist/index.html?appid=e61fcdd9ea3a430189ff0c3e02c04350"
+  ],
+  "checked": "2026-12-28",
+  "fees": [
+   {
+    "a": 6,
+    "n": "Permit Issuance & Common Flat Fees",
+    "amt": "$59.75 to $667.27",
+    "ex": "Any permit issued, or a reroof, wall, deck or pool permit",
+    "cond": "Applies to issuance and several common residential project types",
+    "rows": [
+     [
+      "Permit Issuance",
+      "$59.75"
+     ],
+     [
+      "Reroof, Residential",
+      "$137.35"
+     ],
+     [
+      "Wall/Fence, City Standard",
+      "$103.00"
+     ],
+     [
+      "Deck/Patio, City Standard",
+      "$137.35"
+     ],
+     [
+      "Swimming Pool/In-Ground Spa",
+      "$667.27"
+     ]
+    ],
+    "how": "A flat issuance fee applies to every permit, and several common residential project types are charged a separate flat fee from the fee schedule.",
+    "ul": "2026 Fee Schedule",
+    "u": "https://www.menifee.ca.gov/DocumentCenter/View/23828/2026-Fee-Schedule"
+   },
+   {
+    "a": 6,
+    "n": "Accessory Dwelling Unit Permit",
+    "amt": "$3,288.10",
+    "ex": "Building an ADU on a residential lot",
+    "cond": "Accessory or Additional Dwelling Unit",
+    "rows": [
+     [
+      "ADU Permit Fee",
+      "$3,288.10"
+     ],
+     [
+      "Residential Accessory Structure (up to 500 sf)",
+      "$1,032.07"
+     ]
+    ],
+    "how": "A flat fee covers the building permit for an accessory dwelling unit, with a lower flat fee for a smaller residential accessory structure.",
+    "ul": "2026 Fee Schedule",
+    "u": "https://www.menifee.ca.gov/DocumentCenter/View/23828/2026-Fee-Schedule"
+   },
+   {
+    "a": 6,
+    "n": "Single Family Residential Plan Check",
+    "amt": "65% of fee + 5.7%",
+    "ex": "A new single family home or major remodel",
+    "cond": "New single family residential construction",
+    "rows": [
+     [
+      "Plan Check",
+      "65% of permit valuation fee"
+     ],
+     [
+      "Technology Fee",
+      "5.7% surcharge"
+     ],
+     [
+      "Engineering Support, New SFR",
+      "$1,327.80 total"
+     ]
+    ],
+    "how": "Plan check for single family residential construction is billed as a percentage of the permit's valuation-based fee, plus a technology fee surcharge and a separate engineering support fee.",
+    "ul": "2026 Fee Schedule",
+    "u": "https://www.menifee.ca.gov/DocumentCenter/View/23828/2026-Fee-Schedule"
+   },
+   {
+    "a": 7,
+    "n": "Re-inspection and After Hours Fees",
+    "amt": "$152.75 to $176.80",
+    "ex": "A missed or failed inspection, or an inspection outside normal hours",
+    "cond": "If an inspector makes a return trip or after-hours service is needed",
+    "rows": [
+     [
+      "Re-inspection",
+      "$152.75"
+     ],
+     [
+      "After Hours Inspection (4-hour minimum)",
+      "$176.80"
+     ]
+    ],
+    "how": "A flat re-inspection fee recovers the cost of a return trip, and after-hours inspections carry a separate flat fee with a four-hour minimum.",
+    "ul": "2026 Fee Schedule",
+    "u": "https://www.menifee.ca.gov/DocumentCenter/View/23828/2026-Fee-Schedule"
+   },
+   {
+    "a": 8,
+    "n": "Duplicate Certificate of Occupancy",
+    "amt": "$59.75",
+    "ex": "Needing a replacement copy of an issued Certificate of Occupancy",
+    "cond": "Requesting a duplicate certificate",
+    "rows": [
+     [
+      "Duplicate Certificate of Occupancy",
+      "$59.75"
+     ]
+    ],
+    "how": "A flat fee applies to issuing a duplicate copy of a previously issued Certificate of Occupancy.",
+    "ul": "2026 Fee Schedule",
+    "u": "https://www.menifee.ca.gov/DocumentCenter/View/23828/2026-Fee-Schedule"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Department Directory",
+   "u": "https://www.menifee.ca.gov/98/Community-Development",
+   "g": [
+    {
+     "g": "Building & Safety Division",
+     "p": [
+      {
+       "n": "Craig Carlson",
+       "t": "Building Official",
+       "ph": "(951) 723-3729",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Orlando Hernandez",
+       "t": "Community Development Director",
+       "ph": "",
+       "em": "ohernandez@menifee.ca.gov"
+      },
+      {
+       "n": "Ryan Fowler",
+       "t": "Planning Manager",
+       "ph": "",
+       "em": "rfowler@menifee.ca.gov"
+      },
+      {
+       "n": "Russell Brown",
+       "t": "Senior Planner",
+       "ph": "",
+       "em": "rbrown@menifee.ca.gov"
+      },
+      {
+       "n": "Fernando Herrera",
+       "t": "Senior Planner",
+       "ph": "",
+       "em": "fherrera@menifee.ca.gov"
+      },
+      {
+       "n": "Desiree McGriff",
+       "t": "Associate Planner",
+       "ph": "",
+       "em": "dmcgriff@menifee.ca.gov"
+      },
+      {
+       "n": "Brandon Cleary",
+       "t": "Associate Planner",
+       "ph": "",
+       "em": "bcleary@menifee.ca.gov"
+      },
+      {
+       "n": "Kimberly Luna",
+       "t": "Associate Planner",
+       "ph": "",
+       "em": "kluna@menifee.ca.gov"
+      },
+      {
+       "n": "Jessica McMillen",
+       "t": "Assistant Planner",
+       "ph": "",
+       "em": "jmcmillen@menifee.ca.gov"
+      },
+      {
+       "n": "Genesis Muralles",
+       "t": "Planning Technician",
+       "ph": "",
+       "em": "gmuralles@menifee.ca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    0,
+    3
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Menifee Permit Portal",
+       "n": "Apply, upload plans and pay online",
+       "u": "https://www.menifee.ca.gov/1116/Menifee-Permit-Portal"
+      },
+      {
+       "l": "Submittal Requirements",
+       "n": "Checklists by project type",
+       "u": "https://www.menifee.ca.gov/1120/Submittal-Requirements"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "2026 Fee Schedule",
+       "n": "Building, planning and inspection fees",
+       "u": "https://www.menifee.ca.gov/DocumentCenter/View/23828/2026-Fee-Schedule"
+      },
+      {
+       "l": "Building Codes & Fee Schedule",
+       "n": "Fee schedule overview",
+       "u": "https://www.menifee.ca.gov/1131/Building-Codes-Fee-Schedule"
+      }
+     ]
+    }
+   ]
+  }
  }
 ]
