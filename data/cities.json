@@ -17763,5 +17763,1993 @@
     }
    ]
   }
+ },
+ {
+  "slug": "eastvale",
+  "name": "Eastvale",
+  "full": "City of Eastvale",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.9636,
+   -117.5872
+  ],
+  "aka": [
+   "91752"
+  ],
+  "line": "Eastvale's Community Development Department runs Building Safety and Planning together, with most permits applied for online through the Eastvale Permit Portal (Accela) and over-the-counter issuance available for simple items like water heaters and HVAC.",
+  "start": {
+   "l": "Confirm Zoning",
+   "u": "https://www.eastvaleca.gov/258/Eastvale-Zoning-Code",
+   "s": "Check the Zoning Code and the GIS web map to confirm your parcel's zoning and allowed uses before preparing plans."
+  },
+  "facts": {
+   "first": "Confirm your property's zoning designation through the Zoning Code and the City's GIS web map before preparing plans.",
+   "submit": "Most permits are applied for online through the Eastvale Permit Portal (Accela); to submit in person, bring 4 sets of scaled, complete plans to City Hall with structural calculations and manufacturer specifications where applicable.",
+   "account": "Register a free account on the Eastvale Permit Portal (Accela Citizen Access) to apply online and pay fees.",
+   "appt": "City Hall is open Monday through Thursday, 7:30 a.m. to 5:30 p.m."
+  },
+  "stages": [
+   {
+    "t": "Confirm Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Use the City's GIS web map to confirm the parcel and its zoning",
+     "Review the Zoning Code for allowed uses and development standards",
+     "Call Planning with questions about what your project requires"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "951-703-4460",
+     "em": ""
+    },
+    "behind": "Planning checks the parcel against the Zoning Code and General Plan before any plans are drawn.",
+    "get": "Confirmation of your property's zoning and allowed uses.",
+    "links": [
+     {
+      "l": "Eastvale Zoning Code",
+      "u": "https://www.eastvaleca.gov/258/Eastvale-Zoning-Code",
+      "n": "Zoning code and development standards"
+     },
+     {
+      "l": "GIS Web Map",
+      "u": "https://gis.eastvale.gov/portal/apps/experiencebuilder/experience?id=79a53917526f49cbaa99e9e10a774e24",
+      "n": "Parcel and zoning lookup"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Submittal",
+    "who": "Applicant or design professional",
+    "do": [
+     "Review the Forms & Standard Plans page for your project type",
+     "Complete the Building Permit Application",
+     "Check Submittal Requirements for the documents your plan set needs"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "951-703-4450",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A complete application packet matching the City's submittal checklist.",
+    "links": [
+     {
+      "l": "Forms & Standard Plans",
+      "u": "https://www.eastvaleca.gov/251/Forms-Standard-Plans",
+      "n": "Building permit application and standard plans"
+     },
+     {
+      "l": "Submittal Requirements",
+      "u": "https://www.eastvaleca.gov/256/Submittal-Requirements",
+      "n": "Planning submittal checklists"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Register on the Eastvale Permit Portal (Accela Citizen Access)",
+     "Submit the application and plan set online, or bring 4 sets of plans to City Hall",
+     "Pay by credit card or e-check online, or by check or money order in person"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "951-703-4450",
+     "em": ""
+    },
+    "behind": "The online portal is the City's fastest path from application to approval.",
+    "get": "A logged application routed for plan review.",
+    "links": [
+     {
+      "l": "Eastvale Permit Portal",
+      "u": "https://aca-prod.accela.com/EASTVALE/Default.aspx",
+      "n": "Online application portal"
+     },
+     {
+      "l": "Electronic Submittal Instructions (PDF)",
+      "u": "https://ca-eastvale.civicplus.com/DocumentCenter/View/717/Electronic-Submittal-Instructions-PDF",
+      "n": "How to submit plans electronically"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": "Water heaters and HVAC with no special design requirements are generally reviewed and issued over the counter."
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building Safety",
+    "do": [
+     "Building Safety reviews the plans against the adopted California construction codes",
+     "Track review status and comments in the Permit Portal under My Records"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "951-703-4450",
+     "em": ""
+    },
+    "behind": "The Building Safety team reviews and analyzes construction plans before issuing a permit.",
+    "get": "Approved plans, or a list of corrections.",
+    "links": [
+     {
+      "l": "Building Safety",
+      "u": "https://www.eastvaleca.gov/250/Building-Safety",
+      "n": "Division overview and FAQs"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Review plan check corrections in the Permit Portal",
+     "Resubmit the corrected plan set online or in person"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "951-703-4450",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A corrected, approved plan set once comments are cleared.",
+    "links": [
+     {
+      "l": "Eastvale Permit Portal",
+      "u": "https://aca-prod.accela.com/EASTVALE/Default.aspx",
+      "n": "My Records and resubmittal"
+     }
+    ],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building Division",
+    "do": [
+     "Pay building and development impact fees",
+     "Receive the issued building permit"
+    ],
+    "you": {
+     "l": "Permits",
+     "ph": "951-703-4450",
+     "em": ""
+    },
+    "behind": "Fee schedules are published under the City's AB602 fee transparency page.",
+    "get": "An issued building permit.",
+    "links": [
+     {
+      "l": "Development Impact Fee Transparency",
+      "u": "https://www.eastvaleca.gov/206/Development-Impact-Fee-Transparency",
+      "n": "User fee and development impact fee schedules"
+     },
+     {
+      "l": "User Fee Schedule",
+      "u": "https://portal.laserfiche.com/Portal/Browse.aspx?id=51682&repo=r-78788824",
+      "n": "Current building and planning fees"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Inspections",
+    "do": [
+     "If you applied online, open the permit in My Records, choose Record Information, then Inspections",
+     "Select the next available inspection time or a future time",
+     "If you did not apply online, follow the printed inspection request instructions"
+    ],
+    "you": {
+     "l": "Inspections",
+     "ph": "951-703-4450",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A scheduled building inspection.",
+    "links": [
+     {
+      "l": "How to Request an Inspection (PDF)",
+      "u": "https://www.eastvaleca.gov/DocumentCenter/View/203/HANDOUT--revised-how-to-request-inspection-schedulepdf",
+      "n": "Inspection request instructions"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Building Division",
+    "t": "Building permits and plan check",
+    "ph": "951-703-4450",
+    "em": ""
+   },
+   {
+    "n": "Planning Division",
+    "t": "Zoning and planning applications",
+    "ph": "951-703-4460",
+    "em": ""
+   }
+  ],
+  "office": "12363 Limonite Avenue, Suite 910, Eastvale, CA 91752. Monday through Thursday, 7:30am to 5:30pm.",
+  "links": [
+   {
+    "l": "Community Development Department",
+    "u": "https://www.eastvaleca.gov/249/Community-Development-Department",
+    "n": "Department overview"
+   },
+   {
+    "l": "Building Safety",
+    "u": "https://www.eastvaleca.gov/250/Building-Safety",
+    "n": "Building Safety overview"
+   },
+   {
+    "l": "Planning",
+    "u": "https://www.eastvaleca.gov/253/Planning",
+    "n": "Planning Division overview"
+   },
+   {
+    "l": "Eastvale Permit Portal",
+    "u": "https://aca-prod.accela.com/EASTVALE/Default.aspx",
+    "n": "Online permitting portal"
+   },
+   {
+    "l": "Staff Directory",
+    "u": "https://www.eastvaleca.gov/directory.aspx",
+    "n": "City directory"
+   }
+  ],
+  "sources": [
+   "https://www.eastvaleca.gov/249/Community-Development-Department",
+   "https://www.eastvaleca.gov/250/Building-Safety",
+   "https://www.eastvaleca.gov/251/Forms-Standard-Plans",
+   "https://www.eastvaleca.gov/253/Planning",
+   "https://www.eastvaleca.gov/256/Submittal-Requirements",
+   "https://www.eastvaleca.gov/258/Eastvale-Zoning-Code",
+   "https://www.eastvaleca.gov/206/Development-Impact-Fee-Transparency",
+   "https://www.eastvaleca.gov/directory.aspx",
+   "https://aca-prod.accela.com/EASTVALE/Default.aspx",
+   "https://ca-eastvale.civicplus.com/DocumentCenter/View/717/Electronic-Submittal-Instructions-PDF",
+   "https://www.eastvaleca.gov/DocumentCenter/View/203/HANDOUT--revised-how-to-request-inspection-schedulepdf",
+   "https://portal.laserfiche.com/Portal/Browse.aspx?id=51682&repo=r-78788824",
+   "https://gis.eastvale.gov/portal/apps/experiencebuilder/experience?id=79a53917526f49cbaa99e9e10a774e24"
+  ],
+  "checked": "2026-12-29",
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit & Plan Check Fees",
+    "amt": "Set by schedule, call 951-703-4450",
+    "ex": "Any residential building permit",
+    "cond": "",
+    "rows": [
+     [
+      "Building permit and plan check",
+      "Set by User Fee Schedule"
+     ]
+    ],
+    "how": "Eastvale posts its full User Fee Schedule and Development Impact Fee Schedule online under AB602; the Building Division can confirm the fee for a specific project by phone.",
+    "ul": "User Fee Schedule",
+    "u": "https://portal.laserfiche.com/Portal/Browse.aspx?id=51682&repo=r-78788824"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Department Directory",
+   "u": "https://www.eastvaleca.gov/directory.aspx",
+   "g": [
+    {
+     "g": "Building Safety",
+     "p": [
+      {
+       "n": "Building Division",
+       "t": "Building permits",
+       "ph": "951-703-4450",
+       "em": ""
+      },
+      {
+       "n": "Inspections",
+       "t": "Schedule and inspection questions",
+       "ph": "951-703-4450",
+       "em": ""
+      },
+      {
+       "n": "Permits",
+       "t": "Permit status and issuance",
+       "ph": "951-703-4450",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "Zoning and planning applications",
+       "ph": "951-703-4460",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Code Enforcement",
+     "p": [
+      {
+       "n": "Code Enforcement",
+       "t": "Code compliance",
+       "ph": "951-703-4440",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    0,
+    3
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Eastvale Permit Portal",
+       "n": "Apply and pay online",
+       "u": "https://aca-prod.accela.com/EASTVALE/Default.aspx"
+      },
+      {
+       "l": "Forms & Standard Plans",
+       "n": "Building permit application",
+       "u": "https://www.eastvaleca.gov/251/Forms-Standard-Plans"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "User Fee Schedule",
+       "n": "Building, planning and inspection fees",
+       "u": "https://portal.laserfiche.com/Portal/Browse.aspx?id=51682&repo=r-78788824"
+      },
+      {
+       "l": "Development Impact Fee Transparency",
+       "n": "Fee schedule page",
+       "u": "https://www.eastvaleca.gov/206/Development-Impact-Fee-Transparency"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "jurupa-valley",
+  "name": "Jurupa Valley",
+  "full": "City of Jurupa Valley",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.9972,
+   -117.4847
+  ],
+  "aka": [
+   "92509"
+  ],
+  "line": "Jurupa Valley's Community Development Department reviews permits through Accela, with Planning staff available to meet before a submittal and a Building & Safety team that requires every contractor to register with the City and schedule all inspections.",
+  "start": {
+   "l": "Talk to a Staff Planner",
+   "u": "https://jurupavalley.org/273/Planning-Permits",
+   "s": "Call 951-332-6464 or visit City Hall to speak with a staff planner about zoning, setbacks and what your project needs before you submit."
+  },
+  "facts": {
+   "first": "Call or visit the Community Development Department to confirm your project's zoning, allowed use and development standards before preparing plans.",
+   "submit": "Apply through the Accela Citizen Access portal; contractors must also hold a City of Jurupa Valley Business Registration before pulling permits.",
+   "account": "Register an account on Accela Citizen Access to apply for permits and view submitted plans.",
+   "appt": "City Hall is at 8930 Limonite Avenue; the main line for Building, Planning and Code Enforcement is 951-332-6464."
+  },
+  "stages": [
+   {
+    "t": "Talk to Planning",
+    "who": "Planning Division",
+    "do": [
+     "Call or visit a staff planner before submitting a Planning application or plans",
+     "Confirm land use, zoning, height, setbacks, parking and landscaping standards that apply"
+    ],
+    "you": {
+     "l": "Annette Tam, Planning Manager",
+     "ph": "(951) 332-6464",
+     "em": "atam@jurupavalley.org"
+    },
+    "behind": "Staff planners evaluate projects for compliance with the City's land use, zoning and development policies.",
+    "get": "Guidance on which planning permit, if any, your project needs.",
+    "links": [
+     {
+      "l": "Planning Permits",
+      "u": "https://jurupavalley.org/273/Planning-Permits",
+      "n": "Planning permit types and process"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Register & Prepare",
+    "who": "Applicant or contractor",
+    "do": [
+     "Contractors obtain a City of Jurupa Valley Business Registration",
+     "Gather the Building Permit Application and the checklist for your project type",
+     "Review the applicable construction standards and submittal requirements"
+    ],
+    "you": {
+     "l": "Building Permit Information",
+     "ph": "(951) 332-6464",
+     "em": "buildingpermits@jurupavalley.org"
+    },
+    "behind": "",
+    "get": "A complete application packet matching the City's checklists.",
+    "links": [
+     {
+      "l": "Standards, Forms and Documents",
+      "u": "https://jurupavalley.org/170/Permits-Important-Documents",
+      "n": "Building permit application and checklists"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Register on the Accela Citizen Access portal",
+     "Submit the application and plan set; several residential changeout permit types can be applied for fully online",
+     "Pay fees due at submittal"
+    ],
+    "you": {
+     "l": "Building Permit Information",
+     "ph": "(951) 332-6464",
+     "em": "buildingpermits@jurupavalley.org"
+    },
+    "behind": "The City uses Accela to receive and process both Building and Planning permit applications.",
+    "get": "A logged application routed for plan review.",
+    "links": [
+     {
+      "l": "Accela Citizen Access",
+      "u": "https://aca.accela.com/jurupa/Default.aspx",
+      "n": "Online permit application portal"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": "Residential electrical, mechanical, plumbing changeouts, re-roofs, signs and solar PV can be applied for fully online through Accela."
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building & Safety",
+    "do": [
+     "Building and Safety reviews plans against adopted construction standards",
+     "Register your Accela ID with your account to view plan review documents and comments online"
+    ],
+    "you": {
+     "l": "Irwin Salas, Building Safety & Code Manager",
+     "ph": "(951) 332-6464 Ext 228",
+     "em": ""
+    },
+    "behind": "The Building and Safety Department reviews construction plans before any work begins and inspects work through completion.",
+    "get": "Approved plans, or a list of corrections.",
+    "links": [
+     {
+      "l": "Building & Safety",
+      "u": "https://www.jurupavalley.org/165/Building-Safety",
+      "n": "Department overview"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Review plan check comments in Accela",
+     "Resubmit the corrected plan set through the portal"
+    ],
+    "you": {
+     "l": "Building Permit Information",
+     "ph": "(951) 332-6464",
+     "em": "buildingpermits@jurupavalley.org"
+    },
+    "behind": "",
+    "get": "A corrected, approved plan set once comments are cleared.",
+    "links": [
+     {
+      "l": "Accela Citizen Access",
+      "u": "https://aca.accela.com/jurupa/Default.aspx",
+      "n": "Resubmittal through My Records"
+     }
+    ],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building & Safety",
+    "do": [
+     "Pay building and planning fees due before issuance",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "Building Permit Information",
+     "ph": "(951) 332-6464",
+     "em": "buildingpermits@jurupavalley.org"
+    },
+    "behind": "Permit fees are set by the City's fee schedule or Council resolution.",
+    "get": "An issued building permit.",
+    "links": [
+     {
+      "l": "Standards, Forms and Documents",
+      "u": "https://jurupavalley.org/170/Permits-Important-Documents",
+      "n": "Permit information and quick links"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Building Inspectors",
+    "do": [
+     "All inspections must be scheduled, by the contractor of record",
+     "Request inspections online or see today's scheduled inspections"
+    ],
+    "you": {
+     "l": "Johnnie Rightmer, Building Inspection Supervisor",
+     "ph": "(951) 332-6464 Ext 208",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A scheduled building inspection.",
+    "links": [
+     {
+      "l": "Online Inspection Requests",
+      "u": "https://jurupavalley.org/172/Online-Inspection-Requests",
+      "n": "Request an inspection"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Joe Perez",
+    "t": "Assistant City Manager/Community Development Director",
+    "ph": "(951) 332-6464",
+    "em": "jperez@jurupavalley.org"
+   },
+   {
+    "n": "Dianne Guevara",
+    "t": "Deputy Community Development Director",
+    "ph": "(951) 332-6464 Ext 203",
+    "em": "dguevara@jurupavalley.org"
+   },
+   {
+    "n": "Annette Tam",
+    "t": "Planning Manager",
+    "ph": "(951) 332-6464 Ext 216",
+    "em": "atam@jurupavalley.org"
+   },
+   {
+    "n": "Roberto Gonzalez",
+    "t": "Principal Planner",
+    "ph": "(951) 332-6464 Ext 149",
+    "em": "rgonzalez@jurupavalley.org"
+   },
+   {
+    "n": "Irwin Salas",
+    "t": "Building Safety & Code Manager",
+    "ph": "(951) 332-6464 Ext 228",
+    "em": ""
+   },
+   {
+    "n": "Johnnie Rightmer",
+    "t": "Building Inspection Supervisor",
+    "ph": "(951) 332-6464 Ext 208",
+    "em": ""
+   }
+  ],
+  "office": "8930 Limonite Avenue, Jurupa Valley, CA 92509.",
+  "links": [
+   {
+    "l": "Community Development Department Directory",
+    "u": "https://jurupavalley.org/Directory.aspx?DID=13",
+    "n": "Planning and building staff"
+   },
+   {
+    "l": "Building & Safety",
+    "u": "https://www.jurupavalley.org/165/Building-Safety",
+    "n": "Department overview"
+   },
+   {
+    "l": "Planning Permits",
+    "u": "https://jurupavalley.org/273/Planning-Permits",
+    "n": "Planning permit types"
+   },
+   {
+    "l": "Standards, Forms and Documents",
+    "u": "https://jurupavalley.org/170/Permits-Important-Documents",
+    "n": "Building forms and checklists"
+   },
+   {
+    "l": "Accela Citizen Access",
+    "u": "https://aca.accela.com/jurupa/Default.aspx",
+    "n": "Online permitting portal"
+   }
+  ],
+  "sources": [
+   "https://jurupavalley.org/406/Permits",
+   "https://jurupavalley.org/170/Permits-Important-Documents",
+   "https://jurupavalley.org/273/Planning-Permits",
+   "https://jurupavalley.org/Directory.aspx?DID=13",
+   "https://jurupavalley.org/Directory.aspx?DID=10",
+   "https://jurupavalley.org/directory.aspx",
+   "https://www.jurupavalley.org/165/Building-Safety",
+   "https://aca.accela.com/jurupa/Default.aspx",
+   "https://jurupavalley.org/172/Online-Inspection-Requests"
+  ],
+  "checked": "2026-12-29",
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building & Planning Permit Fees",
+    "amt": "Set by schedule, call (951) 332-6464",
+    "ex": "Any residential building or planning permit",
+    "cond": "",
+    "rows": [
+     [
+      "Building and planning fees",
+      "Set by City fee schedule or Council resolution"
+     ]
+    ],
+    "how": "Jurupa Valley sets permit fees by City fee schedule or Council resolution rather than posting a single public fee schedule page; Building Permit Information can confirm the fee for a specific project by phone or email.",
+    "ul": "Standards, Forms and Documents",
+    "u": "https://jurupavalley.org/170/Permits-Important-Documents"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Department Directory",
+   "u": "https://jurupavalley.org/Directory.aspx?DID=13",
+   "g": [
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Joe Perez",
+       "t": "Assistant City Manager/Community Development Director",
+       "ph": "(951) 332-6464",
+       "em": "jperez@jurupavalley.org"
+      },
+      {
+       "n": "Dianne Guevara",
+       "t": "Deputy Community Development Director",
+       "ph": "(951) 332-6464 Ext 203",
+       "em": "dguevara@jurupavalley.org"
+      },
+      {
+       "n": "Annette Tam",
+       "t": "Planning Manager",
+       "ph": "(951) 332-6464 Ext 216",
+       "em": "atam@jurupavalley.org"
+      },
+      {
+       "n": "Roberto Gonzalez",
+       "t": "Principal Planner",
+       "ph": "(951) 332-6464 Ext 149",
+       "em": "rgonzalez@jurupavalley.org"
+      }
+     ]
+    },
+    {
+     "g": "Building Department",
+     "p": [
+      {
+       "n": "Irwin Salas",
+       "t": "Building Safety & Code Manager",
+       "ph": "(951) 332-6464 Ext 228",
+       "em": ""
+      },
+      {
+       "n": "Johnnie Rightmer",
+       "t": "Building Inspection Supervisor",
+       "ph": "(951) 332-6464 Ext 208",
+       "em": ""
+      },
+      {
+       "n": "Building Permit Information",
+       "t": "General building permit questions",
+       "ph": "(951) 332-6464",
+       "em": "buildingpermits@jurupavalley.org"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    0,
+    2
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Accela Citizen Access",
+       "n": "Apply for building and planning permits",
+       "u": "https://aca.accela.com/jurupa/Default.aspx"
+      },
+      {
+       "l": "Standards, Forms and Documents",
+       "n": "Building permit application and forms",
+       "u": "https://jurupavalley.org/170/Permits-Important-Documents"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building Permit Information",
+       "n": "Call or email for current fees",
+       "u": "https://jurupavalley.org/170/Permits-Important-Documents"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "murrieta",
+  "name": "Murrieta",
+  "full": "City of Murrieta",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.5539,
+   -117.2139
+  ],
+  "aka": [
+   "92562",
+   "92563"
+  ],
+  "line": "Murrieta's Development Services Department runs Building and Safety, Planning, Public Works and Fire plan review from one Self-Service Portal, with a completeness check that runs about 15 business days before a project is routed to plan check.",
+  "start": {
+   "l": "Confirm Address & Zoning",
+   "u": "https://www.murrietaca.gov/254/Planning",
+   "s": "The project needs an address and APN before plans are submitted; confirm zoning with Planning first."
+  },
+  "facts": {
+   "first": "Confirm your property has an address and APN, and check its zoning with the Planning Division, before plans are submitted to Building.",
+   "submit": "Digital submission is required, through the Citizen Self-Service (CSS) Portal; register an account, then submit your Building Permit application and plans online.",
+   "account": "Register a Citizen Self-Service (CSS) account to submit, pay for and track permits.",
+   "appt": "Development Services is open Monday through Thursday, 7:30am to 5:30pm, and alternating Fridays 7:30am to 4:30pm; City Hall is at 1 Town Square."
+  },
+  "stages": [
+   {
+    "t": "Confirm Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Confirm the property is within city limits and has an address and APN",
+     "Check zoning and allowed uses with the Planning Division before drawing plans"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "951-461-6061",
+     "em": ""
+    },
+    "behind": "Planning guides growth by balancing residential, commercial and environmental needs under the General Plan and Development Code.",
+    "get": "Confirmation of zoning and allowed uses for your property.",
+    "links": [
+     {
+      "l": "Planning Division",
+      "u": "https://www.murrietaca.gov/254/Planning",
+      "n": "Division overview and contacts"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Submittal",
+    "who": "Applicant or design professional",
+    "do": [
+     "Review minimum submittal requirements on the Forms & Handouts page",
+     "Complete a DS-147 Building Permit Application",
+     "Prepare digital plan files per the Digital Submittal Requirements"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "951-461-6062",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A complete digital submittal package.",
+    "links": [
+     {
+      "l": "Forms / Handouts",
+      "u": "https://www.murrietaca.gov/172/Forms-Handouts",
+      "n": "Submittal requirements and forms"
+     },
+     {
+      "l": "DS-147 Building Permit Application (PDF)",
+      "u": "https://www.murrietaca.gov/DocumentCenter/View/12123/DS-147-Building-Permit-Application",
+      "n": "Application form"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Register for a Citizen Self-Service (CSS) account",
+     "Submit the Building Permit application and plans through the CSS Portal",
+     "Some permit types, including solar and self-issuing permits, can go through Solar App+ or be self-issued"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "951-461-6062",
+     "em": ""
+    },
+    "behind": "A completeness check runs about 15 business days; a technician reaches out once it is under review.",
+    "get": "A submitted application awaiting the completeness check.",
+    "links": [
+     {
+      "l": "Self-Service Portal (CSS)",
+      "u": "https://murrietaca-energovpub.tylerhost.net/apps/selfservice#/home",
+      "n": "Online submittal and payment portal"
+     }
+    ],
+    "time": "Completeness check approximately 15 business days",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": "Schedule an appointment with a Permit Technician through the Permit Processing tab if needed."
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building & Safety, Planning, Public Works, Fire",
+    "do": [
+     "Each required division reviews the plans for code compliance",
+     "Public Works/Engineering reviews grading, streets, storm drain and encroachment items where applicable",
+     "Fire reviews sprinklers, alarms, access and water supply where applicable"
+    ],
+    "you": {
+     "l": "Andrew Krogh, Building Official",
+     "ph": "951-461-6062",
+     "em": ""
+    },
+    "behind": "Reviews include over-the-counter, in-house and consultant plan checks to confirm code compliance.",
+    "get": "Approved plans, or a list of corrections.",
+    "links": [
+     {
+      "l": "Plan Review Program",
+      "u": "https://www.murrietaca.gov/164/Plan-Review",
+      "n": "Plan review process"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Public Works",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Review plan check corrections through the CSS Portal",
+     "Resubmit the corrected plan set online"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "951-461-6062",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A corrected, approved plan set once comments are cleared.",
+    "links": [
+     {
+      "l": "Self-Service Portal (CSS)",
+      "u": "https://murrietaca-energovpub.tylerhost.net/apps/selfservice#/home",
+      "n": "Resubmittal through the portal"
+     }
+    ],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building & Safety Division",
+    "do": [
+     "Pay plan check and permit fees from the City's Fee Schedule",
+     "Receive the issued building permit"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "951-461-6062",
+     "em": ""
+    },
+    "behind": "Plan check and inspection are billed at posted hourly rates, for example the Building Official at $156.45 an hour and a Senior Plans Examiner at $103.26 an hour.",
+    "get": "An issued building permit.",
+    "links": [
+     {
+      "l": "Comprehensive User Fee Schedule (PDF)",
+      "u": "https://www.murrietaca.gov/DocumentCenter/View/12315/2024-25-Comprehensive-User-Fee-Schedule?bidId=",
+      "n": "City-wide fee schedule"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Building Inspectors",
+    "do": [
+     "Request inspections through the CSS Portal",
+     "Inspections run Monday through Friday, 8am to 4pm; requests after 4pm are not scheduled for the next business day"
+    ],
+    "you": {
+     "l": "Building & Safety Division",
+     "ph": "951-461-6062",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A scheduled inspection, and a run sheet showing AM (8am to noon) or PM (noon to 4pm) timing.",
+    "links": [
+     {
+      "l": "Inspections",
+      "u": "https://www.murrietaca.gov/165/Inspections",
+      "n": "Scheduling and today's run sheet"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "David Chantarangsu",
+    "t": "Development Services Director",
+    "ph": "951-461-6002",
+    "em": ""
+   },
+   {
+    "n": "Andrew Krogh",
+    "t": "Building Official",
+    "ph": "951-461-6062",
+    "em": ""
+   },
+   {
+    "n": "Carl Stiehl",
+    "t": "City Planner",
+    "ph": "951-461-6063",
+    "em": ""
+   },
+   {
+    "n": "David Kim",
+    "t": "Sr Plans Examiner",
+    "ph": "951-461-6062",
+    "em": ""
+   },
+   {
+    "n": "Nolan Berentis",
+    "t": "Code Enforcement Manager",
+    "ph": "951-461-6330",
+    "em": ""
+   }
+  ],
+  "office": "1 Town Square, Murrieta, CA 92562. Monday through Thursday, 7:30am to 5:30pm; alternating Fridays 7:30am to 4:30pm.",
+  "links": [
+   {
+    "l": "Permit Center",
+    "u": "https://www.murrietaca.gov/1330/Permit-Center",
+    "n": "Permit overview"
+   },
+   {
+    "l": "Building & Safety Division",
+    "u": "https://www.murrietaca.gov/162/Building-Safety",
+    "n": "Division overview"
+   },
+   {
+    "l": "Planning Division",
+    "u": "https://www.murrietaca.gov/254/Planning",
+    "n": "Division overview"
+   },
+   {
+    "l": "Development Services Staff Directory",
+    "u": "https://www.murrietaca.gov/m/directory/department?did=6",
+    "n": "Staff directory"
+   },
+   {
+    "l": "Self-Service Portal (CSS)",
+    "u": "https://murrietaca-energovpub.tylerhost.net/apps/selfservice#/home",
+    "n": "Online permitting portal"
+   }
+  ],
+  "sources": [
+   "https://www.murrietaca.gov/1330/Permit-Center",
+   "https://www.murrietaca.gov/162/Building-Safety",
+   "https://www.murrietaca.gov/164/Plan-Review",
+   "https://www.murrietaca.gov/165/Inspections",
+   "https://www.murrietaca.gov/172/Forms-Handouts",
+   "https://www.murrietaca.gov/254/Planning",
+   "https://www.murrietaca.gov/m/directory/department?did=6",
+   "https://www.murrietaca.gov/DocumentCenter/View/12315/2024-25-Comprehensive-User-Fee-Schedule?bidId=",
+   "https://www.murrietaca.gov/DocumentCenter/View/12123/DS-147-Building-Permit-Application",
+   "https://murrietaca-energovpub.tylerhost.net/apps/selfservice#/home"
+  ],
+  "checked": "2026-12-29",
+  "fees": [
+   {
+    "a": 6,
+    "n": "Plan Check & Inspection Hourly Rates",
+    "amt": "$103.26 to $156.45 per hour",
+    "ex": "Plan check or inspection time billed by staff classification",
+    "cond": "Residential and commercial plan check and inspection",
+    "rows": [
+     [
+      "Sr. Plans Examiner, Plan Check",
+      "$103.26/hr"
+     ],
+     [
+      "Building Official, Plan Check",
+      "$156.45/hr"
+     ],
+     [
+      "Building Inspector III, Inspection",
+      "$93.87/hr"
+     ],
+     [
+      "Building Inspector Supervisor, Inspection",
+      "$130.38/hr"
+     ]
+    ],
+    "how": "Murrieta bills plan check and inspection time at posted hourly rates by staff classification, set out in the City's Comprehensive User Fee Schedule, rather than one flat permit fee.",
+    "ul": "Comprehensive User Fee Schedule",
+    "u": "https://www.murrietaca.gov/DocumentCenter/View/12315/2024-25-Comprehensive-User-Fee-Schedule?bidId="
+   }
+  ],
+  "dir": {
+   "t": "Development Services Staff Directory",
+   "u": "https://www.murrietaca.gov/m/directory/department?did=6",
+   "g": [
+    {
+     "g": "Building & Safety Division",
+     "p": [
+      {
+       "n": "Andrew Krogh",
+       "t": "Building Official",
+       "ph": "951-461-6062",
+       "em": ""
+      },
+      {
+       "n": "David Kim",
+       "t": "Sr Plans Examiner",
+       "ph": "951-461-6062",
+       "em": ""
+      },
+      {
+       "n": "Matthew Burnell",
+       "t": "Building Inspector Supervisor",
+       "ph": "951-461-6062",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Carl Stiehl",
+       "t": "City Planner",
+       "ph": "951-461-6063",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Code Enforcement",
+     "p": [
+      {
+       "n": "Nolan Berentis",
+       "t": "Code Enforcement Manager",
+       "ph": "951-461-6330",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    0,
+    2
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Self-Service Portal (CSS)",
+       "n": "Apply, pay and track permits online",
+       "u": "https://murrietaca-energovpub.tylerhost.net/apps/selfservice#/home"
+      },
+      {
+       "l": "DS-147 Building Permit Application",
+       "n": "Application form",
+       "u": "https://www.murrietaca.gov/DocumentCenter/View/12123/DS-147-Building-Permit-Application"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Comprehensive User Fee Schedule",
+       "n": "City-wide hourly rates and fees",
+       "u": "https://www.murrietaca.gov/DocumentCenter/View/12315/2024-25-Comprehensive-User-Fee-Schedule?bidId="
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "rancho-mirage",
+  "name": "Rancho Mirage",
+  "full": "City of Rancho Mirage",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.7397,
+   -116.4128
+  ],
+  "aka": [
+   "92270"
+  ],
+  "line": "Rancho Mirage's Development Services Department splits residential review between Planning, which confirms zoning and any entitlement, and Building & Safety, which runs plan check and inspections entirely by email.",
+  "start": {
+   "l": "Confirm Zoning with Planning",
+   "u": "https://www.ranchomirageca.gov/our_city/city_departments/planning/index.php",
+   "s": "Planning tells applicants what can be built at a given address based on the city's zoning and Land Use Map before any plans are drawn."
+  },
+  "facts": {
+   "first": "Check the Land Use Map and Zoning Ordinance, or call Planning at (760) 328-2266, to confirm what can be built at your address.",
+   "submit": "Submit online through the Online Permitting application assistant; inspections and plan questions go to the Building Division.",
+   "account": "Create an account in the City's EnerGov Self-Service portal to apply for permits online.",
+   "appt": "City Hall is at 69-825 Highway 111, Monday through Friday, 8am to 5pm; construction hours are 7am to 7pm Monday through Saturday, with no work on Sundays or holidays."
+  },
+  "stages": [
+   {
+    "t": "Confirm Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Check the Land Use Map and Interactive Zoning Map for the property",
+     "Call or email Planning to confirm what can be built at the address",
+     "Determine whether the project needs a Planning entitlement before a building permit"
+    ],
+    "you": {
+     "l": "Majna Dukic, Director of Development Services",
+     "ph": "(760) 328-2266",
+     "em": "Planning@RanchoMirageCA.gov"
+    },
+    "behind": "Planning is the first stop for what is allowed to be built at a given address, based on zoning and the General Plan.",
+    "get": "Confirmation of zoning, allowed uses and any required entitlement.",
+    "links": [
+     {
+      "l": "Planning Division",
+      "u": "https://www.ranchomirageca.gov/our_city/city_departments/planning/index.php",
+      "n": "Division overview and contact"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Entitlement Review",
+    "who": "Planning Division",
+    "do": [
+     "Submit the required Planning application if the project needs an entitlement",
+     "Planning and other Development Services divisions review for compliance with city ordinances and design standards"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 328-2266",
+     "em": "Planning@RanchoMirageCA.gov"
+    },
+    "behind": "The entitlement process confirms a project complies with city ordinances and design standards before a permit is issued.",
+    "get": "An approved entitlement, where one is required, before building plan check.",
+    "links": [
+     {
+      "l": "Applications & Forms",
+      "u": "https://www.ranchomirageca.gov/our_city/city_departments/planning/index.php",
+      "n": "Planning applications and the Development Review Guide"
+     }
+    ],
+    "time": "",
+    "cond": "If entitlement is required",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Submittal",
+    "who": "Applicant or design professional",
+    "do": [
+     "Prepare 2 signed sets of architectural, mechanical, electrical, plumbing and structural sheets for residential plans",
+     "Include 2 sets of energy and structural engineering calculations, with truss calculations if applicable",
+     "Gather contractor's license, City business license and workers' compensation information"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "760-202-9253",
+     "em": "building@ranchomirageca.gov"
+    },
+    "behind": "",
+    "get": "A complete plan set matching the city's submittal list.",
+    "links": [
+     {
+      "l": "Building & Safety",
+      "u": "https://www.ranchomirageca.gov/our_city/city_departments/building___safety.php",
+      "n": "Submittal requirements and forms"
+     },
+     {
+      "l": "Building Permit Application (PDF)",
+      "u": "https://www.ranchomirageca.gov/CITY STAFF USE THIS FILE/Applications & Forms/ Building and Safety/Building Permit Application August 2026.pdf",
+      "n": "Application form"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Apply through the Online Permitting application assistant",
+     "Pay invoices through the online Pay Invoice link once fees are assessed"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "760-202-9253",
+     "em": "building@ranchomirageca.gov"
+    },
+    "behind": "",
+    "get": "A logged application routed to Building & Safety for plan review.",
+    "links": [
+     {
+      "l": "Online Permitting",
+      "u": "https://ranchomirageca-energovweb.tylerhost.net/apps/selfservice#/applicationAssistant?sectionName=Trending&showTemplates=false",
+      "n": "Online application portal"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building & Safety",
+    "do": [
+     "Building & Safety checks the plans against the adopted 2025 California Building Codes",
+     "Fire reviews fire protection items separately where required"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "760-202-9253",
+     "em": "building@ranchomirageca.gov"
+    },
+    "behind": "",
+    "get": "Approved plans, or a list of corrections.",
+    "links": [
+     {
+      "l": "Building & Safety",
+      "u": "https://www.ranchomirageca.gov/our_city/city_departments/building___safety.php",
+      "n": "Adopted codes and plan requirements"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Fire"
+    ],
+    "tip": "For fire plan review or inspection, email FireMarshal@ranchomirageca.gov."
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "Building & Safety",
+    "do": [
+     "Pay any Planning entitlement fee and building permit fees due",
+     "Receive the issued building permit"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "760-202-9253",
+     "em": "building@ranchomirageca.gov"
+    },
+    "behind": "",
+    "get": "An issued building permit.",
+    "links": [
+     {
+      "l": "Planning Fee Schedule",
+      "u": "https://www.ranchomirageca.gov/CITY STAFF USE THIS FILE/Department Files/Planning/ Planning/Planning-Fee-Schedule-10.28.20.pdf?t=202402211232590",
+      "n": "Adopted Planning Division fees"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Building Inspectors",
+    "do": [
+     "Email all inspection requests to building@ranchomirageca.gov",
+     "Inspections are conducted Monday through Thursday; expect a response within 48 hours",
+     "Check the Daily Inspections list to see the day's schedule"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "760-202-9253",
+     "em": "building@ranchomirageca.gov"
+    },
+    "behind": "",
+    "get": "A scheduled inspection.",
+    "links": [
+     {
+      "l": "Daily Inspections",
+      "u": "https://ranchomirageca-energovweb.tylerhost.net/apps/selfservice#/inspection/todaysinspections",
+      "n": "Today's inspection schedule"
+     }
+    ],
+    "time": "Typical email response within 48 hours",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": "Construction hours are 7am to 7pm, Monday through Saturday; no work on Sundays or holidays."
+   }
+  ],
+  "people": [
+   {
+    "n": "Majna Dukic",
+    "t": "Director of Development Services",
+    "ph": "(760) 328-2266",
+    "em": "Planning@RanchoMirageCA.gov"
+   }
+  ],
+  "office": "69-825 Highway 111, Rancho Mirage, CA 92270. Monday through Friday, 8am to 5pm.",
+  "links": [
+   {
+    "l": "Building & Safety",
+    "u": "https://www.ranchomirageca.gov/our_city/city_departments/building___safety.php",
+    "n": "Department overview, forms and codes"
+   },
+   {
+    "l": "Planning Division",
+    "u": "https://www.ranchomirageca.gov/our_city/city_departments/planning/index.php",
+    "n": "Division overview and contact"
+   },
+   {
+    "l": "Online Permitting",
+    "u": "https://ranchomirageca-energovweb.tylerhost.net/apps/selfservice#/applicationAssistant?sectionName=Trending&showTemplates=false",
+    "n": "Apply for permits online"
+   },
+   {
+    "l": "Daily Inspections",
+    "u": "https://ranchomirageca-energovweb.tylerhost.net/apps/selfservice#/inspection/todaysinspections",
+    "n": "Today's inspection schedule"
+   }
+  ],
+  "sources": [
+   "https://www.ranchomirageca.gov/our_city/city_departments/building___safety.php",
+   "https://www.ranchomirageca.gov/our_city/city_departments/planning/index.php",
+   "https://ranchomirageca-energovweb.tylerhost.net/apps/selfservice#/applicationAssistant?sectionName=Trending&showTemplates=false",
+   "https://ranchomirageca-energovweb.tylerhost.net/apps/selfservice#/inspection/todaysinspections",
+   "https://www.ranchomirageca.gov/CITY STAFF USE THIS FILE/Department Files/Planning/ Planning/Planning-Fee-Schedule-10.28.20.pdf?t=202402211232590",
+   "https://www.ranchomirageca.gov/CITY STAFF USE THIS FILE/Applications & Forms/ Building and Safety/Building Permit Application August 2026.pdf"
+  ],
+  "checked": "2026-12-29",
+  "fees": [
+   {
+    "a": 6,
+    "n": "Planning Site Development Permit",
+    "amt": "$2,648 to $4,237",
+    "ex": "A single-family home site development permit",
+    "cond": "Residential site development review by Planning",
+    "rows": [
+     [
+      "Single-Family Permit, one-story",
+      "$2,648"
+     ],
+     [
+      "Single-Family Permit, two-story or over-height",
+      "$4,237"
+     ]
+    ],
+    "how": "Rancho Mirage's Planning Division charges a flat site development permit fee that depends on whether the home is one story or two stories or over-height; additional fees may apply depending on project scope.",
+    "ul": "Planning Fee Schedule",
+    "u": "https://www.ranchomirageca.gov/CITY STAFF USE THIS FILE/Department Files/Planning/ Planning/Planning-Fee-Schedule-10.28.20.pdf?t=202402211232590"
+   }
+  ],
+  "dir": {
+   "t": "Development Services Contacts",
+   "u": "https://www.ranchomirageca.gov/our_city/city_departments/planning/index.php",
+   "g": [
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Majna Dukic",
+       "t": "Director of Development Services",
+       "ph": "(760) 328-2266",
+       "em": "Planning@RanchoMirageCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building & Safety",
+     "p": [
+      {
+       "n": "Building & Safety",
+       "t": "Permits, plan check and inspections",
+       "ph": "760-202-9253",
+       "em": "building@ranchomirageca.gov"
+      },
+      {
+       "n": "Fire Marshal",
+       "t": "Fire plan review and inspections",
+       "ph": "",
+       "em": "FireMarshal@ranchomirageca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    1,
+    3
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Online Permitting",
+       "n": "Apply for permits online",
+       "u": "https://ranchomirageca-energovweb.tylerhost.net/apps/selfservice#/applicationAssistant?sectionName=Trending&showTemplates=false"
+      },
+      {
+       "l": "Building Permit Application",
+       "n": "Application form",
+       "u": "https://www.ranchomirageca.gov/CITY STAFF USE THIS FILE/Applications & Forms/ Building and Safety/Building Permit Application August 2026.pdf"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Planning Fee Schedule",
+       "n": "Planning Division fees",
+       "u": "https://www.ranchomirageca.gov/CITY STAFF USE THIS FILE/Department Files/Planning/ Planning/Planning-Fee-Schedule-10.28.20.pdf?t=202402211232590"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "riverside",
+  "name": "Riverside",
+  "full": "City of Riverside",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.9806,
+   -117.3755
+  ],
+  "aka": [
+   "92501",
+   "92503",
+   "92504",
+   "92505",
+   "92506",
+   "92507",
+   "92508"
+  ],
+  "line": "Riverside's Community & Economic Development Department runs permitting through the One Stop Shop, where Planning clearance is required for most building permits before Building & Safety takes the project through plan check, with most services now online through the Public Permit Portal.",
+  "start": {
+   "l": "Confirm Zoning with Planning",
+   "u": "https://riversideca.gov/cedd/planning",
+   "s": "Planning clearance is required for most building permit applications before the Building & Safety Division will accept it for plan check."
+  },
+  "facts": {
+   "first": "Confirm your property's zoning and get Planning clearance before Building & Safety will accept a permit application for plan check.",
+   "submit": "Apply through the Public Permit Portal (POSSE Land Management System) to submit permit applications and electronic plans remotely.",
+   "account": "Register for the Public Permit Portal to submit applications, pay fees, track progress and schedule inspections online.",
+   "appt": "The One Stop Shop at City Hall is open Monday through Friday 9am to 4pm, and Wednesday 10am to 4pm."
+  },
+  "stages": [
+   {
+    "t": "Confirm Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Confirm the property's zoning and allowed uses with Planning",
+     "Obtain Planning clearance, required for most building permit applications before Building & Safety submission"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 826-5371",
+     "em": ""
+    },
+    "behind": "Planning clearance is required for most building permit applications prior to Building & Safety Division submission for plan check.",
+    "get": "Planning clearance to proceed to Building & Safety submission.",
+    "links": [
+     {
+      "l": "Planning",
+      "u": "https://riversideca.gov/cedd/planning",
+      "n": "Division overview and contact"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Submittal",
+    "who": "Applicant or design professional",
+    "do": [
+     "Prepare a professionally drawn plan set: site plan, floor plan, elevations, sections, foundation, framing, structural, electrical, mechanical, plumbing and Title 24 energy forms",
+     "Check the Plan Review Submittal Guidelines and Matrix for residential or commercial checklists",
+     "Larger projects may require plans stamped by a licensed architect or engineer"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 826-5800",
+     "em": "B&SInfo@RiversideCA.gov"
+    },
+    "behind": "",
+    "get": "A complete plan set matching the City's submittal checklist.",
+    "links": [
+     {
+      "l": "Plan Check",
+      "u": "https://riversideca.gov/cedd/building-safety/building-safety-services/plan-check",
+      "n": "Submittal requirements"
+     },
+     {
+      "l": "Forms, Handouts & Bulletins",
+      "u": "https://riversideca.gov/cedd/building-safety/forms-handouts-bulletins",
+      "n": "Plan review guidelines and matrix"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Register and apply through the Public Permit Portal (POSSE Land Management System)",
+     "Pay plan check fees due at initial submittal",
+     "SolarAPP+ handles most residential solar PV applications separately"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 826-5800",
+     "em": "B&SInfo@RiversideCA.gov"
+    },
+    "behind": "Submittals undergo an initial completeness check, typically 1 to 3 business days.",
+    "get": "A logged application routed for plan review.",
+    "links": [
+     {
+      "l": "Public Permit Portal",
+      "u": "https://posselms.riversideca.gov/prod/pub/lms",
+      "n": "Online application and payment portal"
+     }
+    ],
+    "time": "Completeness check typically 1 to 3 business days",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": "Expedited plan review may be available for an additional fee, which can cut turnaround roughly in half."
+   },
+   {
+    "t": "Plan Review",
+    "who": "Plan Check Engineers",
+    "do": [
+     "Plans examiners and licensed plan check engineers review for code and minimum building standard compliance",
+     "Plans are routed through every City department with an interest in the project",
+     "Comments and corrections are issued, and plans are resubmitted until all departments approve"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 826-5800",
+     "em": "B&SInfo@RiversideCA.gov"
+    },
+    "behind": "The plan review process continues until all departments approve the construction plans.",
+    "get": "Approved plans ready for permit issuance, or a list of corrections.",
+    "links": [
+     {
+      "l": "Plan Check",
+      "u": "https://riversideca.gov/cedd/building-safety/building-safety-services/plan-check",
+      "n": "Plan review process and FAQs"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Review plan check comments in the Public Permit Portal",
+     "Resubmit the corrected plan set for another review cycle"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 826-5800",
+     "em": "B&SInfo@RiversideCA.gov"
+    },
+    "behind": "",
+    "get": "A corrected, approved plan set once all comments are cleared.",
+    "links": [
+     {
+      "l": "Public Permit Portal",
+      "u": "https://posselms.riversideca.gov/prod/pub/lms",
+      "n": "Track and resubmit online"
+     }
+    ],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Fees & Issuance",
+    "who": "One Stop Shop",
+    "do": [
+     "Pay outstanding permit fees, plus the General Plan Maintenance and Technology surcharges",
+     "Counter staff stamps the approved plans and issues the permit"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 826-5800",
+     "em": "B&SInfo@RiversideCA.gov"
+    },
+    "behind": "New single-family residential construction is billed $0.57 per square foot for plan check and $0.57 per square foot for the permit fee, plus a combined 14% General Plan Maintenance and Technology surcharge; a 1,500 square foot new home works out to about $1,949.40 before other valuation-based fees.",
+    "get": "An issued building permit.",
+    "links": [
+     {
+      "l": "Building Fee Schedule (PDF)",
+      "u": "https://www.riversideca.gov/cedd/sites/riversideca.gov.cedd/files/pdf/building/forms/126_BUILDING%20FEES_V2.0.pdf",
+      "n": "Current Building & Safety fee schedule"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Permits"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Building Inspectors",
+    "do": [
+     "Call (951) 826-5361 to request a building inspection",
+     "Inspections run daily within regular business hours"
+    ],
+    "you": {
+     "l": "Inspections",
+     "ph": "(951) 826-5361",
+     "em": ""
+    },
+    "behind": "Construction hours are 7am to 7pm Monday through Friday and 8am to 5pm Saturday, with no work on Sundays or federal holidays.",
+    "get": "A scheduled building inspection.",
+    "links": [
+     {
+      "l": "Inspections",
+      "u": "https://riversideca.gov/cedd/building-safety/building-safety-services/inspections",
+      "n": "Inspection process and hours"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Building & Safety Information",
+    "t": "General permit questions",
+    "ph": "(951) 826-5800",
+    "em": "B&SInfo@RiversideCA.gov"
+   },
+   {
+    "n": "Planning Division",
+    "t": "Zoning and entitlement questions",
+    "ph": "(951) 826-5371",
+    "em": ""
+   }
+  ],
+  "office": "3900 Main Street, 3rd Floor, Riverside, CA 92522. Monday through Friday, 9am to 4pm; Wednesday 10am to 4pm.",
+  "links": [
+   {
+    "l": "Permits",
+    "u": "https://riversideca.gov/cedd/building-safety/building-safety-services/permits",
+    "n": "Building & Safety permits overview"
+   },
+   {
+    "l": "Plan Check",
+    "u": "https://riversideca.gov/cedd/building-safety/building-safety-services/plan-check",
+    "n": "Plan review process"
+   },
+   {
+    "l": "Inspections",
+    "u": "https://riversideca.gov/cedd/building-safety/building-safety-services/inspections",
+    "n": "Inspection process"
+   },
+   {
+    "l": "Contact",
+    "u": "https://riversideca.gov/cedd/building-safety/contact",
+    "n": "Phone and email contacts"
+   },
+   {
+    "l": "Planning",
+    "u": "https://riversideca.gov/cedd/planning",
+    "n": "Planning Division overview"
+   },
+   {
+    "l": "Public Permit Portal",
+    "u": "https://posselms.riversideca.gov/prod/pub/lms",
+    "n": "Online permitting portal"
+   }
+  ],
+  "sources": [
+   "https://riversideca.gov/cedd/building-safety/building-safety-services/permits",
+   "https://riversideca.gov/cedd/building-safety/building-safety-services/plan-check",
+   "https://riversideca.gov/cedd/building-safety/building-safety-services/inspections",
+   "https://riversideca.gov/cedd/building-safety/contact",
+   "https://riversideca.gov/cedd/building-safety/online-services/public-permit-portal",
+   "https://riversideca.gov/cedd/planning",
+   "https://www.riversideca.gov/cedd/sites/riversideca.gov.cedd/files/pdf/building/forms/126_BUILDING%20FEES_V2.0.pdf",
+   "https://posselms.riversideca.gov/prod/pub/lms"
+  ],
+  "checked": "2026-12-29",
+  "fees": [
+   {
+    "a": 6,
+    "n": "New Single-Family Dwelling Fee",
+    "amt": "$0.57 per sq ft plan check, $0.57 per sq ft permit, plus 14% surcharge",
+    "ex": "A new 1,500 sq ft single-family home",
+    "cond": "New single-family residential construction (700 to 7,000 sq ft)",
+    "rows": [
+     [
+      "Plan check (1,500 sf x $0.57)",
+      "$855.00"
+     ],
+     [
+      "Permit fee (1,500 sf x $0.57)",
+      "$855.00"
+     ],
+     [
+      "General Plan Maintenance (10%) + Technology (4%) surcharge",
+      "$239.40"
+     ],
+     [
+      "Example total",
+      "$1,949.40"
+     ]
+    ],
+    "how": "Riverside charges new single-family homes a per-square-foot occupancy fee for both plan check and the permit, then adds a combined 14% surcharge (10% General Plan Maintenance plus 4% Technology); valuation-based fees such as SMIP and the state Building Standards fee may also apply.",
+    "ul": "Building Fee Schedule",
+    "u": "https://www.riversideca.gov/cedd/sites/riversideca.gov.cedd/files/pdf/building/forms/126_BUILDING%20FEES_V2.0.pdf"
+   }
+  ],
+  "dir": {
+   "t": "Building & Safety and Planning Contacts",
+   "u": "https://riversideca.gov/cedd/building-safety/contact",
+   "g": [
+    {
+     "g": "Building & Safety",
+     "p": [
+      {
+       "n": "Building & Safety Information",
+       "t": "General permit questions",
+       "ph": "(951) 826-5800",
+       "em": "B&SInfo@RiversideCA.gov"
+      },
+      {
+       "n": "Inspections",
+       "t": "Schedule a building inspection",
+       "ph": "(951) 826-5361",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "Zoning and entitlement questions",
+       "ph": "(951) 826-5371",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    0,
+    2
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Public Permit Portal",
+       "n": "Apply, pay and track permits online",
+       "u": "https://posselms.riversideca.gov/prod/pub/lms"
+      },
+      {
+       "l": "Forms, Handouts & Bulletins",
+       "n": "Applications and submittal guides",
+       "u": "https://riversideca.gov/cedd/building-safety/forms-handouts-bulletins"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building Fee Schedule",
+       "n": "Plan check, permit and surcharge rates",
+       "u": "https://www.riversideca.gov/cedd/sites/riversideca.gov.cedd/files/pdf/building/forms/126_BUILDING%20FEES_V2.0.pdf"
+      }
+     ]
+    }
+   ]
+  }
  }
 ]
