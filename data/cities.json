@@ -19751,5 +19751,1993 @@
     }
    ]
   }
+ },
+ {
+  "slug": "cathedral-city",
+  "name": "Cathedral City",
+  "full": "City of Cathedral City",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.7797,
+   -116.4653
+  ],
+  "aka": [
+   "92234",
+   "92235"
+  ],
+  "line": "Cathedral City's Community & Economic Development Department reviews planning and building together in-house, with applications, plan uploads and fee payments handled through its Citizen Self Service portal.",
+  "start": {
+   "l": "Call or email Planning",
+   "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/planning",
+   "s": "Call (760) 770-0340 or email planning@cathedralcity.gov to confirm zoning, setbacks and what your project needs before you submit."
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "Citizen Self Service (CSS) online portal; Planning applications are dropped off at the counter, not submitted online",
+   "account": "Create a CSS account to submit building applications, upload plans and pay fees",
+   "appt": "City Hall, 68700 Avenida Lalo Guerrero; main line (760) 770-0340, Mon-Fri 8:00am-4:30pm"
+  },
+  "stages": [
+   {
+    "t": "Check Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Call or email Planning to confirm zoning, setbacks and allowed use before you design",
+     "Ask whether your project needs a Planning application or can go straight to Building"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 770-0340",
+     "em": "planning@cathedralcity.gov"
+    },
+    "behind": "Planning staff check the zoning code and any overlay or design-review requirements for the parcel.",
+    "get": "Confirmation of what your project needs before you spend money on plans.",
+    "links": [
+     {
+      "l": "Planning",
+      "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/planning",
+      "n": "Division overview"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Prepare a complete digital plan set; the City accepts plans electronically, no paper sets required",
+     "Gather contractor license, City business license and workers' comp information"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 770-0340",
+     "em": "building@cathedralcity.gov"
+    },
+    "behind": "",
+    "get": "A plan set and documentation package ready to submit.",
+    "links": [
+     {
+      "l": "Building and Safety",
+      "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/building-and-safety",
+      "n": "Division overview"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Online",
+    "who": "Applicant",
+    "do": [
+     "Create a Citizen Self Service account",
+     "Submit the building application and upload plans through the portal; Planning-specific applications are dropped off in person"
+    ],
+    "you": {
+     "l": "Online Support",
+     "ph": "(760) 770-0340",
+     "em": "OnlineSupport@cathedralcity.gov"
+    },
+    "behind": "The portal logs the application and routes it for review.",
+    "get": "A logged application under review.",
+    "links": [
+     {
+      "l": "Self-Service Portal Help",
+      "u": "https://www.cathedralcity.gov/business/self-service-portal-help",
+      "n": "How to use the CSS portal"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building and Safety",
+    "do": [
+     "Wait for plan check comments through the portal"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 770-0340",
+     "em": "building@cathedralcity.gov"
+    },
+    "behind": "Plan check is billed at 65% of the building permit fee and reviews structural, electrical, plumbing and mechanical work together.",
+    "get": "Approval, or a corrections list.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Answer every correction and upload the revised set through the portal"
+    ],
+    "you": {
+     "l": "Online Support",
+     "ph": "(760) 770-0340",
+     "em": "OnlineSupport@cathedralcity.gov"
+    },
+    "behind": "",
+    "get": "Approved plans once comments are cleared.",
+    "links": [],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay & Issue",
+    "who": "Applicant",
+    "do": [
+     "Pay the invoiced fees through the CSS portal",
+     "Receive the issued permit through the portal"
+    ],
+    "you": {
+     "l": "Online Support",
+     "ph": "(760) 770-0340",
+     "em": "OnlineSupport@cathedralcity.gov"
+    },
+    "behind": "A flat $92 permit issuance fee applies to every permit.",
+    "get": "An issued permit.",
+    "links": [
+     {
+      "l": "Estimated Development Fees",
+      "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/building-and-safety/estimated-development-fees",
+      "n": "Fee information"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building and Safety",
+    "do": [
+     "Call (760) 770-0340 between 7:00 and 7:30am the day of inspection to get a window, or use the Digital Inspection Program for eligible trade permits (re-roof, HVAC, water heater, window/door changeout, sewer connection) by submitting photos through the portal"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 770-0340",
+     "em": "building@cathedralcity.gov"
+    },
+    "behind": "Inspections run Monday through Thursday only.",
+    "get": "Pass or corrections to fix before reinspection.",
+    "links": [
+     {
+      "l": "Digital Inspection Program",
+      "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/building-and-safety/digital-inspection-program-dip",
+      "n": "Photo-based inspection for eligible permits"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Finish & C of O",
+    "who": "Building and Safety",
+    "do": [
+     "Pass final inspection",
+     "Pay the Certificate of Occupancy fee for single-family residential, if applicable"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 770-0340",
+     "em": "building@cathedralcity.gov"
+    },
+    "behind": "",
+    "get": "A closed-out, finaled permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Mark Muenzer",
+    "t": "Director of Community and Economic Development",
+    "ph": "(760) 202-2433",
+    "em": ""
+   },
+   {
+    "n": "Cynthia Schultz",
+    "t": "Planning Manager",
+    "ph": "(760) 770-0386",
+    "em": ""
+   },
+   {
+    "n": "Manuel Rocha",
+    "t": "Assistant Planner",
+    "ph": "(760) 202-2492",
+    "em": ""
+   },
+   {
+    "n": "Clarence Smith",
+    "t": "Planning Assistant",
+    "ph": "(760) 770-0358",
+    "em": ""
+   },
+   {
+    "n": "Planning Division",
+    "t": "General planning questions",
+    "ph": "(760) 770-0340",
+    "em": "planning@cathedralcity.gov"
+   },
+   {
+    "n": "Building and Safety",
+    "t": "General building questions",
+    "ph": "(760) 770-0340",
+    "em": "building@cathedralcity.gov"
+   }
+  ],
+  "office": "68700 Avenida Lalo Guerrero, Cathedral City, CA 92234.",
+  "links": [
+   {
+    "l": "Planning Staff Directory",
+    "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/planning/staff-directory",
+    "n": "Named planning staff"
+   },
+   {
+    "l": "Building and Safety",
+    "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/building-and-safety",
+    "n": "Department overview"
+   },
+   {
+    "l": "Building FAQs",
+    "u": "https://www.cathedralcity.gov/departments/building-and-safety/frequently-asked-questions",
+    "n": "Permit and inspection FAQs"
+   },
+   {
+    "l": "Self-Service Portal Help",
+    "u": "https://www.cathedralcity.gov/business/self-service-portal-help",
+    "n": "How to use the CSS portal"
+   }
+  ],
+  "extra": null,
+  "sources": [
+   "https://www.cathedralcity.gov/departments",
+   "https://www.cathedralcity.gov/departments/community-economic-development-department/building-and-safety",
+   "https://www.cathedralcity.gov/departments/community-economic-development-department/planning",
+   "https://www.cathedralcity.gov/departments/community-economic-development-department/planning/staff-directory",
+   "https://www.cathedralcity.gov/departments/building-and-safety/frequently-asked-questions",
+   "https://www.cathedralcity.gov/business/self-service-portal-help",
+   "https://www.cathedralcity.gov/departments/community-economic-development-department/building-and-safety/digital-inspection-program-dip",
+   "https://www.cathedralcity.gov/departments/community-economic-development-department/building-and-safety/estimated-development-fees",
+   "https://www.cathedralcity.gov/home/showpublisheddocument/12716/639191046262288102"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 4,
+    "n": "Building Permit Fee, Valuation-Based",
+    "amt": "$4,761.08 at $300,000 valuation",
+    "ex": "A new house valued at $300,000",
+    "cond": "Most new construction and additions",
+    "rows": [
+     [
+      "$100,001-$500,000",
+      "$2,773.08 + $9.94 per additional $1,000"
+     ],
+     [
+      "At $300,000 valuation",
+      "$2,773.08 + (200 x $9.94) = $4,761.08"
+     ]
+    ],
+    "how": "The Master Schedule of User and Regulatory Fees prices new construction on a tiered valuation table. Plan check is billed separately at 65% of this fee, plus a flat $92 permit issuance fee and separate impact fees that depend on square footage, so this is only the base building permit line.",
+    "ul": "Master Schedule of User and Regulatory Fees",
+    "u": "https://www.cathedralcity.gov/home/showpublisheddocument/12716/639191046262288102"
+   },
+   {
+    "a": 6,
+    "n": "Plan Check & Issuance",
+    "amt": "65% of permit fee, plus $92",
+    "ex": "Plan check and issuance on the $300,000 example above",
+    "cond": "Applies on top of the building permit fee",
+    "rows": [
+     [
+      "Plan check (65% of $4,761.08)",
+      "$3,094.70"
+     ],
+     [
+      "Permit issuance",
+      "$92.00"
+     ]
+    ],
+    "how": "Plan check is billed at 65% of the building permit fee, and a flat $92 issuance fee is charged when the permit is picked up.",
+    "ul": "Master Schedule of User and Regulatory Fees",
+    "u": "https://www.cathedralcity.gov/home/showpublisheddocument/12716/639191046262288102"
+   }
+  ],
+  "dir": {
+   "t": "Planning Staff Directory",
+   "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/planning/staff-directory",
+   "g": [
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Mark Muenzer",
+       "t": "Director of Community and Economic Development",
+       "ph": "(760) 202-2433",
+       "em": ""
+      },
+      {
+       "n": "Cynthia Schultz",
+       "t": "Planning Manager",
+       "ph": "(760) 770-0386",
+       "em": ""
+      },
+      {
+       "n": "Manuel Rocha",
+       "t": "Assistant Planner",
+       "ph": "(760) 202-2492",
+       "em": ""
+      },
+      {
+       "n": "Clarence Smith",
+       "t": "Planning Assistant",
+       "ph": "(760) 770-0358",
+       "em": ""
+      },
+      {
+       "n": "Planning Division",
+       "t": "General planning questions",
+       "ph": "(760) 770-0340",
+       "em": "planning@cathedralcity.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "p": [
+      {
+       "n": "Building and Safety",
+       "t": "General building questions",
+       "ph": "(760) 770-0340",
+       "em": "building@cathedralcity.gov"
+      },
+      {
+       "n": "Online Support",
+       "t": "CSS portal help",
+       "ph": "(760) 770-0340",
+       "em": "OnlineSupport@cathedralcity.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Self-Service Portal Help",
+       "n": "How to create a CSS account and submit",
+       "u": "https://www.cathedralcity.gov/business/self-service-portal-help"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Estimated Development Fees",
+       "n": "Fee schedule and estimate sheets",
+       "u": "https://www.cathedralcity.gov/departments/community-economic-development-department/building-and-safety/estimated-development-fees"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "slug": "coachella",
+  "name": "Coachella",
+  "full": "City of Coachella",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.6803,
+   -116.1739
+  ],
+  "aka": [
+   "92236"
+  ],
+  "line": "Coachella's Community Development Department reviews building and planning applications in-house, by email rather than an online portal, from a dedicated Permit Center open Monday through Thursday.",
+  "start": {
+   "l": "Email the Building Department",
+   "u": "https://coachella.org/departments/community-development/building-and-safety",
+   "s": "Email buildingservices@coachella.org or call (760) 398-3002 to ask what your project needs before you prepare plans."
+  },
+  "facts": {
+   "first": "Community Development Department",
+   "submit": "Email the application and plan set to Building or Planning; no online portal",
+   "account": "None needed; submittals are by email",
+   "appt": "Coachella Permit Center, 53990 Enterprise Way; 7:00am-6:00pm Monday-Thursday, closed Fridays"
+  },
+  "stages": [
+   {
+    "t": "Check Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Call (760) 398-3102 or email planning@coachella.org to confirm zoning and allowed use"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 398-3102",
+     "em": "planning@coachella.org"
+    },
+    "behind": "",
+    "get": "Confirmation of what approvals your project needs.",
+    "links": [
+     {
+      "l": "Community Development",
+      "u": "https://coachella.org/departments/community-development",
+      "n": "Department overview"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Prepare two full plan sets (24x36 minimum, no photocopies of sealed sheets), structural and truss calculations, and Title 24 energy forms",
+     "Arrange Riverside County Fire sprinkler plans if applicable"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 398-3002",
+     "em": "buildingservices@coachella.org"
+    },
+    "behind": "",
+    "get": "A complete submittal package.",
+    "links": [
+     {
+      "l": "Minimum Requirements for Submittals of Residential Plans",
+      "u": "https://coachella.org/home/showpublisheddocument/9983/638616739673330000",
+      "n": "Submittal checklist"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit by Email",
+    "who": "Applicant",
+    "do": [
+     "Email the building application package to Building, or the planning application to Planning"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 398-3002",
+     "em": "buildingservices@coachella.org"
+    },
+    "behind": "There is no online permit portal; submittals and most communication go by email.",
+    "get": "A logged application.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building and Planning",
+    "do": [
+     "Wait for review comments by email"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 398-3002",
+     "em": "buildingservices@coachella.org"
+    },
+    "behind": "Building and Planning review concurrently.",
+    "get": "Approval, or correction comments.",
+    "links": [],
+    "time": "3-10 business days for a complete ADU application",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Answer every comment and resubmit the corrected set by email"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 398-3002",
+     "em": "buildingservices@coachella.org"
+    },
+    "behind": "",
+    "get": "Approved plans once comments are cleared.",
+    "links": [],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay & Issue",
+    "who": "Applicant",
+    "do": [
+     "Pay plan check, permit and impact fees",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 398-3002",
+     "em": "buildingservices@coachella.org"
+    },
+    "behind": "",
+    "get": "An issued permit.",
+    "links": [
+     {
+      "l": "Credit Card Authorization Form",
+      "u": "https://www.coachella.org/services/document-central/-folder-20",
+      "n": "Payment form"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building and Safety",
+    "do": [
+     "Call (760) 398-3002 and leave a detailed voicemail at least 24 hours in advance to request an inspection"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 398-3002",
+     "em": "buildingservices@coachella.org"
+    },
+    "behind": "",
+    "get": "Pass or a corrections list to fix before reinspection.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Finalize or TCO",
+    "who": "Building and Safety",
+    "do": [
+     "Pass final inspection and submit the smoke/CO alarm self-certification",
+     "Apply for a Temporary Certificate of Occupancy if early occupancy is needed, which requires sign-off from Building, Planning, Fire, Public Works, Field Engineering, Sanitary District and Water Engineering"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 398-3002",
+     "em": "buildingservices@coachella.org"
+    },
+    "behind": "",
+    "get": "A finaled permit or a Temporary Certificate of Occupancy.",
+    "links": [
+     {
+      "l": "TCO Application",
+      "u": "https://coachella.org/home/showpublisheddocument/9933/638616733817230000",
+      "n": "Temporary Certificate of Occupancy"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Kendra Reif",
+    "t": "Community Development Director",
+    "ph": "(760) 398-3502",
+    "em": ""
+   },
+   {
+    "n": "Adrian Moreno",
+    "t": "Associate Planner",
+    "ph": "(760) 398-3502 ext. 118",
+    "em": "amoreno@coachella.org"
+   },
+   {
+    "n": "Planning Division",
+    "t": "General planning questions",
+    "ph": "(760) 398-3102",
+    "em": "planning@coachella.org"
+   },
+   {
+    "n": "Building and Safety",
+    "t": "General building questions",
+    "ph": "(760) 398-3002",
+    "em": "buildingservices@coachella.org"
+   },
+   {
+    "n": "Code Enforcement",
+    "t": "Code questions",
+    "ph": "(760) 398-4978",
+    "em": "codeenforcement@coachella.org"
+   }
+  ],
+  "office": "53990 Enterprise Way, Coachella, CA 92236.",
+  "links": [
+   {
+    "l": "Community Development",
+    "u": "https://coachella.org/departments/community-development",
+    "n": "Department overview"
+   },
+   {
+    "l": "Building and Safety",
+    "u": "https://coachella.org/departments/community-development/building-and-safety",
+    "n": "Division overview"
+   },
+   {
+    "l": "ADU & JADU Processing Guide",
+    "u": "https://coachella.org/home/showpublisheddocument/9437/638410993103900000",
+    "n": "Pre-approved ADU plans and process"
+   },
+   {
+    "l": "Document Central (forms)",
+    "u": "https://www.coachella.org/services/document-central/-folder-20",
+    "n": "Building permit application and payment forms"
+   }
+  ],
+  "extra": null,
+  "sources": [
+   "https://coachella.org/departments/community-development",
+   "https://coachella.org/departments/community-development/building-and-safety",
+   "https://coachella.org/home/showpublisheddocument/9983/638616739673330000",
+   "https://coachella.org/home/showpublisheddocument/9437/638410993103900000",
+   "https://coachella.org/home/showpublisheddocument/9933/638616733817230000",
+   "https://www.coachella.org/services/document-central/-folder-20",
+   "https://ceqanet.lci.ca.gov/2025110898"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 5,
+    "n": "Building & Planning Fees",
+    "amt": "Set by schedule, call (760) 398-3002",
+    "ex": "Any residential building or planning permit",
+    "cond": "",
+    "rows": [
+     [
+      "Building and planning fees",
+      "Set by the Development Services fee schedule"
+     ]
+    ],
+    "how": "Coachella's most recent published fee document is dated 2014 and does not price a typical new single-family residence by valuation, so Building and Safety confirms the current fee for a specific project by phone before you submit.",
+    "ul": "Development Services Fees",
+    "u": "https://coachella.org/home/showpublisheddocument/9949/638616735596270000"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Contacts",
+   "u": "https://coachella.org/departments/community-development",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Kendra Reif",
+       "t": "Community Development Director",
+       "ph": "(760) 398-3502",
+       "em": ""
+      },
+      {
+       "n": "Adrian Moreno",
+       "t": "Associate Planner",
+       "ph": "(760) 398-3502 ext. 118",
+       "em": "amoreno@coachella.org"
+      }
+     ]
+    },
+    {
+     "g": "Planning & Building",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "General planning questions",
+       "ph": "(760) 398-3102",
+       "em": "planning@coachella.org"
+      },
+      {
+       "n": "Building and Safety",
+       "t": "General building questions",
+       "ph": "(760) 398-3002",
+       "em": "buildingservices@coachella.org"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Document Central",
+       "n": "Building permit application form",
+       "u": "https://www.coachella.org/services/document-central/-folder-20"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Development Services Fees",
+       "n": "Call to confirm current fee",
+       "u": "https://coachella.org/home/showpublisheddocument/9949/638616735596270000"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "slug": "indio",
+  "name": "Indio",
+  "full": "City of Indio",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.7206,
+   -116.2156
+  ],
+  "aka": [
+   "92201",
+   "92203"
+  ],
+  "line": "Indio's Community Development Department reviews building permits in-house through its Citizen Self Service portal, with virtual video inspections available for several common trade permits.",
+  "start": {
+   "l": "Call Building & Safety",
+   "u": "https://www.indio.org/departments/community-development-department/building-safety-division/faqs",
+   "s": "Call (760) 391-4110 to confirm zoning and permit requirements before you design, then apply through Citizen Self Service."
+  },
+  "facts": {
+   "first": "Community Development Department",
+   "submit": "Citizen Self Service (CSS) online portal; required for all building permit applications since January 2024",
+   "account": "Create a Citizen Self Service account to apply, pay fees and schedule inspections",
+   "appt": "City Hall; Building and Safety (760) 391-4110, Planning counter on site"
+  },
+  "stages": [
+   {
+    "t": "Check Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Visit or call the Planning counter at City Hall to confirm zoning, setbacks and exemptions before you design"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 391-4110",
+     "em": "planning@indio.org"
+    },
+    "behind": "",
+    "get": "Confirmation of what your project needs.",
+    "links": [
+     {
+      "l": "Building & Safety FAQs",
+      "u": "https://www.indio.org/departments/community-development-department/building-safety-division/faqs",
+      "n": "Permit basics"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Documents",
+    "who": "Applicant or design professional",
+    "do": [
+     "Assemble the plan set per the Plan Submittal Update Checklist, with structural, plumbing, electrical, mechanical and Title 24 documentation",
+     "Gather contractor license, City business license and workers' comp proof"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 391-4110",
+     "em": "inspection@indio.org"
+    },
+    "behind": "",
+    "get": "A complete submittal package.",
+    "links": [
+     {
+      "l": "Plan Submittal Update Checklist",
+      "u": "https://indio.org/home/showpublisheddocument/532/638283042272030000",
+      "n": "Required documentation"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Online",
+    "who": "Applicant",
+    "do": [
+     "Create a Citizen Self Service account and submit the building application and plans"
+    ],
+    "you": {
+     "l": "Citizen Self Service",
+     "ph": "(760) 391-4110",
+     "em": "inspection@indio.org"
+    },
+    "behind": "All building permit applications have gone through Citizen Self Service since January 2024.",
+    "get": "A logged application.",
+    "links": [
+     {
+      "l": "Citizen Self Service",
+      "u": "https://www.indio.org/services/citizen-self-service",
+      "n": "Online permit portal"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Plans Examiner",
+    "do": [
+     "Wait for plan check comments through the portal"
+    ],
+    "you": {
+     "l": "Supervising Plans Examiner",
+     "ph": "(760) 391-4099",
+     "em": ""
+    },
+    "behind": "A plans examiner checks structural, zoning and energy code compliance.",
+    "get": "Approval, or a corrections list.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Answer every comment and resubmit the corrected plans through the portal"
+    ],
+    "you": {
+     "l": "Citizen Self Service",
+     "ph": "(760) 391-4110",
+     "em": "inspection@indio.org"
+    },
+    "behind": "",
+    "get": "Approved plans once comments are cleared.",
+    "links": [],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay & Issue",
+    "who": "Applicant",
+    "do": [
+     "Pay Building & Safety fees online (card or e-check)",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "Pay Building & Safety Fees",
+     "ph": "(760) 391-4110",
+     "em": "inspection@indio.org"
+    },
+    "behind": "",
+    "get": "An issued permit.",
+    "links": [
+     {
+      "l": "Pay Building & Safety Fees",
+      "u": "https://indio.org/services/pay/for-building-safety-fees",
+      "n": "Online fee payment"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Inspector",
+    "do": [
+     "Schedule inspections through Citizen Self Service for permits applied online",
+     "Ask about a free virtual video inspection for eligible trade permits (solar, patio cover, water heater, HVAC/panel changeout, reroof, window changeout)"
+    ],
+    "you": {
+     "l": "Ruben Franz, Building Inspector Supervisor",
+     "ph": "(760) 541-4210",
+     "em": "rfranz@indio.org"
+    },
+    "behind": "Inspections must be requested within 12 months of permit issuance.",
+    "get": "Pass or corrections to fix before reinspection.",
+    "links": [
+     {
+      "l": "Inspections",
+      "u": "https://www.indio.org/departments/community-development-department/building-safety-division/inspections",
+      "n": "Scheduling and virtual inspections"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Brian Halvorson",
+    "t": "Community Development Director",
+    "ph": "(760) 541-4255",
+    "em": ""
+   },
+   {
+    "n": "Gustavo Gomez",
+    "t": "Principal Planner",
+    "ph": "(760) 391-4086",
+    "em": ""
+   },
+   {
+    "n": "Scott Albright",
+    "t": "Senior Planner",
+    "ph": "(760) 541-4228",
+    "em": ""
+   },
+   {
+    "n": "Luis Uribe",
+    "t": "Supervising Plans Examiner",
+    "ph": "(760) 391-4099",
+    "em": ""
+   },
+   {
+    "n": "Ruben Franz",
+    "t": "Building Inspector Supervisor",
+    "ph": "(760) 541-4210",
+    "em": "rfranz@indio.org"
+   },
+   {
+    "n": "Erika Garcia",
+    "t": "Permit Technician I",
+    "ph": "(760) 541-4408",
+    "em": ""
+   }
+  ],
+  "office": "100 Civic Center Mall, Indio, CA 92201.",
+  "links": [
+   {
+    "l": "Community Development Staff",
+    "u": "https://www.indio.org/departments/community-development-department/community-development-staff",
+    "n": "Named staff directory"
+   },
+   {
+    "l": "Building & Safety FAQs",
+    "u": "https://www.indio.org/departments/community-development-department/building-safety-division/faqs",
+    "n": "Permit basics"
+   },
+   {
+    "l": "Citizen Self Service",
+    "u": "https://www.indio.org/services/citizen-self-service",
+    "n": "Online permit portal"
+   },
+   {
+    "l": "Inspections",
+    "u": "https://www.indio.org/departments/community-development-department/building-safety-division/inspections",
+    "n": "Scheduling and virtual inspections"
+   }
+  ],
+  "extra": null,
+  "sources": [
+   "https://www.indio.org/departments/community-development-department",
+   "https://www.indio.org/departments/community-development-department/community-development-staff",
+   "https://www.indio.org/departments/community-development-department/building-safety-division/faqs",
+   "https://www.indio.org/departments/community-development-department/building-safety-division/inspections",
+   "https://www.indio.org/services/citizen-self-service",
+   "https://indio.org/home/showpublisheddocument/532/638283042272030000",
+   "https://indio.org/services/pay/for-building-safety-fees",
+   "https://indio.org/home/showpublisheddocument/1296/637874439369600000"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 5,
+    "n": "Building Permit & Plan Check, Valuation-Based",
+    "amt": "$3,182 at $300,000 valuation",
+    "ex": "A new house valued at $300,000, plan check and permit fee lines only",
+    "cond": "Most new construction, using the Cost-of-Service Fee Schedule",
+    "rows": [
+     [
+      "Building permit fee, $100,000 bracket",
+      "$1,073 + $2.71 per additional $1,000"
+     ],
+     [
+      "Plan check fee, $100,000 bracket",
+      "$1,431 + $0.68 per additional $1,000"
+     ],
+     [
+      "At $300,000 valuation",
+      "$1,615 + $1,567 = $3,182"
+     ]
+    ],
+    "how": "The Cost-of-Service Fee Schedule (as of February 15, 2022) prices the building permit and plan check fee separately on a valuation table. Trade permit plan checks (plumbing, mechanical, electrical), fire plan review and other project-specific fees are billed on top and are not included in this figure.",
+    "ul": "Cost-of-Service Fee Schedule",
+    "u": "https://indio.org/home/showpublisheddocument/1296/637874439369600000"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Staff",
+   "u": "https://www.indio.org/departments/community-development-department/community-development-staff",
+   "g": [
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Brian Halvorson",
+       "t": "Community Development Director",
+       "ph": "(760) 541-4255",
+       "em": ""
+      },
+      {
+       "n": "Gustavo Gomez",
+       "t": "Principal Planner",
+       "ph": "(760) 391-4086",
+       "em": ""
+      },
+      {
+       "n": "Scott Albright",
+       "t": "Senior Planner",
+       "ph": "(760) 541-4228",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Building & Safety Division",
+     "p": [
+      {
+       "n": "Luis Uribe",
+       "t": "Supervising Plans Examiner",
+       "ph": "(760) 391-4099",
+       "em": ""
+      },
+      {
+       "n": "Ruben Franz",
+       "t": "Building Inspector Supervisor",
+       "ph": "(760) 541-4210",
+       "em": "rfranz@indio.org"
+      },
+      {
+       "n": "Erika Garcia",
+       "t": "Permit Technician I",
+       "ph": "(760) 541-4408",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    5
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Citizen Self Service",
+       "n": "Apply, pay and schedule inspections online",
+       "u": "https://www.indio.org/services/citizen-self-service"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Pay Building & Safety Fees",
+       "n": "Online fee payment",
+       "u": "https://indio.org/services/pay/for-building-safety-fees"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "slug": "la-quinta",
+  "name": "La Quinta",
+  "full": "City of La Quinta",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.6753,
+   -116.2975
+  ],
+  "aka": [
+   "92253"
+  ],
+  "line": "La Quinta's Design and Development Department requires every building and planning submittal to go through The HUB online portal, with in-house staff supplemented by a contracted plan reviewer for overflow.",
+  "start": {
+   "l": "Submit a Preliminary Review",
+   "u": "https://www.laquintaca.gov/business/design-and-development/development-services/process-flow-charts",
+   "s": "Call (760) 777-7125 or submit a Preliminary Review Application to Planning before you design, to confirm zoning and likely requirements."
+  },
+  "facts": {
+   "first": "Design and Development Department",
+   "submit": "The HUB Online Portal (Tyler Technologies); in-person submittal is not accepted",
+   "account": "Create a HUB account to submit, track and pay for permits",
+   "appt": "City Hall; main line (760) 777-7000, Building Division (760) 777-7125"
+  },
+  "stages": [
+   {
+    "t": "Preliminary Review",
+    "who": "Planning Division",
+    "do": [
+     "Submit a Preliminary Review Application to discuss scope, zoning standards and likely fees before you prepare full plans"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 777-7023",
+     "em": "Planning@LaQuintaCA.gov"
+    },
+    "behind": "",
+    "get": "Guidance on zoning, standards and which entitlement, if any, your project needs.",
+    "links": [
+     {
+      "l": "Process Flow Charts",
+      "u": "https://www.laquintaca.gov/business/design-and-development/development-services/process-flow-charts",
+      "n": "Review process overview"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Entitlement Review",
+    "who": "Planning Division",
+    "do": [
+     "Submit the matching Planning application through The HUB if your project needs an entitlement (site development permit, variance, etc.)"
+    ],
+    "you": {
+     "l": "Cheri Flores, Planning Manager",
+     "ph": "(760) 777-7067",
+     "em": "CLFlores@LaQuintaCA.gov"
+    },
+    "behind": "Larger projects go to the Planning Commission or City Council for a public hearing.",
+    "get": "Planning approval before Building plan check.",
+    "links": [
+     {
+      "l": "Planning Applications & Permits",
+      "u": "https://www.laquintaca.gov/business/design-and-development/planning-division/applications-permits",
+      "n": "Planning application types"
+     }
+    ],
+    "time": "",
+    "cond": "If an entitlement is required",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Submit Through HUB",
+    "who": "Applicant",
+    "do": [
+     "Create a HUB account and submit the building permit application and plans online",
+     "Pay the plan check deposit (set by project size)"
+    ],
+    "you": {
+     "l": "HUB Customer Center",
+     "ph": "(760) 777-7125",
+     "em": "customercenter@laquintaca.gov"
+    },
+    "behind": "The HUB replaced the legacy TRAKiT system in August 2023; in-person paper submittal is no longer accepted.",
+    "get": "A logged application routed for plan check.",
+    "links": [
+     {
+      "l": "The HUB Online Portal",
+      "u": "https://www.laquintaca.gov/business/the-hub/the-hub-online-portal",
+      "n": "Online submittal and tracking"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building Division",
+    "do": [
+     "Wait for plan check comments through HUB"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(760) 777-7125",
+     "em": "buildingdivision@laquintaca.gov"
+    },
+    "behind": "A city plans examiner or, for overflow, a contracted plan review firm checks the set.",
+    "get": "Approval, or a corrections list.",
+    "links": [
+     {
+      "l": "Plan Check Schedule",
+      "u": "https://www.laquintaca.gov/our-city/city-departments/design-and-development/building-division/plan-check-schedule",
+      "n": "Live plan check assignment list"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Address every comment and resubmit through HUB"
+    ],
+    "you": {
+     "l": "HUB Customer Center",
+     "ph": "(760) 777-7125",
+     "em": "customercenter@laquintaca.gov"
+    },
+    "behind": "",
+    "get": "Approved plans once comments are cleared.",
+    "links": [],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Public Works",
+    "who": "Public Works",
+    "do": [
+     "Obtain the Public Works building permit clearance (Green Sheet) confirming grading, drainage and encroachment conditions are met"
+    ],
+    "you": {
+     "l": "Development Services",
+     "ph": "(760) 777-7045",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Clearance to release the building permit.",
+    "links": [
+     {
+      "l": "Building Permit Clearance",
+      "u": "https://www.laquintaca.gov/business/design-and-development/development-services/building-permit-clearance",
+      "n": "Green Sheet process"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Public Works"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Pay & Issue",
+    "who": "Applicant",
+    "do": [
+     "Pay permit, plan check and impact fees through HUB",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "HUB Customer Center",
+     "ph": "(760) 777-7125",
+     "em": "customercenter@laquintaca.gov"
+    },
+    "behind": "",
+    "get": "An issued permit.",
+    "links": [
+     {
+      "l": "Fee Information & Schedules",
+      "u": "https://laquintaca.gov/business/design-and-development/building-division/fee-information-schedules",
+      "n": "Fee schedule"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Inspector",
+    "do": [
+     "Request inspections through HUB or by calling (760) 777-7097"
+    ],
+    "you": {
+     "l": "Development Services",
+     "ph": "(760) 777-7097",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Pass or corrections to fix before reinspection, then a Certificate of Occupancy.",
+    "links": [
+     {
+      "l": "Permit Applications",
+      "u": "https://www.laquintaca.gov/business/design-and-development/development-services/permit-applications",
+      "n": "Inspection scheduling"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "David Newell",
+    "t": "Design and Development Director",
+    "ph": "(760) 777-7099",
+    "em": ""
+   },
+   {
+    "n": "Cheri Flores",
+    "t": "Planning Manager",
+    "ph": "(760) 777-7067",
+    "em": "CLFlores@LaQuintaCA.gov"
+   },
+   {
+    "n": "Scott Nespor",
+    "t": "Senior Planner",
+    "ph": "(760) 777-7069",
+    "em": "SNespor@LaQuintaCA.gov"
+   },
+   {
+    "n": "A.J. Ortega",
+    "t": "Building Official",
+    "ph": "(760) 777-7018",
+    "em": ""
+   },
+   {
+    "n": "Jacob Fuson",
+    "t": "Deputy Building Official",
+    "ph": "(760) 777-7081",
+    "em": ""
+   },
+   {
+    "n": "Armando Magallon",
+    "t": "Senior Permit Technician",
+    "ph": "(760) 777-7013",
+    "em": ""
+   }
+  ],
+  "office": "78495 Calle Tampico, La Quinta, CA 92253.",
+  "links": [
+   {
+    "l": "Design and Development",
+    "u": "https://www.laquintaca.gov/business/design-and-development",
+    "n": "Department overview"
+   },
+   {
+    "l": "Building Division",
+    "u": "https://www.laquintaca.gov/business/design-and-development/building-division",
+    "n": "Division overview"
+   },
+   {
+    "l": "The HUB Online Portal",
+    "u": "https://www.laquintaca.gov/business/the-hub/the-hub-online-portal",
+    "n": "Online submittal and tracking"
+   },
+   {
+    "l": "Plan Check Schedule",
+    "u": "https://www.laquintaca.gov/our-city/city-departments/design-and-development/building-division/plan-check-schedule",
+    "n": "Live plan check assignments"
+   }
+  ],
+  "extra": null,
+  "sources": [
+   "https://www.laquintaca.gov/business/design-and-development",
+   "https://www.laquintaca.gov/business/design-and-development/building-division",
+   "https://www.laquintaca.gov/our-city/city-departments/design-and-development/building-division/plan-check-schedule",
+   "https://laquintaca.gov/business/design-and-development/planning-division",
+   "https://www.laquintaca.gov/business/contact-us/contact-us/-sortn-SPhone/-sortd-asc/-npage-3",
+   "https://www.laquintaca.gov/business/design-and-development/development-services/process-flow-charts",
+   "https://www.laquintaca.gov/business/design-and-development/planning-division/applications-permits",
+   "https://www.laquintaca.gov/business/the-hub/the-hub-online-portal",
+   "https://www.laquintaca.gov/business/design-and-development/development-services/building-permit-clearance",
+   "https://www.laquintaca.gov/business/design-and-development/development-services/permit-applications",
+   "https://laquintaca.gov/business/design-and-development/building-division/fee-information-schedules",
+   "https://laquintaca.gov/home/showpublisheddocument/50420/638620726340670000"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 7,
+    "n": "Building Permit & Plan Check, Valuation-Based",
+    "amt": "$4,783.21 at $300,000 valuation",
+    "ex": "A new house valued at $300,000, permit and plan check fee lines only",
+    "cond": "Applies above the $200,000 valuation bracket",
+    "rows": [
+     [
+      "Permit fee, $200,000 bracket",
+      "$2,385.84 + $4.91 per additional $1,000"
+     ],
+     [
+      "Plan check fee, $200,000 bracket",
+      "$1,622.37 + $2.84 per additional $1,000"
+     ],
+     [
+      "At $300,000 valuation",
+      "$2,876.84 + $1,906.37 = $4,783.21"
+     ]
+    ],
+    "how": "The Master Fee Schedule (effective September 19, 2024) prices the building permit and plan check separately on a valuation table, plus a 5% Technology Enhancement Fee, a Strong Motion fee and Art in Public Places fee on top; trade permits, impact fees and the HUB's own valuation determination are billed separately and are not included here.",
+    "ul": "Master Fee Schedule, Schedule of Building Fees",
+    "u": "https://laquintaca.gov/home/showpublisheddocument/50420/638620726340670000"
+   }
+  ],
+  "dir": {
+   "t": "Design and Development Staff",
+   "u": "https://www.laquintaca.gov/business/contact-us/contact-us/-sortn-SPhone/-sortd-asc",
+   "g": [
+    {
+     "g": "Design and Development",
+     "p": [
+      {
+       "n": "David Newell",
+       "t": "Design and Development Director",
+       "ph": "(760) 777-7099",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Planning Division",
+     "p": [
+      {
+       "n": "Cheri Flores",
+       "t": "Planning Manager",
+       "ph": "(760) 777-7067",
+       "em": "CLFlores@LaQuintaCA.gov"
+      },
+      {
+       "n": "Scott Nespor",
+       "t": "Senior Planner",
+       "ph": "(760) 777-7069",
+       "em": "SNespor@LaQuintaCA.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building Division",
+     "p": [
+      {
+       "n": "A.J. Ortega",
+       "t": "Building Official",
+       "ph": "(760) 777-7018",
+       "em": ""
+      },
+      {
+       "n": "Jacob Fuson",
+       "t": "Deputy Building Official",
+       "ph": "(760) 777-7081",
+       "em": ""
+      },
+      {
+       "n": "Armando Magallon",
+       "t": "Senior Permit Technician",
+       "ph": "(760) 777-7013",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    6
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "The HUB Online Portal",
+       "n": "Submit and track permits online",
+       "u": "https://www.laquintaca.gov/business/the-hub/the-hub-online-portal"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Fee Information & Schedules",
+       "n": "Building fee schedule",
+       "u": "https://laquintaca.gov/business/design-and-development/building-division/fee-information-schedules"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "slug": "norco",
+  "name": "Norco",
+  "full": "City of Norco",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.9311,
+   -117.5487
+  ],
+  "aka": [
+   "92860"
+  ],
+  "line": "Norco's Community Development Department reviews building and planning permits in-house, in person at City Hall, with no online submittal portal and a distinct review path for equestrian and large-animal accessory buildings.",
+  "start": {
+   "l": "Call Planning",
+   "u": "https://norco.ca.us/home/showpublisheddocument/1731/638241705508970000",
+   "s": "Call (951) 270-5662 or submit a Planning Information Letter Request to confirm zoning before you design."
+  },
+  "facts": {
+   "first": "Community Development Department",
+   "submit": "In person or by mail at the Building Safety counter; no online portal",
+   "account": "None needed",
+   "appt": "City Hall, 2870 Clark Avenue; Building Safety (951) 270-5616, Planning (951) 270-5662"
+  },
+  "stages": [
+   {
+    "t": "Check Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Submit a Planning Information Letter Request or Pre-Application Review to confirm zoning, setbacks and any discretionary review your project needs"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 270-5662",
+     "em": ""
+    },
+    "behind": "Staff-level projects are approved administratively; site plans, conditional use permits, variances and tentative maps go to the Planning Commission with appeal rights to City Council.",
+    "get": "Confirmation of what approvals your project needs.",
+    "links": [
+     {
+      "l": "Planning Information Letter Request",
+      "u": "https://norco.ca.us/home/showpublisheddocument/1731/638241705508970000",
+      "n": "Zoning verification request"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Assemble the plan set matching your project type (new single-family dwelling, ADU, room addition or commercial)",
+     "Wet-sign sheets that require a design professional's stamp"
+    ],
+    "you": {
+     "l": "Building Safety Division",
+     "ph": "(951) 270-5616",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A complete plan set matching the City's checklist.",
+    "links": [
+     {
+      "l": "New SFD Submittal Requirements",
+      "u": "https://norco.ca.us/home/showpublisheddocument/1915/638574984675530000",
+      "n": "New single-family dwelling checklist"
+     },
+     {
+      "l": "ADU Submittal Requirements",
+      "u": "https://norco.ca.us/home/showpublisheddocument/1865/638411768954570000",
+      "n": "ADU checklist"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Detached accessory buildings over 864 square feet or 14 feet tall, including large-animal and large-vehicle buildings, trigger Planning Commission review."
+   },
+   {
+    "t": "Submit at Counter",
+    "who": "Applicant",
+    "do": [
+     "Bring the completed Building Permit Worksheet and plan sets (typically 4 sets; 3 for solar, patio, pool, remodel or wall permits) to the Building Safety counter"
+    ],
+    "you": {
+     "l": "Building Safety Division",
+     "ph": "(951) 270-5616",
+     "em": ""
+    },
+    "behind": "Norco has no online permit portal; all submittals are in person or by mail.",
+    "get": "A logged application.",
+    "links": [
+     {
+      "l": "Building Permit Worksheet",
+      "u": "https://norco.ca.us/home/showpublisheddocument/1875/638411768988330000",
+      "n": "Permit application form"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building Safety and Engineering",
+    "do": [
+     "Wait for plan check comments"
+    ],
+    "you": {
+     "l": "Building Safety Division",
+     "ph": "(951) 270-5616",
+     "em": ""
+    },
+    "behind": "Engineering-reviewed items such as grading plans typically take 2-3 weeks for a first review.",
+    "get": "Approval, or a corrections list.",
+    "links": [
+     {
+      "l": "Plan Preparation and Permit Guidance Manual",
+      "u": "https://norco.ca.us/home/showpublisheddocument/984/638332394083970000",
+      "n": "Review timelines and process"
+     }
+    ],
+    "time": "2-3 weeks for a first review",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant or design professional",
+    "do": [
+     "Address corrections and resubmit; the plan check fee covers up to 3 review cycles"
+    ],
+    "you": {
+     "l": "Building Safety Division",
+     "ph": "(951) 270-5616",
+     "em": ""
+    },
+    "behind": "Additional review cycles beyond the third incur extra fees set by the City Engineer.",
+    "get": "Approved plans once comments are cleared.",
+    "links": [],
+    "time": "",
+    "cond": "If corrections are required",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Business License",
+    "who": "General contractor",
+    "do": [
+     "Obtain a City of Norco business license and submit the Contractor's Business License Verification Form before permit issuance"
+    ],
+    "you": {
+     "l": "Building Safety Division",
+     "ph": "(951) 270-5616",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Clearance to receive the permit.",
+    "links": [
+     {
+      "l": "Contractor's Business License Verification",
+      "u": "https://norco.ca.us/home/showpublisheddocument/1881/638411769008170000",
+      "n": "Required before issuance"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay & Issue",
+    "who": "Applicant",
+    "do": [
+     "Pay the plan check fee at submittal and the permit fee before issuance (cash, check or card at the counter)"
+    ],
+    "you": {
+     "l": "Building Safety Division",
+     "ph": "(951) 270-5616",
+     "em": ""
+    },
+    "behind": "",
+    "get": "An issued permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Building Inspector",
+    "do": [
+     "Obtain a building setback certification before the foundation inspection, and a placement or elevation certification before later inspections",
+     "Schedule pre-grade, initial, rough and final inspections for grading-related work"
+    ],
+    "you": {
+     "l": "Building Safety Division",
+     "ph": "(951) 270-5616",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Pass or corrections to fix before reinspection.",
+    "links": [
+     {
+      "l": "Commercial Plan Submittal Requirements",
+      "u": "https://norco.ca.us/home/showpublisheddocument/1879/638411768999870000",
+      "n": "Certification and inspection requirements"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Colby Cataldi",
+    "t": "Director of Community Development",
+    "ph": "(951) 270-5682",
+    "em": "CCataldi@ci.norco.ca.us"
+   },
+   {
+    "n": "Planning Division",
+    "t": "General planning questions",
+    "ph": "(951) 270-5662",
+    "em": ""
+   },
+   {
+    "n": "Building Safety Division",
+    "t": "General building questions",
+    "ph": "(951) 270-5616",
+    "em": ""
+   },
+   {
+    "n": "Engineering Division",
+    "t": "Grading and encroachment permits",
+    "ph": "(951) 270-5627",
+    "em": ""
+   }
+  ],
+  "office": "2870 Clark Avenue, Norco, CA 92860.",
+  "links": [
+   {
+    "l": "Plan Preparation and Permit Guidance Manual",
+    "u": "https://norco.ca.us/home/showpublisheddocument/984/638332394083970000",
+    "n": "Review process and timelines"
+   },
+   {
+    "l": "Building Permit Worksheet",
+    "u": "https://norco.ca.us/home/showpublisheddocument/1875/638411768988330000",
+    "n": "Permit application form"
+   },
+   {
+    "l": "New SFD Submittal Requirements",
+    "u": "https://norco.ca.us/home/showpublisheddocument/1915/638574984675530000",
+    "n": "New home checklist"
+   },
+   {
+    "l": "ADU Submittal Requirements",
+    "u": "https://norco.ca.us/home/showpublisheddocument/1865/638411768954570000",
+    "n": "ADU checklist"
+   }
+  ],
+  "extra": null,
+  "sources": [
+   "https://norco.ca.us/home/showpublisheddocument/1731/638241705508970000",
+   "https://norco.ca.us/home/showpublisheddocument/908/637731139009400000",
+   "https://norco.ca.us/home/showpublisheddocument/1875/638411768988330000",
+   "https://norco.ca.us/home/showpublisheddocument/1915/638574984675530000",
+   "https://norco.ca.us/home/showpublisheddocument/1865/638411768954570000",
+   "https://norco.ca.us/home/showpublisheddocument/1909/638411769392700000",
+   "https://norco.ca.us/home/showpublisheddocument/1923/638411769426470000",
+   "https://norco.ca.us/home/showpublisheddocument/1879/638411768999870000",
+   "https://norco.ca.us/home/showpublisheddocument/1881/638411769008170000",
+   "https://norco.ca.us/home/showpublisheddocument/984/638332394083970000",
+   "https://norco.ca.us/home/showpublisheddocument/1853/638405700081000000",
+   "https://ceqanet.lci.ca.gov/2023060617/4"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 7,
+    "n": "Building & Planning Fees",
+    "amt": "Set by schedule, call (951) 270-5616",
+    "ex": "Any residential building or planning permit",
+    "cond": "",
+    "rows": [
+     [
+      "Building and planning fees",
+      "Set by the City's adopted fee schedule"
+     ]
+    ],
+    "how": "Norco's building permit fees are codified by formula in the Municipal Code but the code itself says current dollar amounts are set by a separate fee schedule adopted by City Council, which was not published as a standalone document the City publishes online, so Building Safety confirms the current fee for a specific project by phone.",
+    "ul": "Norco Municipal Code, Building Permit Fees",
+    "u": "https://ecode360.com/38872915"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Contacts",
+   "u": "https://norco.ca.us/home/showpublisheddocument/1879/638411768999870000",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Colby Cataldi",
+       "t": "Director of Community Development",
+       "ph": "(951) 270-5682",
+       "em": "CCataldi@ci.norco.ca.us"
+      }
+     ]
+    },
+    {
+     "g": "Planning & Building",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "General planning questions",
+       "ph": "(951) 270-5662",
+       "em": ""
+      },
+      {
+       "n": "Building Safety Division",
+       "t": "General building questions",
+       "ph": "(951) 270-5616",
+       "em": ""
+      },
+      {
+       "n": "Engineering Division",
+       "t": "Grading and encroachment permits",
+       "ph": "(951) 270-5627",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    6
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Building Permit Worksheet",
+       "n": "Permit application form",
+       "u": "https://norco.ca.us/home/showpublisheddocument/1875/638411768988330000"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building Permit Fees (Municipal Code)",
+       "n": "Call to confirm current fee",
+       "u": "https://ecode360.com/38872915"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-30"
  }
 ]
