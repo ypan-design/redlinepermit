@@ -21739,5 +21739,1707 @@
    ]
   },
   "checked": "2026-12-30"
+ },
+ {
+  "slug": "palm-desert",
+  "name": "Palm Desert",
+  "full": "City of Palm Desert",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.7222,
+   -116.3744
+  ],
+  "aka": [
+   "92211",
+   "92260",
+   "92261"
+  ],
+  "line": "Palm Desert's Development Services Department reviews building and planning permits digitally through its Clariti portal, with plan review handled in-house and fire sprinkler plan review by the Riverside County Fire Marshal.",
+  "start": {
+   "l": "Call the Permit Center",
+   "u": "https://palmdesert.gov/our-city/departments/palm-desert-permit-center/building-safety-permits",
+   "s": "Call (760) 776-6435 or email permitcenter@palmdesert.gov to confirm your submittal package before you apply."
+  },
+  "facts": {
+   "first": "Development Services Department",
+   "submit": "Digital PDF submittal by email to the Permit Center; resubmittals and refund requests go through the Clariti portal",
+   "account": "A Clariti account for resubmittals and status",
+   "appt": "73510 Fred Waring Drive; Permit Center (760) 776-6435"
+  },
+  "stages": [
+   {
+    "t": "Check Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Confirm zoning, setbacks and whether your project needs a discretionary planning approval before you design"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 776-6483",
+     "em": ""
+    },
+    "behind": "Staff-level projects are approved administratively; larger projects go to the Architectural Review Commission or Planning Commission.",
+    "get": "Confirmation of the zoning and approvals your project needs.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Assemble an unzipped digital plan set: title sheet, site plan, floor plan, and MEP and structural sheets as applicable",
+     "Design professionals who need a wet signature for paper plans must get a digital signature key for electronic submittal"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(760) 776-6435",
+     "em": "permitcenter@palmdesert.gov"
+    },
+    "behind": "",
+    "get": "A complete digital plan set matching the City's submittal checklist.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "Label each file by type (for example, Building Application or Plans) and avoid PDF protections that block editing."
+   },
+   {
+    "t": "Submit Application",
+    "who": "Permit Center",
+    "do": [
+     "Email the Building Permit Application and plan set to the Permit Center with the permit type and address in the subject line"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(760) 776-6435",
+     "em": "permitcenter@palmdesert.gov"
+    },
+    "behind": "Files over 200MB must be split into multiple emails.",
+    "get": "A download receipt confirming the submittal was received.",
+    "links": [
+     {
+      "l": "Building Permit Application",
+      "u": "https://palmdesert.gov/home/showpublisheddocument/33823/638193280139530000",
+      "n": "Permit application form (PDF)"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building & Safety Division",
+    "do": [
+     "Wait for an email requesting the plan check fee, usually within 1 to 5 business days",
+     "Pay the fee so review can begin"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(760) 776-6420",
+     "em": "building@palmdesert.gov"
+    },
+    "behind": "Initial review targets 10 to 15 working days; resubmittals target 8 to 10 working days. More than two correction rounds adds a fee.",
+    "get": "Plan check comments by email, or an approval.",
+    "links": [],
+    "time": "10 to 15 business days",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Resubmit",
+    "who": "Applicant",
+    "do": [
+     "Address corrections and resubmit through the Clariti portal with a written narrative and the permit number in the subject line"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(760) 776-6435",
+     "em": "permitcenter@palmdesert.gov"
+    },
+    "behind": "",
+    "get": "A cleared plan check or another round of comments.",
+    "links": [],
+    "time": "8 to 10 business days",
+    "cond": "If corrections are needed",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Get Business License",
+    "who": "Business Licensing Division",
+    "do": [
+     "Your contractor and any subcontractors need a current City business license before the permit is issued"
+    ],
+    "you": {
+     "l": "Business Licensing",
+     "ph": "(442) 325-3954",
+     "em": ""
+    },
+    "behind": "Processing takes 5 to 7 business days.",
+    "get": "An active City business license.",
+    "links": [],
+    "time": "5 to 7 business days",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Permit Issuance",
+    "who": "Permit Center",
+    "do": [
+     "Pay remaining fees",
+     "Receive the approved plans and permit by email"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(760) 776-6435",
+     "em": "permitcenter@palmdesert.gov"
+    },
+    "behind": "No paper copies are issued, so you must print documents yourself for inspections.",
+    "get": "The signed permit and approved plan set.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections & Final",
+    "who": "Building Inspector",
+    "do": [
+     "Submit a complete subcontractor list before requesting a final inspection",
+     "Schedule inspections as work progresses",
+     "Schedule a Riverside County Fire Marshal inspection if fire sprinklers are involved"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(760) 776-6420",
+     "em": "building@palmdesert.gov"
+    },
+    "behind": "",
+    "get": "A final inspection and a Certificate of Occupancy where required.",
+    "links": [],
+    "time": "",
+    "cond": "If fire sprinklers installed",
+    "fan": [
+     "Building",
+     "Riverside County Fire"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Carlos Flores",
+    "t": "Deputy Director of Development Services",
+    "ph": "(760) 776-6478",
+    "em": "cflores@palmdesert.gov"
+   },
+   {
+    "n": "Permit Center",
+    "t": "Building permit applications and status",
+    "ph": "(760) 776-6435",
+    "em": "permitcenter@palmdesert.gov"
+   },
+   {
+    "n": "Building & Safety Division",
+    "t": "Plan review and inspections",
+    "ph": "(760) 776-6420",
+    "em": "building@palmdesert.gov"
+   },
+   {
+    "n": "Planning Division",
+    "t": "Zoning and planning permits",
+    "ph": "(760) 776-6483",
+    "em": ""
+   }
+  ],
+  "office": "73510 Fred Waring Drive, Palm Desert, CA 92260.",
+  "links": [
+   {
+    "l": "Building Permit Application",
+    "u": "https://palmdesert.gov/home/showpublisheddocument/33823/638193280139530000",
+    "n": "Permit application form (PDF)"
+   },
+   {
+    "l": "Building & Safety Permits",
+    "u": "https://palmdesert.gov/our-city/departments/palm-desert-permit-center/building-safety-permits",
+    "n": "Digital submittal instructions"
+   },
+   {
+    "l": "Plan Review",
+    "u": "https://www.palmdesert.gov/build-develop/plan-review",
+    "n": "Plan review and inspection process"
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://palmdesert.gov/our-city/departments/palm-desert-permit-center/building-safety-permits",
+   "https://palmdesert.gov/our-city/departments/planning/palm-desert-permit-center",
+   "https://palmdesert.gov/home/showpublisheddocument/33823/638193280139530000",
+   "https://www.palmdesert.gov/build-develop/plan-review",
+   "https://www.palmdesert.gov/build-develop/fees",
+   "https://ceqanet.lci.ca.gov/2025091375"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 5,
+    "n": "Building Permit & Plan Check Fees",
+    "amt": "Set by schedule, call (760) 776-6435",
+    "ex": "Any residential building permit",
+    "cond": "",
+    "rows": [
+     [
+      "Building permit and plan check fees",
+      "Set by Resolution No. 2025-064, the City's adopted Plan Review / Permit Fee schedule"
+     ]
+    ],
+    "how": "Palm Desert's building permit and plan check fees are set by City Council resolution (No. 2025-064) rather than published online as a calculator or table, so the Permit Center confirms the current fee for a specific project by phone or email.",
+    "ul": "City of Palm Desert fee schedule page",
+    "u": "https://www.palmdesert.gov/build-develop/fees"
+   }
+  ],
+  "dir": {
+   "t": "Development Services Contacts",
+   "u": "https://palmdesert.gov/our-city/departments/palm-desert-permit-center/building-safety-permits",
+   "g": [
+    {
+     "g": "Development Services",
+     "p": [
+      {
+       "n": "Carlos Flores",
+       "t": "Deputy Director of Development Services",
+       "ph": "(760) 776-6478",
+       "em": "cflores@palmdesert.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning & Building",
+     "p": [
+      {
+       "n": "Permit Center",
+       "t": "Applications and permit status",
+       "ph": "(760) 776-6435",
+       "em": "permitcenter@palmdesert.gov"
+      },
+      {
+       "n": "Building & Safety Division",
+       "t": "Plan review and inspections",
+       "ph": "(760) 776-6420",
+       "em": "building@palmdesert.gov"
+      },
+      {
+       "n": "Planning Division",
+       "t": "Zoning and planning permits",
+       "ph": "(760) 776-6483",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    3
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Building Permit Application",
+       "n": "Permit application form",
+       "u": "https://palmdesert.gov/home/showpublisheddocument/33823/638193280139530000"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Fee schedule page",
+       "n": "Call to confirm current fee",
+       "u": "https://www.palmdesert.gov/build-develop/fees"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-31"
+ },
+ {
+  "slug": "palm-springs",
+  "name": "Palm Springs",
+  "full": "City of Palm Springs",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.8303,
+   -116.5453
+  ],
+  "aka": [
+   "92262",
+   "92263",
+   "92264"
+  ],
+  "line": "Palm Springs' Building and Safety Department reviews permits through the Palm Springs Online portal, with Permit Center Technicians on call for application and status questions.",
+  "start": {
+   "l": "Call a Permit Center Technician",
+   "u": "https://palmspringsca.gov/government/departments/building",
+   "s": "Call (760) 323-8262 or email buildingsafetydepartment@palmspringsca.gov to confirm your submittal before you apply."
+  },
+  "facts": {
+   "first": "Building and Safety Department",
+   "submit": "Online, through the Palm Springs Online portal",
+   "account": "A Palm Springs Online account",
+   "appt": "3200 E Tahquitz Canyon Way; public counter 7:30 am-5:30 pm, Mon-Thu"
+  },
+  "stages": [
+   {
+    "t": "Check Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Confirm zoning and whether your project needs a discretionary planning approval"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 323-8245",
+     "em": "glenn.mlaker@palmspringsca.gov"
+    },
+    "behind": "",
+    "get": "Confirmation of the zoning and approvals your project needs.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Assemble plans meeting the 2022 California Building Standards Codes and the Palm Springs Municipal Code, in effect since February 12, 2023"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 323-8262",
+     "em": "buildingsafetydepartment@palmspringsca.gov"
+    },
+    "behind": "",
+    "get": "A code-compliant plan set.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Apply through the Palm Springs Online portal"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(760) 323-8262",
+     "em": "buildingsafetydepartment@palmspringsca.gov"
+    },
+    "behind": "",
+    "get": "A submitted application pending plan check.",
+    "links": [
+     {
+      "l": "Palm Springs Online",
+      "u": "https://palmspringsca-energovweb.tylerhost.net/apps/SelfService",
+      "n": "Online permit portal"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building and Safety Department",
+    "do": [
+     "Wait for plan review comments or approval through the portal"
+    ],
+    "you": {
+     "l": "Permit Center Technicians",
+     "ph": "(760) 323-8262",
+     "em": "Reynaldo.Bermudez@palmspringsca.gov"
+    },
+    "behind": "Permit Center Technicians Rey Bermudez, Jackie Linares and Michael Milan handle application and status questions.",
+    "get": "Plan check comments, or an approved permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Pay & Issue Permit",
+    "who": "Applicant",
+    "do": [
+     "Pay fees through the portal",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(760) 323-8262",
+     "em": "buildingsafetydepartment@palmspringsca.gov"
+    },
+    "behind": "",
+    "get": "An issued, paid permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Applicant",
+    "do": [
+     "Request inspections as work progresses"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 323-8262",
+     "em": "buildingsafetydepartment@palmspringsca.gov"
+    },
+    "behind": "",
+    "get": "A scheduled inspection.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building Inspector",
+    "do": [
+     "Pass the final inspection to close out the permit"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 323-8262",
+     "em": "buildingsafetydepartment@palmspringsca.gov"
+    },
+    "behind": "",
+    "get": "A closed permit and Certificate of Occupancy where required.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Glenn Mlaker",
+    "t": "Associate Planner",
+    "ph": "(760) 323-8245 ext. 8778",
+    "em": "glenn.mlaker@palmspringsca.gov"
+   },
+   {
+    "n": "Rey Bermudez",
+    "t": "Permit Center Technician",
+    "ph": "(760) 323-8262",
+    "em": "Reynaldo.Bermudez@palmspringsca.gov"
+   },
+   {
+    "n": "Jackie Linares",
+    "t": "Permit Center Technician",
+    "ph": "(760) 323-8267",
+    "em": "Jackie.Linares@palmspringsca.gov"
+   },
+   {
+    "n": "Michael Milan",
+    "t": "Permit Center Technician",
+    "ph": "(760) 322-8369",
+    "em": "Michael.Milan@palmspringsca.gov"
+   }
+  ],
+  "office": "3200 E Tahquitz Canyon Way, Palm Springs, CA 92262.",
+  "links": [
+   {
+    "l": "Palm Springs Online",
+    "u": "https://palmspringsca-energovweb.tylerhost.net/apps/SelfService",
+    "n": "Online permit portal"
+   },
+   {
+    "l": "Building and Safety Department",
+    "u": "https://palmspringsca.gov/government/departments/building",
+    "n": "Department overview"
+   },
+   {
+    "l": "Permits",
+    "u": "https://www.palmspringsca.gov/government/departments/building/permits",
+    "n": "Permit FAQ"
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://palmspringsca.gov/government/departments/building",
+   "https://www.palmspringsca.gov/government/departments/building/permits",
+   "https://palmspringsca.gov/government/departments/using-palm-springs-online",
+   "https://thepalmspringspost.com/city-aims-to-improve-licensing-permit-process-with-newly-launched-online-portal/",
+   "https://palmspringsca.gov/government/departments/building/permit-applications-forms",
+   "https://ceqanet.lci.ca.gov/2026020117/2"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 4,
+    "n": "Building Permit & Review Fees",
+    "amt": "Set by schedule, call (760) 323-8262",
+    "ex": "Any residential building permit",
+    "cond": "",
+    "rows": [
+     [
+      "Building permit and review fees",
+      "Set by the City's Comprehensive Fee Schedule"
+     ]
+    ],
+    "how": "Palm Springs' Building Permit and Review Fees page names the Comprehensive Fee Schedule but does not publish the dollar table itself, so Building and Safety confirms the current fee for a specific project by phone.",
+    "ul": "Building Permit and Review Fees page",
+    "u": "https://www.palmspringsca.gov/government/departments/building/building-permit-and-review-fees"
+   }
+  ],
+  "dir": {
+   "t": "Building and Planning Contacts",
+   "u": "https://palmspringsca.gov/government/departments/building",
+   "g": [
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Glenn Mlaker",
+       "t": "Associate Planner",
+       "ph": "(760) 323-8245 ext. 8778",
+       "em": "glenn.mlaker@palmspringsca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "p": [
+      {
+       "n": "Rey Bermudez",
+       "t": "Permit Center Technician",
+       "ph": "(760) 323-8262",
+       "em": "Reynaldo.Bermudez@palmspringsca.gov"
+      },
+      {
+       "n": "Jackie Linares",
+       "t": "Permit Center Technician",
+       "ph": "(760) 323-8267",
+       "em": "Jackie.Linares@palmspringsca.gov"
+      },
+      {
+       "n": "Michael Milan",
+       "t": "Permit Center Technician",
+       "ph": "(760) 322-8369",
+       "em": "Michael.Milan@palmspringsca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    4
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Palm Springs Online",
+       "n": "Online permit portal",
+       "u": "https://palmspringsca-energovweb.tylerhost.net/apps/SelfService"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building Permit and Review Fees",
+       "n": "Call to confirm current fee",
+       "u": "https://www.palmspringsca.gov/government/departments/building/building-permit-and-review-fees"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-31"
+ },
+ {
+  "slug": "perris",
+  "name": "Perris",
+  "full": "City of Perris",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.7825,
+   -117.2286
+  ],
+  "aka": [
+   "92570",
+   "92571",
+   "92572"
+  ],
+  "line": "Perris' Development Services Building Division reviews permits through its Accela Citizen Access portal, with a separate Planning Division review for new single-family homes before building plan check.",
+  "start": {
+   "l": "Call Development Services",
+   "u": "https://www.cityofperris.org/departments/development-services/building-department",
+   "s": "Call (951) 943-5003 to confirm which Planning and Building forms your project needs before you apply."
+  },
+  "facts": {
+   "first": "Development Services Department",
+   "submit": "Online, through the Accela Citizen Access portal, or in person at the counter",
+   "account": "An Accela Citizen Access account",
+   "appt": "135 N. D Street; Development Services (951) 949-5003"
+  },
+  "stages": [
+   {
+    "t": "Planning Review",
+    "who": "Planning Division",
+    "do": [
+     "File a Minor Single-Family Review or other planning application to confirm zoning and site requirements"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 943-5003",
+     "em": "mevans@cityofperris.org"
+    },
+    "behind": "The Minor Single-Family Review fee is $100.00 plus an $8.45 data processing fee.",
+    "get": "A cleared planning review before you apply for a building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Assemble the plan set matching the Building Permit Application packet's submittal requirements"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(951) 943-5003",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A complete plan set ready to submit.",
+    "links": [
+     {
+      "l": "Application for Building Permit",
+      "u": "https://cityofperris.org/home/showpublisheddocument/16452/638211357233870000",
+      "n": "Building permit packet (PDF)"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Apply online through Accela Citizen Access, or in person at the Development Services counter"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(951) 943-5003",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A submitted application pending plan check.",
+    "links": [
+     {
+      "l": "Accela Citizen Access",
+      "u": "https://aca-prod.accela.com/perris/Default.aspx",
+      "n": "Online permit portal"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building Division",
+    "do": [
+     "Wait for plan check comments or approval"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(951) 943-5003",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Plan check comments, or an approved permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Pay & Issue Permit",
+    "who": "Applicant",
+    "do": [
+     "Pay the permit fee",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(951) 943-5003",
+     "em": ""
+    },
+    "behind": "A non-construction Certificate of Occupancy for a new tenant or ownership change uses a separate Certificate of Occupancy Application.",
+    "get": "An issued, paid permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Get Business License",
+    "who": "Contractor",
+    "do": [
+     "Confirm your contractor's City business license before work begins"
+    ],
+    "you": {
+     "l": "Business License Division",
+     "ph": "(951) 943-4610",
+     "em": ""
+    },
+    "behind": "",
+    "get": "An active City business license.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Applicant",
+    "do": [
+     "Request inspections as work progresses"
+    ],
+    "you": {
+     "l": "Building & Safety Inspections",
+     "ph": "(951) 956-2117",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A scheduled inspection.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building Inspector",
+    "do": [
+     "Pass the final inspection to close out the permit"
+    ],
+    "you": {
+     "l": "Building & Safety Inspections",
+     "ph": "(951) 956-2117",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A closed permit and Certificate of Occupancy where required.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Mathew Evans",
+    "t": "Project Planner",
+    "ph": "(951) 943-5003 ext. 115",
+    "em": "mevans@cityofperris.org"
+   },
+   {
+    "n": "Building Division",
+    "t": "Permits, plan check and inspections",
+    "ph": "(951) 943-5003",
+    "em": ""
+   },
+   {
+    "n": "Building & Safety Inspections",
+    "t": "Field inspections",
+    "ph": "(951) 956-2117",
+    "em": ""
+   },
+   {
+    "n": "Business License Division",
+    "t": "Contractor business licenses",
+    "ph": "(951) 943-4610",
+    "em": ""
+   }
+  ],
+  "office": "135 N. D Street, Perris, CA 92571.",
+  "links": [
+   {
+    "l": "Accela Citizen Access",
+    "u": "https://aca-prod.accela.com/perris/Default.aspx",
+    "n": "Online permit portal"
+   },
+   {
+    "l": "Application for Building Permit",
+    "u": "https://cityofperris.org/home/showpublisheddocument/16452/638211357233870000",
+    "n": "Building permit packet (PDF)"
+   },
+   {
+    "l": "Building Department",
+    "u": "https://www.cityofperris.org/departments/development-services/building-department",
+    "n": "Department overview"
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://www.cityofperris.org/departments/development-services/building-department",
+   "https://www.cityofperris.org/departments/development-services",
+   "https://cityofperris.org/home/showpublisheddocument/16452/638211357233870000",
+   "https://cityofperris.org/home/showpublisheddocument/2531/638603649464070000",
+   "https://aca-prod.accela.com/perris/Default.aspx",
+   "https://ceqanet.lci.ca.gov/2026050814"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 5,
+    "n": "Building Permit Fees",
+    "amt": "Set by schedule, call (951) 943-5003",
+    "ex": "Any residential building permit",
+    "cond": "",
+    "rows": [
+     [
+      "Building permit fees",
+      "Set by the City's adopted fee schedule"
+     ],
+     [
+      "Minor Single-Family Review (planning)",
+      "$100.00 plus an $8.45 data processing fee"
+     ]
+    ],
+    "how": "Perris's building permit application packet does not publish a valuation-based fee table; Development Services confirms the current building permit fee for a specific project by phone. The Minor Single-Family Review planning fee is published on its application form as a flat $100.00 plus an $8.45 data processing fee.",
+    "ul": "Application for Building Permit packet",
+    "u": "https://cityofperris.org/home/showpublisheddocument/16452/638211357233870000"
+   }
+  ],
+  "dir": {
+   "t": "Development Services Contacts",
+   "u": "https://www.cityofperris.org/departments/development-services/building-department",
+   "g": [
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Mathew Evans",
+       "t": "Project Planner",
+       "ph": "(951) 943-5003 ext. 115",
+       "em": "mevans@cityofperris.org"
+      }
+     ]
+    },
+    {
+     "g": "Building",
+     "p": [
+      {
+       "n": "Building Division",
+       "t": "Permits, plan check and inspections",
+       "ph": "(951) 943-5003",
+       "em": ""
+      },
+      {
+       "n": "Building & Safety Inspections",
+       "t": "Field inspections",
+       "ph": "(951) 956-2117",
+       "em": ""
+      },
+      {
+       "n": "Business License Division",
+       "t": "Contractor business licenses",
+       "ph": "(951) 943-4610",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    4
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Accela Citizen Access",
+       "n": "Online permit portal",
+       "u": "https://aca-prod.accela.com/perris/Default.aspx"
+      },
+      {
+       "l": "Application for Building Permit",
+       "n": "Permit packet (PDF)",
+       "u": "https://cityofperris.org/home/showpublisheddocument/16452/638211357233870000"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building permit packet",
+       "n": "Call to confirm current fee",
+       "u": "https://cityofperris.org/home/showpublisheddocument/16452/638211357233870000"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-31"
+ },
+ {
+  "slug": "san-jacinto",
+  "name": "San Jacinto",
+  "full": "City of San Jacinto",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.7839,
+   -116.9586
+  ],
+  "aka": [
+   "92581",
+   "92582",
+   "92583"
+  ],
+  "line": "San Jacinto's Community Development Department runs building and planning permits entirely through its San Jacinto Connect online portal, where applicants apply, pay, schedule inspections and check status in one place.",
+  "start": {
+   "l": "Call Community Development",
+   "u": "https://sanjacintoca.gov/city_departments/community-development/building-safety",
+   "s": "Call (951) 487-7330 to confirm your project needs before you create a San Jacinto Connect account."
+  },
+  "facts": {
+   "first": "Community Development Department",
+   "submit": "Online, through the San Jacinto Connect portal",
+   "account": "A San Jacinto Connect account to apply, pay and track status",
+   "appt": "City Hall, 595 S. San Jacinto Avenue; (951) 487-7330"
+  },
+  "stages": [
+   {
+    "t": "Check Zoning",
+    "who": "Planning Division",
+    "do": [
+     "Confirm zoning, setbacks and whether your project needs a discretionary planning approval"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(951) 487-7330",
+     "em": "kwhite@sanjacintoca.gov"
+    },
+    "behind": "The Planning Manager and staff review for conformance with the Development Code before larger projects go to the Planning Commission.",
+    "get": "Confirmation of the zoning and approvals your project needs.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Assemble the plan set and supporting documents for upload to San Jacinto Connect"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 487-7330",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A complete digital plan set ready to upload.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Create Account",
+    "who": "Applicant",
+    "do": [
+     "Register for a San Jacinto Connect account"
+    ],
+    "you": {
+     "l": "San Jacinto Connect",
+     "ph": "(951) 487-7330",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Portal access to apply, pay and track permits.",
+    "links": [
+     {
+      "l": "San Jacinto Connect",
+      "u": "https://sanjacintoca-energovpub.tylerhost.net/Apps/SelfService#/home",
+      "n": "Online permit portal"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Building & Safety Division",
+    "do": [
+     "Apply and upload plans through San Jacinto Connect",
+     "Pay the plan check fee shown in the portal"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 487-7330",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A submitted application with a plan check fee receipt.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building & Safety Division",
+    "do": [
+     "Wait for plan review comments or approval through the portal"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 487-7330",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Plan check comments, or an approved permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Pay Permit Fees",
+    "who": "Applicant",
+    "do": [
+     "Pay the building permit fee and related city fees through the portal"
+    ],
+    "you": {
+     "l": "San Jacinto Connect",
+     "ph": "(951) 487-7330",
+     "em": ""
+    },
+    "behind": "Fees include the Permit Issuance Fee, General Plan Maintenance Fee, Technology Fee and SMIP fee on top of the base building permit fee.",
+    "get": "A paid, issued permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Print Permit",
+    "who": "Applicant",
+    "do": [
+     "Print the issued permit and approved plans from San Jacinto Connect for the job site"
+    ],
+    "you": {
+     "l": "San Jacinto Connect",
+     "ph": "(951) 487-7330",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A job-site copy of the permit and plans.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections & Final",
+    "who": "Building Inspector",
+    "do": [
+     "Schedule inspections through San Jacinto Connect as work progresses",
+     "Request the final inspection"
+    ],
+    "you": {
+     "l": "Building & Safety",
+     "ph": "(951) 487-7330",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A final inspection and Certificate of Occupancy where required.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Kevin White",
+    "t": "Planning Manager",
+    "ph": "(951) 487-7330",
+    "em": "kwhite@sanjacintoca.gov"
+   },
+   {
+    "n": "Building & Safety Division",
+    "t": "Permits, plan check and inspections",
+    "ph": "(951) 487-7330",
+    "em": ""
+   }
+  ],
+  "office": "595 S. San Jacinto Avenue, San Jacinto, CA 92583.",
+  "links": [
+   {
+    "l": "San Jacinto Connect",
+    "u": "https://sanjacintoca-energovpub.tylerhost.net/Apps/SelfService#/home",
+    "n": "Online permit portal"
+   },
+   {
+    "l": "Development Services Fee Schedule",
+    "u": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_10384345/Image/City%20Government/CommunityDevelopment/Misc%20Forms/Development%20Services%20Fee%20Schedule%201.10.2024.pdf",
+    "n": "Fee schedule (PDF)"
+   },
+   {
+    "l": "Building & Safety",
+    "u": "https://sanjacintoca.gov/city_departments/community-development/building-safety",
+    "n": "Building & Safety Division"
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://sanjacintoca.gov/city_departments/community-development/building-safety",
+   "https://sanjacintoca.gov/city_departments/community-development",
+   "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_10384345/Image/City%20Government/CommunityDevelopment/Misc%20Forms/Development%20Services%20Fee%20Schedule%201.10.2024.pdf",
+   "https://ceqanet.lci.ca.gov/2025070689"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit & Plan Check Fees",
+    "amt": "$2,306.71 building permit + $1,499.36 plan check",
+    "ex": "A new single-family home valued at $300,000",
+    "cond": "",
+    "rows": [
+     [
+      "Building permit fee (combination permit)",
+      "$1,084.71 for the first $100,000 plus $6.11 per additional $1,000, or $2,306.71 at $300,000"
+     ],
+     [
+      "Plan check fee",
+      "65% of the building permit fee, or about $1,499.36"
+     ],
+     [
+      "Permit Issuance Fee",
+      "$57"
+     ],
+     [
+      "General Plan Maintenance Fee",
+      "1.9% of permit fees"
+     ],
+     [
+      "Technology Fee",
+      "5% of permit fees"
+     ],
+     [
+      "SMIP (strong motion) fee",
+      "0.0013 of valuation, about $390 at $300,000"
+     ]
+    ],
+    "how": "San Jacinto bases the building permit fee on valuation using ICC per-square-foot values. At $300,000, the fee falls in the $100,001-$500,000 bracket: $1,084.71 plus $6.11 for each additional $1,000, giving $2,306.71. The plan check fee is 65% of that. The Permit Issuance Fee, General Plan Maintenance Fee, Technology Fee and SMIP fee are added on top.",
+    "ul": "Development Services Fee Schedule, effective 1/10/2024",
+    "u": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_10384345/Image/City%20Government/CommunityDevelopment/Misc%20Forms/Development%20Services%20Fee%20Schedule%201.10.2024.pdf"
+   }
+  ],
+  "dir": {
+   "t": "Community Development Contacts",
+   "u": "https://sanjacintoca.gov/city_departments/community-development",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Kevin White",
+       "t": "Planning Manager",
+       "ph": "(951) 487-7330",
+       "em": "kwhite@sanjacintoca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Planning & Building",
+     "p": [
+      {
+       "n": "Building & Safety Division",
+       "t": "Permits, plan check and inspections",
+       "ph": "(951) 487-7330",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    2,
+    4
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "San Jacinto Connect, online only",
+       "n": "Online permit portal",
+       "u": "https://sanjacintoca-energovpub.tylerhost.net/Apps/SelfService#/home"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Development Services Fee Schedule",
+       "n": "Fee schedule (PDF)",
+       "u": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_10384345/Image/City%20Government/CommunityDevelopment/Misc%20Forms/Development%20Services%20Fee%20Schedule%201.10.2024.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-31"
+ },
+ {
+  "slug": "temecula",
+  "name": "Temecula",
+  "full": "City of Temecula",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.4936,
+   -117.1484
+  ],
+  "aka": [
+   "92589",
+   "92590",
+   "92591",
+   "92592",
+   "92593"
+  ],
+  "line": "Temecula's Building and Safety Division reviews permits through its Citizen Self Service (CSS) portal inside a single Permit Center that also covers Planning, Fire Prevention and Land Development.",
+  "start": {
+   "l": "Call the Permit Center",
+   "u": "https://temeculaca.gov/1044/Permit-Center",
+   "s": "Call 951-694-6444 or 951-694-6476 to confirm your submittal package, then register a CSS account about a week before you apply."
+  },
+  "facts": {
+   "first": "Community Development Department",
+   "submit": "Online, through the Citizen Self Service (CSS) portal",
+   "account": "A Citizen Self Service account, registered about a week ahead",
+   "appt": "Permit Center, 41000 Main Street; (951) 694-6476"
+  },
+  "stages": [
+   {
+    "t": "Check City Limits",
+    "who": "Applicant",
+    "do": [
+     "Confirm the property is inside Temecula city limits using the city's online map tool before you start"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "951-694-6444",
+     "em": ""
+    },
+    "behind": "Ask for the Planner of the Day for zoning questions.",
+    "get": "Confirmation the site is in the City.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Register for CSS",
+    "who": "Applicant",
+    "do": [
+     "Create a Citizen Self Service (CSS) account about a week before you plan to submit"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "951-694-6476",
+     "em": "permits@TemeculaCA.gov"
+    },
+    "behind": "",
+    "get": "Portal access to apply, pay and track permits.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Review the minimum submittal requirements and the Digital Submittal Requirements PDF",
+     "Complete the Building Permit Application PDF"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "951-694-6476",
+     "em": "permits@TemeculaCA.gov"
+    },
+    "behind": "Digital submission is required for new commercial/industrial buildings and additions, tenant improvements, new tract and custom homes, and photovoltaic systems.",
+    "get": "A complete digital plan set matching the City's requirements.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Submit the application and plans through CSS"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "951-694-6476",
+     "em": "permits@TemeculaCA.gov"
+    },
+    "behind": "",
+    "get": "A submitted application pending plan check.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building and Safety Division",
+    "do": [
+     "Wait for plan check comments or approval through CSS"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "951-694-6476",
+     "em": "permits@TemeculaCA.gov"
+    },
+    "behind": "Revisions to an issued permit go through the Building and Safety Revision Request form, uploaded to CSS.",
+    "get": "Plan check comments, or an approved permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Pay & Issue Permit",
+    "who": "Applicant",
+    "do": [
+     "Pay the fees shown in CSS",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "951-694-6476",
+     "em": "permits@TemeculaCA.gov"
+    },
+    "behind": "",
+    "get": "An issued, paid permit.",
+    "links": [
+     {
+      "l": "Fees",
+      "u": "https://temeculaca.gov/307/Fees",
+      "n": "Fees page"
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Applicant",
+    "do": [
+     "Request each inspection through the Building Inspections page",
+     "Cancel with the separate cancellation form if plans change"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "951-240-4202",
+     "em": ""
+    },
+    "behind": "The on-site contact gets a call each morning with the assigned time window; the day's schedule posts at 8:15 AM.",
+    "get": "A scheduled inspection time.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building Inspector",
+    "do": [
+     "Pass the final inspection to close out the permit"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "951-240-4202",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A closed permit and Certificate of Occupancy where required.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building"
+    ],
+    "tip": ""
+   }
+  ],
+  "people": [
+   {
+    "n": "Scott Cooper",
+    "t": "Planning Manager",
+    "ph": "(951) 506-5137",
+    "em": ""
+   },
+   {
+    "n": "Eric Jones",
+    "t": "Associate Planner II",
+    "ph": "(951) 506-5115",
+    "em": "eric.jones@temeculaca.gov"
+   },
+   {
+    "n": "Permit Center",
+    "t": "Building and Safety plan check and permits",
+    "ph": "951-694-6476",
+    "em": "permits@TemeculaCA.gov"
+   },
+   {
+    "n": "Land Development",
+    "t": "Grading and encroachment permits",
+    "ph": "951-694-6411",
+    "em": "landdev@TemeculaCA.gov"
+   },
+   {
+    "n": "Fire Prevention",
+    "t": "Fire plan review",
+    "ph": "951-694-6405",
+    "em": "FireAdmin@TemeculaCA.gov"
+   }
+  ],
+  "office": "41000 Main Street, Temecula, CA 92590.",
+  "links": [
+   {
+    "l": "Permit Center",
+    "u": "https://temeculaca.gov/1044/Permit-Center",
+    "n": "Permit Center overview"
+   },
+   {
+    "l": "Fees",
+    "u": "https://temeculaca.gov/307/Fees",
+    "n": "Fees page"
+   },
+   {
+    "l": "Help Guides",
+    "u": "https://temeculaca.gov/1731/Help-Guides",
+    "n": "CSS portal how-to guides"
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://temeculaca.gov/1044/Permit-Center",
+   "https://temeculaca.gov/101/City-Services",
+   "https://temeculaca.gov/1731/Help-Guides",
+   "https://ceqanet.lci.ca.gov/2025121149"
+  ],
+  "pin": null,
+  "fees": [
+   {
+    "a": 5,
+    "n": "Building Permit & Plan Check Fees",
+    "amt": "Set by schedule, call 951-694-6476",
+    "ex": "Any residential building permit",
+    "cond": "",
+    "rows": [
+     [
+      "Building permit and plan check fees",
+      "Set by the City's adopted fee schedule"
+     ]
+    ],
+    "how": "Temecula's Fees page names the fee schedule but does not publish the dollar table itself, so the Permit Center confirms the current fee for a specific project by phone.",
+    "ul": "City of Temecula Fees page",
+    "u": "https://temeculaca.gov/307/Fees"
+   }
+  ],
+  "dir": {
+   "t": "Permit Center Contacts",
+   "u": "https://temeculaca.gov/1044/Permit-Center",
+   "g": [
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Scott Cooper",
+       "t": "Planning Manager",
+       "ph": "(951) 506-5137",
+       "em": ""
+      },
+      {
+       "n": "Eric Jones",
+       "t": "Associate Planner II",
+       "ph": "(951) 506-5115",
+       "em": "eric.jones@temeculaca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building and Land Development",
+     "p": [
+      {
+       "n": "Permit Center",
+       "t": "Building and Safety plan check and permits",
+       "ph": "951-694-6476",
+       "em": "permits@TemeculaCA.gov"
+      },
+      {
+       "n": "Land Development",
+       "t": "Grading and encroachment permits",
+       "ph": "951-694-6411",
+       "em": "landdev@TemeculaCA.gov"
+      },
+      {
+       "n": "Fire Prevention",
+       "t": "Fire plan review",
+       "ph": "951-694-6405",
+       "em": "FireAdmin@TemeculaCA.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    3,
+    5
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Permit Center",
+       "n": "Submission overview, CSS account required",
+       "u": "https://temeculaca.gov/1044/Permit-Center"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Fees page",
+       "n": "Call to confirm current fee",
+       "u": "https://temeculaca.gov/307/Fees"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2026-12-31"
  }
 ]
