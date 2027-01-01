@@ -23442,5 +23442,1732 @@
    ]
   },
   "checked": "2026-12-31"
+ },
+ {
+  "slug": "wildomar",
+  "name": "Wildomar",
+  "full": "City of Wildomar",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.5997,
+   -117.2786
+  ],
+  "aka": [
+   "92595"
+  ],
+  "line": "Building permits are emailed straight to Building and Safety; there is no online portal for standard permits, only for residential solar.",
+  "start": {
+   "l": "Email Building and Safety",
+   "u": "https://www.wildomar.gov/158/Building-Safety-Department",
+   "s": "Email your completed Building Permit Application to bldgpermits@wildomar.gov; the counter does not accept applications in person."
+  },
+  "facts": {
+   "first": "Building and Safety Department",
+   "submit": "Email",
+   "account": "None needed (email submittal)",
+   "appt": "Call (951) 677-7751; no general online permit portal"
+  },
+  "stages": [
+   {
+    "t": "Contact Planning",
+    "who": "Planning Department",
+    "do": [
+     "Call or email Planning to confirm zoning, setbacks and whether a discretionary review (Plot Plan, CUP, Variance) applies"
+    ],
+    "you": {
+     "l": "Planning Department",
+     "ph": "(951) 677-7751",
+     "em": "planning@wildomar.gov"
+    },
+    "behind": "A Pre-Application Review can bring in Planning, Engineering and Building staff together; it takes about 3 to 4 weeks.",
+    "get": "Confirmation of what you need before Building will take the plans.",
+    "links": [
+     {
+      "l": "Planning Department",
+      "u": "https://wildomar.gov/204/Planning-Department",
+      "n": ""
+     }
+    ],
+    "time": "3 to 4 weeks for a Pre-Application Review",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Have a licensed architect or engineer prepare the plan set",
+     "Include structural, energy (Title 24) and CALGreen documentation"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(951) 677-7751",
+     "em": "bldgpermits@wildomar.gov"
+    },
+    "behind": "",
+    "get": "A complete plan set ready to email.",
+    "links": [
+     {
+      "l": "Building Permit Application (PDF)",
+      "u": "https://www.wildomar.gov/DocumentCenter/View/2924/Building-Permits-Application-PDF",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Building Permit Application",
+      "n": "PDF, emailed with your plans",
+      "u": "https://www.wildomar.gov/DocumentCenter/View/2924/Building-Permits-Application-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Email Application",
+    "who": "Applicant",
+    "do": [
+     "Email the completed application and full plan set to bldgpermits@wildomar.gov"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(951) 677-7751",
+     "em": "bldgpermits@wildomar.gov"
+    },
+    "behind": "There is no walk-in or online submittal for a standard building permit.",
+    "get": "Your project logged for plan check.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building and Safety",
+    "do": [
+     "Wait while the Chief Building Official's office checks the set against the building, energy and green codes"
+    ],
+    "you": {
+     "l": "Chief Building Official",
+     "ph": "(951) 677-7751 ext. 249",
+     "em": "sburns@wildomar.gov"
+    },
+    "behind": "Fire plan review runs separately through the City's cooperative agreement with CAL FIRE and Riverside County Fire.",
+    "get": "Approval, or a corrections list.",
+    "links": [
+     {
+      "l": "Office of the Fire Marshal",
+      "u": "https://www.wildomar.gov/452/Office-of-the-Fire-Marshal",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant, then Building",
+    "do": [
+     "Revise the plans and email the corrected set back"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(951) 677-7751",
+     "em": "bldgpermits@wildomar.gov"
+    },
+    "behind": "",
+    "get": "Another review, or approval.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay and Issue",
+    "who": "Building and Safety",
+    "do": [
+     "Pay the permit fees",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(951) 677-7751",
+     "em": "bldgpermits@wildomar.gov"
+    },
+    "behind": "You have 12 months total to pull the permit: 180 days plus two 90-day extensions.",
+    "get": "An issued building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Applicant or contractor",
+    "do": [
+     "Email a completed Inspection Request Form to bldginspect@wildomar.gov, or call (951) 677-5616"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "(951) 677-5616",
+     "em": "bldginspect@wildomar.gov"
+    },
+    "behind": "Inspections run Monday through Thursday only; requests by 4 p.m. get next-business-day scheduling.",
+    "get": "Inspections as construction proceeds.",
+    "links": [
+     {
+      "l": "Inspection Request Form (PDF)",
+      "u": "https://www.wildomar.gov/DocumentCenter/View/135/Inspection-Request-Form-PDF",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "Mon-Thu only",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Inspection Request Form",
+      "n": "PDF",
+      "u": "https://www.wildomar.gov/DocumentCenter/View/135/Inspection-Request-Form-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Final Inspection",
+    "who": "Building Inspector",
+    "do": [
+     "Pass the final inspection to close out the permit"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "(951) 677-5616",
+     "em": "bldginspect@wildomar.gov"
+    },
+    "behind": "",
+    "get": "A closed-out, finaled permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit Fees",
+    "amt": "Set by schedule, call (951) 677-7751",
+    "ex": "Any residential building permit",
+    "cond": "",
+    "rows": [
+     [
+      "Base permit fee",
+      "$91.68 plus 0.00909 times the ICC project valuation"
+     ],
+     [
+      "Plan check",
+      "75% of the base permit fee"
+     ]
+    ],
+    "how": "Wildomar's fee schedule gives a formula rather than a pre-built dollar table, so Building and Safety confirms the exact total for your project's valuation by phone.",
+    "ul": "Building Department Fee Schedule",
+    "u": "https://wildomar.gov/DocumentCenter/View/2935/Building-Department-Fee-Schedule-Approved-2023-"
+   }
+  ],
+  "people": [
+   {
+    "n": "Robert Flores",
+    "t": "Community Development Director",
+    "ph": "(951) 677-7751 ext. 213",
+    "em": "rflores@wildomar.gov"
+   },
+   {
+    "n": "Abdu Lachgar, AICP",
+    "t": "Principal Planner",
+    "ph": "(951) 677-7751 ext. 203",
+    "em": "alachgar@wildomar.gov"
+   },
+   {
+    "n": "M. Scott Burns",
+    "t": "Chief Building Official",
+    "ph": "(951) 677-7751 ext. 249",
+    "em": "sburns@wildomar.gov"
+   }
+  ],
+  "office": "23873 Clinton Keith Road, Wildomar, CA 92595.",
+  "links": [
+   {
+    "l": "Planning Department",
+    "u": "https://wildomar.gov/204/Planning-Department",
+    "n": ""
+   },
+   {
+    "l": "Building Safety Department",
+    "u": "https://www.wildomar.gov/158/Building-Safety-Department",
+    "n": ""
+   },
+   {
+    "l": "Pre-Approved ADU Program",
+    "u": "https://wildomar.gov/472/Pre-Approved-ADU-Program-PRADU",
+    "n": ""
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://www.wildomar.gov/158/Building-Safety-Department",
+   "https://wildomar.gov/204/Planning-Department",
+   "https://www.wildomar.gov/452/Office-of-the-Fire-Marshal",
+   "https://wildomar.gov/DocumentCenter/View/2935/Building-Department-Fee-Schedule-Approved-2023-"
+  ],
+  "pin": null,
+  "dir": {
+   "t": "Staff Directory",
+   "u": "https://wildomar.gov/204/Planning-Department",
+   "g": [
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Robert Flores",
+       "t": "Community Development Director",
+       "ph": "(951) 677-7751 ext. 213",
+       "em": "rflores@wildomar.gov"
+      },
+      {
+       "n": "Abdu Lachgar, AICP",
+       "t": "Principal Planner",
+       "ph": "(951) 677-7751 ext. 203",
+       "em": "alachgar@wildomar.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "p": [
+      {
+       "n": "M. Scott Burns",
+       "t": "Chief Building Official",
+       "ph": "(951) 677-7751 ext. 249",
+       "em": "sburns@wildomar.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    3,
+    4
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Building Permit Application",
+       "n": "PDF, emailed to Building",
+       "u": "https://www.wildomar.gov/DocumentCenter/View/2924/Building-Permits-Application-PDF"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building Department Fee Schedule",
+       "n": "Call to confirm current total",
+       "u": "https://wildomar.gov/DocumentCenter/View/2935/Building-Department-Fee-Schedule-Approved-2023-"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2027-01-01"
+ },
+ {
+  "slug": "adelanto",
+  "name": "Adelanto",
+  "full": "City of Adelanto",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   34.5828,
+   -117.4092
+  ],
+  "aka": [
+   "92301"
+  ],
+  "line": "Adelanto's Building and Safety Department is run under a third-party operating contract, and all permits are submitted and tracked through the Camino online portal.",
+  "start": {
+   "l": "Create a Camino account",
+   "u": "https://app.oncamino.com/adelanto-ca/dashboard",
+   "s": "Register at the Camino portal to submit plans, pay fees and track review comments online."
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "Online, through the Camino portal",
+   "account": "A Camino account",
+   "appt": "City Hall, 11600 Air Expressway; (760) 246-2300"
+  },
+  "stages": [
+   {
+    "t": "Talk to a Planner",
+    "who": "Planning Division",
+    "do": [
+     "Contact Planning by email, phone or at the counter to confirm zoning, setbacks and ADU eligibility"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 246-2300 ext. 11180",
+     "em": "planning@adelantoca.gov"
+    },
+    "behind": "",
+    "get": "Informal guidance on what review your project needs.",
+    "links": [
+     {
+      "l": "Planning",
+      "u": "https://adelantoca.gov/services/planning/index.php",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Hire a California-licensed architect, engineer or designer and a licensed contractor",
+     "Assemble the full plan set: site, framing, structural, Title 24 and CALGreen"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 246-2300 ext. 11182",
+     "em": "buildingandsafety@adelantoca.gov"
+    },
+    "behind": "The City does not issue owner-builder permits for general construction.",
+    "get": "A complete plan set ready to upload.",
+    "links": [
+     {
+      "l": "Requirements for the Building and Safety Permit Application (PDF)",
+      "u": "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/General%20Information/Requirements%20for%20the%20BS%20Permit%20Application.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Requirements for the B&S Permit Application",
+      "n": "PDF",
+      "u": "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/General%20Information/Requirements%20for%20the%20BS%20Permit%20Application.pdf"
+     }
+    ]
+   },
+   {
+    "t": "Zoning Clearance",
+    "who": "Planning Division",
+    "do": [
+     "File a Zoning Clearance Review so a planner confirms zoning, setbacks and parking before Building review starts"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 246-2300 ext. 11180",
+     "em": "planning@adelantoca.gov"
+    },
+    "behind": "",
+    "get": "Zoning sign-off, typically in 1 to 2 weeks.",
+    "links": [],
+    "time": "1 to 2 weeks",
+    "cond": "For most new construction",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit in Camino",
+    "who": "Applicant",
+    "do": [
+     "Upload the full plan set and the Building and Safety application through the Camino portal",
+     "Pay the plan review deposit"
+    ],
+    "you": {
+     "l": "Camino portal",
+     "ph": "(760) 246-2300 ext. 11182",
+     "em": "buildingandsafety@adelantoca.gov"
+    },
+    "behind": "",
+    "get": "An application logged for plan check.",
+    "links": [
+     {
+      "l": "Camino portal",
+      "u": "https://app.oncamino.com/adelanto-ca/dashboard",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Check",
+    "who": "Plan Checker",
+    "do": [
+     "Wait for review against the current building, fire and Title 24 codes, posted as comments in Camino"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 246-2300 ext. 11182",
+     "em": "buildingandsafety@adelantoca.gov"
+    },
+    "behind": "San Bernardino County Fire and the City Water Department review at the same time through Camino.",
+    "get": "Approval, or corrections posted in the portal.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant, then Plan Checker",
+    "do": [
+     "Revise plans and resubmit through Camino; a third review or later is billed hourly"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 246-2300 ext. 11182",
+     "em": "buildingandsafety@adelantoca.gov"
+    },
+    "behind": "",
+    "get": "Approval to move to permit issuance.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay and Issue",
+    "who": "Building and Safety",
+    "do": [
+     "Pay the invoiced fees through Camino",
+     "Receive the issued, signed permit"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 246-2300 ext. 11182",
+     "em": "buildingandsafety@adelantoca.gov"
+    },
+    "behind": "Fees include the building permit, plan check, a 15% General Plan Maintenance Fee, a 7% Technology Fee and per-unit Development Impact Fees.",
+    "get": "An issued building permit.",
+    "links": [
+     {
+      "l": "Development Impact Fees (PDF)",
+      "u": "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/Permit%20Information/Development%20Impact%20Fees_2026.pdf",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Applicant or contractor",
+    "do": [
+     "Call the inspection line to schedule by 5 p.m. the prior business day"
+    ],
+    "you": {
+     "l": "Inspection Line",
+     "ph": "(760) 246-2362",
+     "em": ""
+    },
+    "behind": "Inspections run Monday through Thursday, 8 a.m. to 4 p.m.; none on Fridays.",
+    "get": "Inspections through final sign-off and a Certificate of Occupancy.",
+    "links": [],
+    "time": "",
+    "cond": "Mon-Thu only",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit Fees",
+    "amt": "By square footage; call (760) 246-2300 ext. 11182",
+    "ex": "A new single-family home",
+    "cond": "",
+    "rows": [
+     [
+      "1,000 to 3,000 sq ft",
+      "$1,392.54 base, plus $237.59 per additional 500 sq ft over 1,000"
+     ],
+     [
+      "Plan check",
+      "70% of the building permit fee"
+     ],
+     [
+      "General Plan Maintenance Fee",
+      "15% of the building permit fee"
+     ],
+     [
+      "Technology Fee",
+      "7% of the permit fee"
+     ]
+    ],
+    "how": "Adelanto prices a single-family building permit by square footage rather than by project valuation; Development Impact Fees (about $15,800 per new unit in 2026) and MEP permits are billed separately.",
+    "ul": "Fee Schedule, Building and Safety",
+    "u": "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/Fee%20Schedule_Building%20and%20Safety.pdf"
+   }
+  ],
+  "people": [
+   {
+    "n": "Planning Division",
+    "t": "Zoning and entitlements",
+    "ph": "(760) 246-2300 ext. 11180",
+    "em": "planning@adelantoca.gov"
+   },
+   {
+    "n": "Building and Safety",
+    "t": "Plan check and permits (third-party operated)",
+    "ph": "(760) 246-2300 ext. 11182",
+    "em": "buildingandsafety@adelantoca.gov"
+   }
+  ],
+  "office": "11600 Air Expressway, Adelanto, CA 92301.",
+  "links": [
+   {
+    "l": "Planning",
+    "u": "https://adelantoca.gov/services/planning/index.php",
+    "n": ""
+   },
+   {
+    "l": "Building and Safety",
+    "u": "https://adelantoca.gov/services/building_safety/index.php",
+    "n": ""
+   },
+   {
+    "l": "Camino portal",
+    "u": "https://app.oncamino.com/adelanto-ca/dashboard",
+    "n": ""
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://adelantoca.gov/services/planning/index.php",
+   "https://adelantoca.gov/services/building_safety/index.php",
+   "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/Fee%20Schedule_Building%20and%20Safety.pdf",
+   "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/Permit%20Information/Development%20Impact%20Fees_2026.pdf",
+   "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/General%20Information/Requirements%20for%20the%20BS%20Permit%20Application.pdf"
+  ],
+  "pin": null,
+  "dir": {
+   "t": "Staff Directory",
+   "u": "https://adelantoca.gov/how_do_i/contact/staff_directory.php",
+   "g": [
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "General line",
+       "ph": "(760) 246-2300 ext. 11180",
+       "em": "planning@adelantoca.gov"
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "p": [
+      {
+       "n": "Building and Safety",
+       "t": "General line (third-party operated)",
+       "ph": "(760) 246-2300 ext. 11182",
+       "em": "buildingandsafety@adelantoca.gov"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    3,
+    4
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Camino portal",
+       "n": "Submit plans and pay fees online",
+       "u": "https://app.oncamino.com/adelanto-ca/dashboard"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building and Safety Fee Schedule",
+       "n": "By square footage",
+       "u": "https://cms3.revize.com/revize/adelanto/Documents/Services/Community%20Development%20Services/Building%20&%20Safety/Fee%20Schedule_Building%20and%20Safety.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2027-01-01"
+ },
+ {
+  "slug": "apple-valley",
+  "name": "Apple Valley",
+  "full": "Town of Apple Valley",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   34.5008,
+   -117.1858
+  ],
+  "aka": [
+   "92307",
+   "92308"
+  ],
+  "line": "Apple Valley's Permit Center takes most residential applications through its online Permit Center account, and closes every other Friday in addition to weekends.",
+  "start": {
+   "l": "Open a Permit Center account",
+   "u": "https://applevalley.cts.city/#/login?redirect=%2F",
+   "s": "Register online to apply for permits, upload plans and pay fees, or bring a paper form to 14955 Dale Evans Parkway."
+  },
+  "facts": {
+   "first": "Planning Division",
+   "submit": "Online Permit Center, or a paper form in person",
+   "account": "A Permit Center account",
+   "appt": "14955 Dale Evans Parkway; (760) 240-7000"
+  },
+  "stages": [
+   {
+    "t": "Pre-Application",
+    "who": "Development Advisory Board",
+    "do": [
+     "Ask Planning about zoning, setbacks and whether your project needs an administrative Site Plan Review or a Conditional Use Permit"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(760) 240-7000",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Guidance on which review path applies.",
+    "links": [
+     {
+      "l": "Planning",
+      "u": "https://applevalley.org/planning-archive/planning/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Prepare Plans",
+    "who": "Applicant or design professional",
+    "do": [
+     "Prepare the permit application, plot plan and supporting plan set"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 240-7000",
+     "em": ""
+    },
+    "behind": "",
+    "get": "A complete application package.",
+    "links": [
+     {
+      "l": "Building and Safety",
+      "u": "https://applevalley.org/building-and-safety-archive/building-and-safety/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Submit Application",
+    "who": "Applicant",
+    "do": [
+     "Submit and upload plans through the online Permit Center, or deliver a paper form in person"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(760) 240-7000",
+     "em": ""
+    },
+    "behind": "Only the Building Department accepts plans electronically; if Public Works review is also needed, paper plans go in separately.",
+    "get": "An application logged for review.",
+    "links": [
+     {
+      "l": "Permit Center",
+      "u": "https://applevalley.org/business/permit-center/",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Review",
+    "who": "Building Department",
+    "do": [
+     "Wait while staff check Site Plan Review, Architectural, Engineering, Zoning and Fire Safety requirements"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 240-7000",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Approval, or a correction request.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant, then Building",
+    "do": [
+     "Revise and resubmit plans through the Permit Center"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 240-7000",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Approval to move to permit issuance.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay and Issue",
+    "who": "Permit Center",
+    "do": [
+     "Pay the permit fees through the Permit Center",
+     "Receive the issued permit"
+    ],
+    "you": {
+     "l": "Permit Center",
+     "ph": "(760) 240-7000",
+     "em": ""
+    },
+    "behind": "",
+    "get": "An issued building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Schedule Inspections",
+    "who": "Applicant or contractor",
+    "do": [
+     "Call the inspection line to schedule foundation, framing and final inspections"
+    ],
+    "you": {
+     "l": "Inspection Line",
+     "ph": "(760) 240-7000",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Inspections as construction proceeds.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Final Occupancy",
+    "who": "Building Department",
+    "do": [
+     "Submit the VVWRA questionnaire and Certificate of Occupancy application with its fee"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(760) 240-7000",
+     "em": ""
+    },
+    "behind": "A separate Apple Valley Fire Protection District fee also applies.",
+    "get": "A Certificate of Occupancy, usually in 1 to 2 weeks.",
+    "links": [
+     {
+      "l": "Building and Safety",
+      "u": "https://applevalley.org/building-and-safety-archive/building-and-safety/",
+      "n": ""
+     }
+    ],
+    "time": "1 to 2 weeks",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit Fees",
+    "amt": "Set by schedule, call (760) 240-7000",
+    "ex": "A new single-family home",
+    "cond": "",
+    "rows": [
+     [
+      "1,001 to 2,000 sq ft (adjusted floor area)",
+      "$1,419.96 base, plus $53.98 per additional 100 sq ft over 1,000"
+     ],
+     [
+      "Plan review, new single-family home",
+      "50% of the building permit fee"
+     ]
+    ],
+    "how": "Apple Valley's schedule prices residential permits by an adjusted floor area (actual area times a use factor for living space, garage or porch); impact fees, utility connections and trade permits are billed separately, so the Permit Center confirms a full total by phone.",
+    "ul": "Municipal Fee Schedule",
+    "u": "https://applevalley.org/wp-content/uploads/2025/07/Muni-Fees-Report-for-Posting.pdf"
+   }
+  ],
+  "people": [
+   {
+    "n": "Planning Division",
+    "t": "Zoning and entitlements",
+    "ph": "(760) 240-7000",
+    "em": ""
+   },
+   {
+    "n": "Building and Safety",
+    "t": "Plan check and permits",
+    "ph": "(760) 240-7000",
+    "em": ""
+   }
+  ],
+  "office": "14955 Dale Evans Parkway, Apple Valley, CA 92307.",
+  "links": [
+   {
+    "l": "Permit Center",
+    "u": "https://applevalley.org/business/permit-center/",
+    "n": ""
+   },
+   {
+    "l": "Building and Safety",
+    "u": "https://applevalley.org/building-and-safety-archive/building-and-safety/",
+    "n": ""
+   },
+   {
+    "l": "Planning",
+    "u": "https://applevalley.org/planning-archive/planning/",
+    "n": ""
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://applevalley.org/business/permit-center/",
+   "https://applevalley.org/building-and-safety-archive/building-and-safety/",
+   "https://applevalley.org/planning-archive/planning/",
+   "https://applevalley.org/planning-archive/applications-and-processes/",
+   "https://applevalley.org/wp-content/uploads/2025/07/Muni-Fees-Report-for-Posting.pdf"
+  ],
+  "pin": null,
+  "dir": {
+   "t": "Staff Directory",
+   "u": "https://applevalley.org/business/permit-center/",
+   "g": [
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "Zoning and entitlements",
+       "ph": "(760) 240-7000",
+       "em": ""
+      }
+     ]
+    },
+    {
+     "g": "Building and Safety",
+     "p": [
+      {
+       "n": "Building and Safety",
+       "t": "General line",
+       "ph": "(760) 240-7000",
+       "em": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    3,
+    4
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Permit Center account",
+       "n": "Apply and upload plans online",
+       "u": "https://applevalley.cts.city/#/login?redirect=%2F"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Municipal Fee Schedule",
+       "n": "By adjusted floor area",
+       "u": "https://applevalley.org/wp-content/uploads/2025/07/Muni-Fees-Report-for-Posting.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2027-01-01"
+ },
+ {
+  "slug": "chino",
+  "name": "Chino",
+  "full": "City of Chino",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   34.0122,
+   -117.6889
+  ],
+  "aka": [
+   "91710"
+  ],
+  "line": "Chino's Development Services Department runs Planning, Building and Community Preservation together, with plans submitted through its Accela Citizen Access portal.",
+  "start": {
+   "l": "Call the Building Division",
+   "u": "https://cityofchino.org/178/Building",
+   "s": "Call (909) 334-3251 to confirm what your project needs, then register in the Accela Citizen Access portal to submit plans."
+  },
+  "facts": {
+   "first": "Development Services Department",
+   "submit": "Online, through Accela Citizen Access",
+   "account": "An Accela Citizen Access account",
+   "appt": "13220 Central Avenue; (909) 334-3250"
+  },
+  "stages": [
+   {
+    "t": "Confirm Permit",
+    "who": "Building Division",
+    "do": [
+     "Call or fax the Permit Technician to confirm a permit is required and what review path applies"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(909) 334-3251",
+     "em": "ds-building@cityofchino.org"
+    },
+    "behind": "",
+    "get": "Confirmation of the review path.",
+    "links": [
+     {
+      "l": "Building Division FAQ (PDF)",
+      "u": "https://cityofchino.org/DocumentCenter/View/238/Building-Division-Frequently-Asked-Questions-PDF",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Planning Review",
+    "who": "Planning Division",
+    "do": [
+     "File a Uniform Application for Administrative Review if discretionary approval is needed"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(909) 334-3253",
+     "em": "planning@cityofchino.org"
+    },
+    "behind": "Some projects are routed to an internal Development Review Committee.",
+    "get": "Planning approval to proceed to Building.",
+    "links": [
+     {
+      "l": "Administrative Review Uniform Application (PDF)",
+      "u": "https://cityofchino.org/DocumentCenter/View/483/Administrative-Review-Uniform-Application-PDF",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "For discretionary projects",
+    "fan": [
+     "Planning"
+    ],
+    "tip": "",
+    "forms": [
+     {
+      "l": "Administrative Review Uniform Application",
+      "n": "PDF",
+      "u": "https://cityofchino.org/DocumentCenter/View/483/Administrative-Review-Uniform-Application-PDF"
+     }
+    ]
+   },
+   {
+    "t": "Submit Plans",
+    "who": "Applicant",
+    "do": [
+     "Register a Citizen Access account and upload the plan set, following the single-family submittal rules"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(909) 334-3251",
+     "em": "ds-building@cityofchino.org"
+    },
+    "behind": "Plans can also be dropped off on USB or CD at the counter.",
+    "get": "An application logged for plan check.",
+    "links": [
+     {
+      "l": "Plan Submittal - Single Family (PDF)",
+      "u": "https://cityofchino.org/DocumentCenter/View/3824/Plan-Submittal---Single-Family_2023-PDF",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building Division",
+    "do": [
+     "Wait for the first review, which runs about 4 to 5 weeks for a complete application"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(909) 334-3251",
+     "em": "ds-building@cityofchino.org"
+    },
+    "behind": "Planning, Engineering and the Chino Valley Fire District review the same set.",
+    "get": "Approval, or a corrections letter.",
+    "links": [],
+    "time": "About 4 to 5 weeks for the first review",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Planning",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant, then Building",
+    "do": [
+     "Revise the plans and resubmit; each later review runs about 1 to 2 weeks"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(909) 334-3251",
+     "em": "ds-building@cityofchino.org"
+    },
+    "behind": "",
+    "get": "Approval to move to permit issuance.",
+    "links": [],
+    "time": "About 1 to 2 weeks per resubmittal",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Pay and Issue",
+    "who": "Building Division",
+    "do": [
+     "Pay the permit fees",
+     "Receive the issued building permit"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(909) 334-3251",
+     "em": "ds-building@cityofchino.org"
+    },
+    "behind": "A permit expires after 180 days of no work; one no-cost 180-day extension is available.",
+    "get": "An issued building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Applicant or contractor",
+    "do": [
+     "Request inspections online or by calling (909) 334-3252 before 3 p.m. for next-day service"
+    ],
+    "you": {
+     "l": "Building Inspections",
+     "ph": "(909) 334-3252",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Inspections as construction proceeds.",
+    "links": [
+     {
+      "l": "Request an Inspection",
+      "u": "https://cityofchino.org/FormCenter/Building-Division-4/Request-an-Inspection-46",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Final and Occupancy",
+    "who": "Building Division and Fire District",
+    "do": [
+     "Pass the Fire District final, then the Building Division final inspection"
+    ],
+    "you": {
+     "l": "Building Division",
+     "ph": "(909) 334-3252",
+     "em": "ds-building@cityofchino.org"
+    },
+    "behind": "The city notifies utilities that service may be set once the final is signed off.",
+    "get": "A closed-out permit and Certificate of Occupancy where one applies.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Fire"
+    ],
+    "tip": ""
+   }
+  ],
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit Fees",
+    "amt": "Set by schedule, call (909) 334-3251",
+    "ex": "A $300,000 valuation project",
+    "cond": "",
+    "rows": [
+     [
+      "$100,001 to $500,000 valuation",
+      "$639.50 for the first $100,000, plus $3.50 per additional $1,000"
+     ],
+     [
+      "Plan check",
+      "75% of the building permit fee"
+     ],
+     [
+      "New Construction Fee, residential",
+      "$0.33 per sq ft, $543 minimum"
+     ]
+    ],
+    "how": "Chino prices building permits by construction valuation on a sliding table; a Technology Fee, Art in Public Places fee and separate trade permits apply on top, so the Permit Technician confirms the full total for your project.",
+    "ul": "Building Fee Schedule",
+    "u": "https://cityofchino.org/DocumentCenter/View/6510/Building-Fee-Schedule-Updated-August-16-2025-PDF"
+   }
+  ],
+  "people": [
+   {
+    "n": "Swati Meshram",
+    "t": "Director of Development Services",
+    "ph": "909-334-3332",
+    "em": "smeshram@cityofchino.org"
+   },
+   {
+    "n": "Chris Corbin",
+    "t": "Deputy Director of Development Services",
+    "ph": "909-334-3308",
+    "em": "ccorbin@cityofchino.org"
+   },
+   {
+    "n": "Building Division",
+    "t": "Plan check and permits",
+    "ph": "909-334-3251",
+    "em": "ds-building@cityofchino.org"
+   }
+  ],
+  "office": "13220 Central Avenue, Chino, CA 91710.",
+  "links": [
+   {
+    "l": "Development Services",
+    "u": "https://cityofchino.org/176/Development-Services",
+    "n": ""
+   },
+   {
+    "l": "Building Division",
+    "u": "https://cityofchino.org/178/Building",
+    "n": ""
+   },
+   {
+    "l": "Planning",
+    "u": "https://cityofchino.org/202/Planning",
+    "n": ""
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://cityofchino.org/176/Development-Services",
+   "https://cityofchino.org/178/Building",
+   "https://cityofchino.org/202/Planning",
+   "https://cityofchino.org/DocumentCenter/View/238/Building-Division-Frequently-Asked-Questions-PDF",
+   "https://cityofchino.org/DocumentCenter/View/6510/Building-Fee-Schedule-Updated-August-16-2025-PDF"
+  ],
+  "pin": null,
+  "dir": {
+   "t": "Staff Directory",
+   "u": "https://cityofchino.org/m/directory",
+   "g": [
+    {
+     "g": "Development Services",
+     "p": [
+      {
+       "n": "Swati Meshram",
+       "t": "Director of Development Services",
+       "ph": "909-334-3332",
+       "em": "smeshram@cityofchino.org"
+      },
+      {
+       "n": "Chris Corbin",
+       "t": "Deputy Director of Development Services",
+       "ph": "909-334-3308",
+       "em": "ccorbin@cityofchino.org"
+      }
+     ]
+    },
+    {
+     "g": "Building Division",
+     "p": [
+      {
+       "n": "Building Division",
+       "t": "General line",
+       "ph": "909-334-3251",
+       "em": "ds-building@cityofchino.org"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    3,
+    4
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Accela Citizen Access",
+       "n": "Submit plans online",
+       "u": "https://aca-prod.accela.com/CHINO/Default.aspx"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building Fee Schedule",
+       "n": "By construction valuation",
+       "u": "https://cityofchino.org/DocumentCenter/View/6510/Building-Fee-Schedule-Updated-August-16-2025-PDF"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2027-01-01"
+ },
+ {
+  "slug": "chino-hills",
+  "name": "Chino Hills",
+  "full": "City of Chino Hills",
+  "region": "ca",
+  "area": "ie",
+  "ll": [
+   33.9898,
+   -117.7326
+  ],
+  "aka": [
+   "91709"
+  ],
+  "line": "Chino Hills runs its own Building and Safety Division, and every application goes in through the Virtual Development Services online portal.",
+  "start": {
+   "l": "Open a Virtual Development Services account",
+   "u": "https://eplselfservice.chinohills.org/EnerGov_Prod/SelfService#/home",
+   "s": "Register in the City's online portal to submit plans, requests and payments; a counter appointment is for help, not paper submittal."
+  },
+  "facts": {
+   "first": "Community Development Department",
+   "submit": "Online, through Virtual Development Services",
+   "account": "A Virtual Development Services account",
+   "appt": "14000 City Center Drive; (909) 364-2600"
+  },
+  "stages": [
+   {
+    "t": "Pre-Application",
+    "who": "Community Development",
+    "do": [
+     "Submit an information application for City review of your project concept"
+    ],
+    "you": {
+     "l": "Community Development",
+     "ph": "(909) 364-2740",
+     "em": "communitydevelopment@chinohills.org"
+    },
+    "behind": "",
+    "get": "Early feedback before a formal application.",
+    "links": [
+     {
+      "l": "Major Development Projects",
+      "u": "https://chinohills.org/653/Major-Development-Projects",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Design Review",
+    "who": "Planning Division",
+    "do": [
+     "Submit design review materials to Planning and, separately, to the Chino Valley Fire District"
+    ],
+    "you": {
+     "l": "Planning Division",
+     "ph": "(909) 364-2750",
+     "em": "planning@chinohills.org"
+    },
+    "behind": "The Fire District is a separate special district with its own permit.",
+    "get": "Design review approval.",
+    "links": [
+     {
+      "l": "Planning",
+      "u": "https://chinohills.org/121/Planning",
+      "n": ""
+     }
+    ],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Planning",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Submit Plans",
+    "who": "Applicant",
+    "do": [
+     "Submit the grading package and full building plan set through Virtual Development Services"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(909) 364-2780",
+     "em": ""
+    },
+    "behind": "",
+    "get": "An application logged for plan check.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Plan Check",
+    "who": "Building and Safety",
+    "do": [
+     "Wait for review; plan check generally runs about 15 business days per submittal"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(909) 364-2780",
+     "em": ""
+    },
+    "behind": "A fire flow test through Engineering and a compaction report are also needed before issuance.",
+    "get": "Approval, or corrections.",
+    "links": [],
+    "time": "About 15 business days per submittal",
+    "cond": "",
+    "fan": [
+     "Building",
+     "Engineering",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Corrections",
+    "who": "Applicant, then Building",
+    "do": [
+     "Revise and resubmit plans through the portal"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(909) 364-2780",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Approval to move toward permit issuance.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Fire and Compaction",
+    "who": "Fire District and Engineer",
+    "do": [
+     "Complete the fire flow test and submit a stamped compaction report before permit issuance"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(909) 364-2780",
+     "em": ""
+    },
+    "behind": "",
+    "get": "The remaining sign-offs Building needs to issue the permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [
+     "Engineering",
+     "Fire"
+    ],
+    "tip": ""
+   },
+   {
+    "t": "Pay and Issue",
+    "who": "Building and Safety",
+    "do": [
+     "Pay development impact and building fees",
+     "Receive the issued building permit; the Fire District issues its own permit separately"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(909) 364-2780",
+     "em": ""
+    },
+    "behind": "",
+    "get": "An issued building permit.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   },
+   {
+    "t": "Inspections",
+    "who": "Applicant or contractor",
+    "do": [
+     "Request inspections through the portal before 3 p.m. for next-business-day service"
+    ],
+    "you": {
+     "l": "Building and Safety",
+     "ph": "(909) 364-2780",
+     "em": ""
+    },
+    "behind": "",
+    "get": "Final inspections from Building, Planning and the Fire District, then move-in.",
+    "links": [],
+    "time": "",
+    "cond": "",
+    "fan": [],
+    "tip": ""
+   }
+  ],
+  "fees": [
+   {
+    "a": 6,
+    "n": "Building Permit Fees",
+    "amt": "Set by schedule, call (909) 364-2780",
+    "ex": "A new single-family home",
+    "cond": "",
+    "rows": [
+     [
+      "Technology Fee",
+      "6% of the building permit fee"
+     ],
+     [
+      "Energy Conservation Compliance",
+      "10% of the building permit and plan check fees"
+     ],
+     [
+      "Access Compliance",
+      "5% of the building permit fee"
+     ]
+    ],
+    "how": "Chino Hills prices residential permits by square footage and occupancy class on its fee schedule; the posted tiers were not clear enough to compute a reliable worked example, so Building and Safety confirms the total by phone.",
+    "ul": "Building and Safety",
+    "u": "https://chinohills.org/122/Building-Safety"
+   }
+  ],
+  "people": [
+   {
+    "n": "Nicholas Liguori, AICP",
+    "t": "Community Development Director",
+    "ph": "(909) 364-2600",
+    "em": "communitydevelopment@chinohills.org"
+   },
+   {
+    "n": "Planning Division",
+    "t": "Zoning and entitlements",
+    "ph": "(909) 364-2750",
+    "em": "planning@chinohills.org"
+   },
+   {
+    "n": "Building and Safety",
+    "t": "Plan check and permits",
+    "ph": "(909) 364-2780",
+    "em": ""
+   }
+  ],
+  "office": "14000 City Center Drive, Chino Hills, CA 91709.",
+  "links": [
+   {
+    "l": "Community Development",
+    "u": "https://chinohills.org/18/Community-Development",
+    "n": ""
+   },
+   {
+    "l": "Building Safety",
+    "u": "https://chinohills.org/122/Building-Safety",
+    "n": ""
+   },
+   {
+    "l": "Planning",
+    "u": "https://chinohills.org/121/Planning",
+    "n": ""
+   }
+  ],
+  "extra": {},
+  "sources": [
+   "https://chinohills.org/18/Community-Development",
+   "https://chinohills.org/120/Community-Development-Director",
+   "https://chinohills.org/121/Planning",
+   "https://chinohills.org/122/Building-Safety",
+   "https://chinohills.org/653/Major-Development-Projects"
+  ],
+  "pin": null,
+  "dir": {
+   "t": "Staff Directory",
+   "u": "https://chinohills.org/120/Community-Development-Director",
+   "g": [
+    {
+     "g": "Community Development",
+     "p": [
+      {
+       "n": "Nicholas Liguori, AICP",
+       "t": "Community Development Director",
+       "ph": "(909) 364-2600",
+       "em": "communitydevelopment@chinohills.org"
+      }
+     ]
+    },
+    {
+     "g": "Planning",
+     "p": [
+      {
+       "n": "Planning Division",
+       "t": "General line",
+       "ph": "(909) 364-2750",
+       "em": "planning@chinohills.org"
+      }
+     ]
+    }
+   ]
+  },
+  "quick": {
+   "at": [
+    3,
+    4
+   ],
+   "g": [
+    {
+     "g": "Apply",
+     "f": [
+      {
+       "l": "Virtual Development Services",
+       "n": "Submit plans online",
+       "u": "https://eplselfservice.chinohills.org/EnerGov_Prod/SelfService#/home"
+      }
+     ]
+    },
+    {
+     "g": "Fees",
+     "f": [
+      {
+       "l": "Building and Safety fees",
+       "n": "Call to confirm current total",
+       "u": "https://chinohills.org/122/Building-Safety"
+      }
+     ]
+    }
+   ]
+  },
+  "checked": "2027-01-01"
  }
 ]
